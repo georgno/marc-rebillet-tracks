@@ -1,0 +1,91 @@
+# Spec Delta
+
+## Purpose
+
+Builds and maintains a complete dataset of Marc Rebillet's improvised tracks by finding the community-written timestamp lists for every eligible video on his YouTube channel and turning them into structured track records.
+
+## ADDED Requirements
+
+### Requirement: Eligible video discovery
+The harvester SHALL enumerate all public videos and past livestreams of the channel `@marcrebillet` and treat as eligible every video with a duration of at least 10 minutes. Shorts and videos shorter than 10 minutes SHALL be excluded.
+
+#### Scenario: Livestream is eligible
+- **WHEN** the channel has a past livestream of 2 h 14 min
+- **THEN** the video is included in the set of videos processed
+
+#### Scenario: Short is excluded
+- **WHEN** the channel has a 45-second Short
+- **THEN** the video is not processed and does not appear in the dataset
+
+### Requirement: Timestamp list source selection
+For each eligible video the harvester SHALL consider the video description, YouTube chapters and top-level comments as candidate sources. It SHALL select as primary source the candidate with the most valid timestamp lines, provided it has at least 3. Ties SHALL go to the description, then to the comment with the most likes.
+
+#### Scenario: Comment list beats sparse description
+- **WHEN** the description holds 1 timestamp and a comment holds 14 timestamp lines
+- **THEN** the comment is selected as the primary source
+
+#### Scenario: No usable list
+- **WHEN** no candidate has 3 or more valid timestamp lines
+- **THEN** the video is recorded with zero tracks and status `no-tracklist`
+
+### Requirement: Timestamp line parsing
+The harvester SHALL parse timestamps written as `M:SS`, `MM:SS` or `H:MM:SS` anywhere on a line. The rest of the line, with list markers, separators (`-`, `–`, `|`, `:`) and surrounding whitespace stripped, SHALL become the track title. Lines without a timestamp SHALL be ignored.
+
+#### Scenario: Common formats
+- **WHEN** a comment contains the lines `0:00 intro`, `12:34 - Coffee Song` and `1:02:03 | Gym Bro Anthem`
+- **THEN** tracks start at 0, 754 and 3723 seconds, with titles `intro`, `Coffee Song` and `Gym Bro Anthem`
+
+#### Scenario: Timestamp after the title
+- **WHEN** a line reads `Mushroom Song 45:10`
+- **THEN** a track titled `Mushroom Song` starting at 2710 seconds is produced
+
+### Requirement: Track ordering and end times
+Tracks of one video SHALL be sorted by start time, and exact duplicate start times SHALL be merged. Each track's end time SHALL be the next track's start time, and the last track SHALL end at the video duration. A timestamp beyond the video duration SHALL be discarded.
+
+#### Scenario: Derived end time
+- **WHEN** tracks start at 600 s and 900 s in a 3600 s video
+- **THEN** the first track ends at 900 s and the second ends at 3600 s
+
+#### Scenario: Out-of-range timestamp
+- **WHEN** a parsed timestamp is 2:30:00 in a 2-hour video
+- **THEN** that line produces no track
+
+### Requirement: Dataset output
+The harvester SHALL write `data/tracks.json` containing a schema version, the generation time and one entry per eligible video. Each entry SHALL hold the video id, title, publish date, duration, status, source attribution (kind, comment author and comment id if any) and its ordered tracks. Each track SHALL have a stable id, title, start and end seconds.
+
+#### Scenario: Stable track ids
+- **WHEN** the harvester runs twice on unchanged input
+- **THEN** `data/tracks.json` is identical in both runs apart from the generation time
+
+#### Scenario: Attribution recorded
+- **WHEN** a video's tracks come from a comment by `@someviewer`
+- **THEN** the video entry names `comment` as its source kind and records `@someviewer` and the comment id
+
+### Requirement: Manual overrides
+The harvester SHALL apply `data/overrides.json` on every run. An override can exclude a video, force a specific comment id as the source, rename a track by video id and start time, or supply a complete track list for a video. Overrides SHALL take precedence over automatic selection.
+
+#### Scenario: Forced source comment
+- **WHEN** overrides set comment `Ugx123` as the source for video `abc`
+- **THEN** tracks for `abc` are parsed from comment `Ugx123` even if another candidate has more lines
+
+#### Scenario: Excluded video
+- **WHEN** overrides exclude video `xyz`
+- **THEN** `xyz` does not appear in `data/tracks.json`
+
+### Requirement: Incremental and resumable runs
+The harvester SHALL cache fetched video metadata and comments locally and, by default, fetch only videos missing from the cache. A refresh option SHALL refetch comments for videos published within a given number of days. An interrupted run SHALL resume without refetching completed videos.
+
+#### Scenario: Second run is incremental
+- **WHEN** the harvester runs after one new stream was published
+- **THEN** only the new stream's metadata and comments are fetched from YouTube
+
+#### Scenario: Interrupted run
+- **WHEN** a run is aborted after 40 of 300 videos
+- **THEN** the next run fetches only the remaining 260
+
+### Requirement: Polite fetching and failure isolation
+The harvester SHALL wait between YouTube requests (default at least 2 seconds) and SHALL record a failed fetch for one video as status `fetch-error` without aborting the run. At the end it SHALL print a summary of videos processed, tracks found, videos without a track list and errors.
+
+#### Scenario: One video fails
+- **WHEN** fetching comments for one video returns an error
+- **THEN** the run continues, that video has status `fetch-error`, and the summary reports one error

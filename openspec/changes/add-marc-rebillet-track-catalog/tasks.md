@@ -1,0 +1,50 @@
+# Tasks
+
+## 1. Repository and scaffold
+
+- [ ] 1.1 Add `.gitignore` (`node_modules/`, `dist/`, `.cache/`) and `package.json` (`type: module`, Node ≥ 20, scripts `scrape`, `build`, `dev`, `test`); verify `npm test` runs (no tests yet, exits 0)
+- [ ] 1.2 `git init -b main`, commit the scaffold and the existing `openspec/` and `.claude/` folders, then `gh repo create georgno/marc-rebillet-tracks --private --source . --remote origin --push`; verify that `gh repo view georgno/marc-rebillet-tracks --json visibility` reports `PRIVATE`
+- [ ] 1.3 Add the kakao-components submodule over HTTPS at `vendor/kakao-components`, pinned to tag `v0.5.0`; verify that `git submodule status` shows the `v0.5.0` commit
+- [ ] 1.4 Create `scripts/`, `scripts/lib/`, `site/`, `data/` (with `overrides.json` set to the empty structure from design D4) and `test/`; verify the tree matches design D1
+
+## 2. Parsing and dataset core (pure, offline)
+
+- [ ] 2.1 Implement timestamp line parsing in `scripts/lib/parse.mjs` (formats, title cleanup, timestamp-after-title); verify with `test/parse.test.mjs` covering every parsing scenario in the track-harvesting spec
+- [ ] 2.2 Implement candidate scoring and source selection (≥3 lines, tie-break description → chapters → uploader → likes, `no-tracklist`); verify with unit tests for both selection scenarios and every tie-break
+- [ ] 2.3 Implement sorting, dedup, end-time derivation and out-of-range removal; verify with unit tests for the derived end time and out-of-range scenarios
+- [ ] 2.4 Write `data/schema.json` and `scripts/lib/dataset.mjs` (assemble video entries, stable `<videoId>-<startSec>` ids, deterministic serialization, built-in validator); verify that a unit test serializing twice gives byte-identical output apart from `generatedAt`, and that an invalid document fails validation
+- [ ] 2.5 Implement override application (`exclude`, `source`, `rename`, `tracks`); verify with unit tests for the forced-source and excluded-video scenarios
+
+## 3. YouTube harvesting
+
+- [ ] 3.1 Install `yt-dlp` locally and document the install in README (pipx or distro package, keep it updated); verify that `yt-dlp --version` works
+- [ ] 3.2 Implement `scripts/lib/youtube.mjs`: channel discovery over `/streams` and `/videos` (merged, ≥10 min filter) and per-video fetch with the top 200 comments into `.cache/videos/<id>.json`, with a configurable delay; verify with `npm run scrape -- --limit 3` that 3 cache files with comments are written and that no Short is among the discovered ids
+- [ ] 3.3 Implement `scripts/scrape.mjs` orchestration: incremental skip of cached videos, `--refresh-days`, `--offline`, `--only`, `--limit`, per-video `fetch-error` isolation, final summary including a "close call" review list; verify that a second `--limit 3` run fetches nothing and that `--offline` rebuilds `data/tracks.json` from the cache alone
+- [ ] 3.4 Document the scrape workflow in README (first full run, regular refresh, overrides, `--cookies-from-browser` fallback); verify that the commands documented in README run as written
+- [ ] 3.5 Run the full first crawl, review the close-call list and add overrides where the wrong comment was picked, then commit `data/tracks.json` and `data/overrides.json`; verify that the summary shows the processed, track, no-tracklist and error counts, and spot-check 5 random tracks' deep links on YouTube
+
+## 4. Catalog site
+
+- [ ] 4.1 Create `site/index.html` that loads the kakao shared CSS/JS and the components it needs (header-bar, theme-switch, text-input, tabs, card, badge, button) from `../vendor/kakao-components/`, with page-cloak loaded per kakao rules; verify that the page opens from a static server at the repo root without console errors
+- [ ] 4.2 Implement `site/app.js` data loading and the All tracks view (row content, newest-first order, chunked rendering); verify in the browser that the first rows show the title, stream, date, start and duration in the formats from the spec
+- [ ] 4.3 Implement accent- and case-insensitive debounced search with a result count and an empty state; verify that typing "coffee" and a nonsense string give the results described in the spec
+- [ ] 4.4 Implement the By-stream view with tabs: stream cards with track count badges, a full video link, a `no-tracklist` note and source attribution (comment author link, description, chapters, curated); verify that switching tabs keeps the active search and that a stream credits its commenter
+- [ ] 4.5 Add the YouTube deep links (`&t=<s>s`, new tab) and URL state sync (`?q=&view=`); verify that opening `?q=gym&view=streams` restores that state and that a track link opens at the correct second
+- [ ] 4.6 Add header facts (track and stream counts, generated date) and `site/app.css` using only `--kakao-*` tokens; verify the light and dark themes through theme-switch (the choice persists on reload), no horizontal scroll at 360 px, and full keyboard navigation
+
+## 5. Build and deploy
+
+- [ ] 5.1 Implement `scripts/build.mjs`: validate the dataset, copy the site, the listed kakao files (to `dist/kakao/`) and the data, rewrite vendor paths and minify (the same tool versions as kakao, skipping files with settings blocks); verify that `npm run build` produces `dist/`, and that `dist/` contains no kakao demo, construction or archive pages
+- [ ] 5.2 Add build failure checks (missing or invalid dataset, missing kakao file with a `git submodule update --init` hint); verify each by temporarily breaking it and checking for a non-zero exit with the expected message
+- [ ] 5.3 Implement `scripts/dev.mjs` (build, serve `dist/` on a local port, rebuild on changes to `site/` or `data/`); verify that editing `site/app.css` shows up after a reload
+- [ ] 5.4 Verify sub-path serving: serve the parent of a copy at `/marc-rebillet-tracks/` and check that the network tab has no 404s
+- [ ] 5.5 Add `.github/workflows/pages.yml` (checkout with submodules, Node 22, `npm ci`, `npm test`, `npm run build`, upload, deploy) and document the build and deploy in README; verify that the workflow passes `actionlint` (or a dry read) and that the README steps work on a fresh clone
+- [ ] 5.6 Check the account plan, then enable Pages with `gh api -X POST repos/georgno/marc-rebillet-tracks/pages -f build_type=workflow`. If the private repo is refused on the Free plan, stop and ask the user whether to make the repo public. Verify that `gh api repos/georgno/marc-rebillet-tracks/pages` returns `build_type: workflow`
+
+## 6. End-to-end check
+
+- [ ] 6.1 Push to `main` and verify that the Actions run succeeds, then check that the live Pages URL shows the dataset counts, that search works, and that a deep link opens YouTube at the correct time
+
+## Workflow follow-up
+
+- Archive the change with `/opsx:archive` once all tasks are done and the live site is verified.

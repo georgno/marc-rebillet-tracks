@@ -1,0 +1,71 @@
+# Spec Delta
+
+## Purpose
+
+Presents the harvested track dataset as a static, searchable web page, so visitors can find any improvised Marc Rebillet track and jump straight to it on YouTube.
+
+## ADDED Requirements
+
+### Requirement: All tracks view
+The site SHALL show every track from the dataset in a list. Each row SHALL show the track title, its stream's title and date, its start time (`H:MM:SS`) and its duration. The list SHALL be sorted newest stream first by default, with tracks in stream order.
+
+#### Scenario: Track row content
+- **WHEN** the dataset has a 4-minute track "Coffee Song" at 12:34 in stream "Live from NYC" dated 2025-03-01
+- **THEN** its row shows "Coffee Song", "Live from NYC", "2025-03-01", "12:34" and "4:00"
+
+### Requirement: Search
+The site SHALL provide a text search that filters tracks while the user types. Matching SHALL be case- and accent-insensitive against the track title and stream title. The number of matching tracks SHALL be shown.
+
+#### Scenario: Search narrows results
+- **WHEN** the user types "coffee"
+- **THEN** only tracks whose title or stream title contains "coffee" (any case) are listed, and the result count updates
+
+#### Scenario: No match
+- **WHEN** the search matches no track
+- **THEN** an empty-state message is shown instead of the list
+
+### Requirement: By-stream view
+The site SHALL offer a view that groups tracks under their stream. Each stream group SHALL show the stream title, date, track count and a link to the full video. Streams with status `no-tracklist` SHALL be listed as having no track list yet.
+
+#### Scenario: Switching views
+- **WHEN** the user selects the "By stream" view
+- **THEN** tracks are shown grouped per stream, and the active search filter still applies
+
+### Requirement: YouTube deep links
+Every track SHALL link to `https://www.youtube.com/watch?v=<videoId>&t=<startSeconds>s`, opening in a new tab. The site SHALL NOT embed or host any audio or video.
+
+#### Scenario: Track link
+- **WHEN** the user activates the track starting at 754 s in video `abc123`
+- **THEN** `https://www.youtube.com/watch?v=abc123&t=754s` opens in a new tab
+
+### Requirement: Source attribution
+Each stream's track list SHALL credit its source: for a comment, the commenter's handle linked to the comment; for the description or chapters, a note saying so; for a manual override, a note saying it was curated.
+
+#### Scenario: Comment credit
+- **WHEN** a stream's tracks came from a comment by `@someviewer`
+- **THEN** the stream shows "Timestamps by @someviewer" linking to that comment
+
+### Requirement: Shareable state
+The current search text and view SHALL be reflected in the URL (query string or hash), and opening such a URL SHALL restore that state.
+
+#### Scenario: Shared search link
+- **WHEN** a user opens the site URL with `?q=gym&view=streams`
+- **THEN** the By-stream view is shown filtered by "gym"
+
+### Requirement: Dataset facts
+The site SHALL show the total number of tracks and streams, and when the dataset was last generated.
+
+#### Scenario: Header facts
+- **WHEN** the dataset has 1,240 tracks from 180 streams generated on 2026-11-15
+- **THEN** the page shows those two counts and the date 2026-11-15
+
+### Requirement: Layout, theming and accessibility
+The page SHALL be built from kakao-components for its UI elements and theming, SHALL support the light and dark themes kakao-components provides, SHALL work at 360 px width without horizontal scrolling, and SHALL be fully usable by keyboard.
+
+#### Scenario: Mobile width
+- **WHEN** the page is viewed at 360 px width
+- **THEN** all content fits without horizontal page scroll
+
+#### Scenario: Theme switch
+- **WHEN** the user switches to the dark theme
+- **THEN** the whole page renders in the kakao dark theme and the choice persists on reload
