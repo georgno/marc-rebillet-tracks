@@ -1,0 +1,3 @@
+[submodule "vendor/kakao-components"]
+	path = vendor/kakao-components
+	url = https://github.com/georgno/kakao-components

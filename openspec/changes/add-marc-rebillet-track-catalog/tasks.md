@@ -2,10 +2,10 @@
 
 ## 1. Repository and scaffold
 
-- [ ] 1.1 Add `.gitignore` (`node_modules/`, `dist/`, `.cache/`) and `package.json` (`type: module`, Node ≥ 20, scripts `scrape`, `build`, `dev`, `test`); verify `npm test` runs (no tests yet, exits 0)
-- [ ] 1.2 `git init -b main`, commit the scaffold and the existing `openspec/` and `.claude/` folders, then `gh repo create georgno/marc-rebillet-tracks --private --source . --remote origin --push`; verify that `gh repo view georgno/marc-rebillet-tracks --json visibility` reports `PRIVATE`
-- [ ] 1.3 Add the kakao-components submodule over HTTPS at `vendor/kakao-components`, pinned to tag `v0.5.0`; verify that `git submodule status` shows the `v0.5.0` commit
-- [ ] 1.4 Create `scripts/`, `scripts/lib/`, `site/`, `data/` (with `overrides.json` set to the empty structure from design D4) and `test/`; verify the tree matches design D1
+- [x] 1.1 Add `.gitignore` (`node_modules/`, `dist/`, `.cache/`) and `package.json` (`type: module`, Node ≥ 20, scripts `scrape`, `build`, `dev`, `test`); verify `npm test` runs (no tests yet, exits 0)
+- [x] 1.2 `git init -b main`, commit the scaffold and the existing `openspec/` and `.claude/` folders, then `gh repo create georgno/marc-rebillet-tracks --private --source . --remote origin --push`; verify that `gh repo view georgno/marc-rebillet-tracks --json visibility` reports `PRIVATE`
+- [x] 1.3 Add the kakao-components submodule over HTTPS at `vendor/kakao-components`, pinned to tag `v0.5.0`; verify that `git submodule status` shows the `v0.5.0` commit
+- [x] 1.4 Create `scripts/`, `scripts/lib/`, `site/`, `data/` (with `overrides.json` set to the empty structure from design D4) and `test/`; verify the tree matches design D1
 
 ## 2. Parsing and dataset core (pure, offline)
 
