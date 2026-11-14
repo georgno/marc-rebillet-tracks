@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-11-14T23:56:17.936Z",
+  "channel": {
+    "handle": "@marcrebillet",
+    "url": "https://www.youtube.com/@marcrebillet"
+  },
+  "videos": [
+    {
+      "id": "015vFO5SbPs",
+      "title": "SWEET LITTLE SUNDAY STREAM",
+      "publishedAt": "2026-11-08",
+      "durationSec": 7734,
+      "status": "no-tracklist",
+      "source": null,
+      "tracks": []
+    },
+    {
+      "id": "pLvY9M-RcFk",
+      "title": "QUARANTINE STREAM: DAY ONE",
+      "publishedAt": "2020-03-17",
+      "durationSec": 7592,
+      "status": "ok",
+      "source": {
+        "kind": "comment",
+        "author": "@PerfectStrom",
+        "commentId": "Ugw1fs6euygf3UZZarl4AaABAg",
+        "likes": 6
+      },
+      "tracks": [
+        {
+          "id": "pLvY9M-RcFk-0",
+          "title": "RISE AND SHINE",
+          "startSec": 0,
+          "endSec": 615
+        },
+        {
+          "id": "pLvY9M-RcFk-615",
+          "title": "CALL TIME",
+          "startSec": 615,
+          "endSec": 880
+        },
+        {
+          "id": "pLvY9M-RcFk-880",
+          "title": "TOPIC: APOCALYPSE",
+          "startSec": 880,
+          "endSec": 1215
+        },
+        {
+          "id": "pLvY9M-RcFk-1215",
+          "title": "SYNTH TIME into COVID-19",
+          "startSec": 1215,
+          "endSec": 1800
+        },
+        {
+          "id": "pLvY9M-RcFk-1800",
+          "title": "CALL TIME THE SECOND",
+          "startSec": 1800,
+          "endSec": 2128
+        },
+        {
+          "id": "pLvY9M-RcFk-2128",
+          "title": "TOPIC: VIP",
+          "startSec": 2128,
+          "endSec": 2818
+        },
+        {
+          "id": "pLvY9M-RcFk-2818",
+          "title": "CALL TIME THE THIRD",
+          "startSec": 2818,
+          "endSec": 3068
+        },
+        {
+          "id": "pLvY9M-RcFk-3068",
+          "title": "TOPIC: HOPES AND DREAMS",
+          "startSec": 3068,
+          "endSec": 3966
+        },
+        {
+          "id": "pLvY9M-RcFk-3966",
+          "title": "CALL TIME THE FOURTH",
+          "startSec": 3966,
+          "endSec": 4314
+        },
+        {
+          "id": "pLvY9M-RcFk-4314",
+          "title": "TOPIC: TOILET PAPER",
+          "startSec": 4314,
+          "endSec": 5192
+        },
+        {
+          "id": "pLvY9M-RcFk-5192",
+          "title": "CALL TIME THE FIFTH",
+          "startSec": 5192,
+          "endSec": 5486
+        },
+        {
+          "id": "pLvY9M-RcFk-5486",
+          "title": "TOPIC: CABIN FEVER",
+          "startSec": 5486,
+          "endSec": 6302
+        },
+        {
+          "id": "pLvY9M-RcFk-6302",
+          "title": "CALL TIME THE SIXTH",
+          "startSec": 6302,
+          "endSec": 6549
+        },
+        {
+          "id": "pLvY9M-RcFk-6549",
+          "title": "TOPIC: TWO GIRLS, ONE QUARANTINE",
+          "startSec": 6549,
+          "endSec": 7164
+        },
+        {
+          "id": "pLvY9M-RcFk-7164",
+          "title": "QUARANTINE FUCKING TONIGHT",
+          "startSec": 7164,
+          "endSec": 7592
+        }
+      ]
+    }
+  ]
+}

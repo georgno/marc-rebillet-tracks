@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Marc Rebillet Tracks</title>
+<meta name="description" content="Every improvised Marc Rebillet livestream track, collected from the community's timestamp comments, with links to the exact moment on YouTube." />
+<!-- Where app.js loads the dataset from; the build rewrites ../data/ to data/. -->
+<meta name="tracks-data" content="../data/tracks.json" />
+
+<link rel="stylesheet" href="../vendor/kakao-components/shared/tokens.css" />
+<link rel="stylesheet" href="../vendor/kakao-components/shared/font.css" />
+<link rel="stylesheet" href="../vendor/kakao-components/shared/themes.css" />
+<script src="../vendor/kakao-components/shared/component-api.js"></script>
+<script src="../vendor/kakao-components/shared/page-cloak.js"></script>
+<!-- Without defer: applies a saved theme before first paint. -->
+<script src="../vendor/kakao-components/components/theme-switch/theme-switch.js"></script>
+
+<link rel="stylesheet" href="../vendor/kakao-components/components/tabs/tabs.css" />
+<script src="../vendor/kakao-components/components/header-bar/header-bar.js" defer></script>
+<script src="../vendor/kakao-components/components/text-input/text-input.js" defer></script>
+<script src="../vendor/kakao-components/components/tabs/tabs.js" defer></script>
+<script src="../vendor/kakao-components/components/card/card.js" defer></script>
+<script src="../vendor/kakao-components/components/badge/badge.js" defer></script>
+
+<link rel="stylesheet" href="app.css" />
+<script type="module" src="app.js"></script>
+</head>
+<body>
+  <kakao-header-bar>
+    <strong>Marc Rebillet Tracks</strong>
+    <kakao-theme-switch slot="end"></kakao-theme-switch>
+  </kakao-header-bar>
+
+  <main class="page">
+    <section class="hero" aria-labelledby="hero-title">
+      <h1 id="hero-title">Every improvised track, one list</h1>
+      <p class="lede">
+        Marc Rebillet makes up songs live on stream. Viewers keep track of them in the comments.
+        This page gathers those timestamp lists so you can jump straight to any song on YouTube.
+      </p>
+      <dl class="facts" aria-live="polite">
+        <div><dt>Tracks</dt><dd id="fact-tracks">–</dd></div>
+        <div><dt>Streams</dt><dd id="fact-streams">–</dd></div>
+        <div><dt>Updated</dt><dd id="fact-updated">–</dd></div>
+      </dl>
+    </section>
+
+    <section class="controls" aria-label="Find tracks">
+      <kakao-text-input id="search" type="search" label="Search tracks and streams"
+                        placeholder="Try “coffee” or “gym”" clearable autocomplete="off" spellcheck="false">
+        <svg slot="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+             stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/></svg>
+      </kakao-text-input>
+      <div class="view-row">
+        <kakao-tabs id="view-tabs" role="tablist" aria-label="View">
+          <kakao-tab controls="panel-tracks" selected>All tracks</kakao-tab>
+          <kakao-tab controls="panel-streams">By stream</kakao-tab>
+        </kakao-tabs>
+        <p id="result-count" class="count" role="status"></p>
+      </div>
+    </section>
+
+    <section id="panel-tracks" role="tabpanel" aria-label="All tracks">
+      <ul id="track-list" class="track-list"></ul>
+    </section>
+    <section id="panel-streams" role="tabpanel" aria-label="By stream" hidden>
+      <div id="stream-list" class="stream-list"></div>
+    </section>
+
+    <p id="empty" class="empty" hidden>No track or stream matches your search.</p>
+    <div id="sentinel" aria-hidden="true"></div>
+  </main>
+
+  <footer class="footer">
+    <p>
+      Track names come from YouTube commenters and are credited on each stream.
+      Not affiliated with Marc Rebillet. All music lives on
+      <a href="https://www.youtube.com/@marcrebillet" target="_blank" rel="noopener">his YouTube channel</a>.
+    </p>
+  </footer>
+</body>
+</html>

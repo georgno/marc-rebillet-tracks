@@ -4,11 +4,18 @@
   "private": true,
   "description": "Catalog of Marc Rebillet's improvised livestream tracks, built from community timestamp comments.",
   "type": "module",
-  "engines": { "node": ">=20" },
+  "engines": {
+    "node": ">=20"
+  },
   "scripts": {
     "scrape": "node scripts/scrape.mjs",
     "build": "node scripts/build.mjs",
     "dev": "node scripts/dev.mjs",
     "test": "node --test test/"
+  },
+  "devDependencies": {
+    "clean-css": "5.3.3",
+    "html-minifier-terser": "7.2.0",
+    "terser": "5.51.2"
   }
 }

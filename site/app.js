@@ -1,0 +1,202 @@
+/**
+ * app.js - loads data/tracks.json and renders the catalog.
+ * All text from the dataset goes in through textContent (titles are user-written).
+ */
+
+const CHUNK = 200; // rows (or 20 stream cards) per render step
+const $ = (id) => document.getElementById(id);
+
+/** Tiny element helper: h('a', { href, class: 'x' }, 'text', child). */
+function h(tag, attrs = {}, ...children) {
+  const el = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs)) {
+    if (v === null || v === undefined || v === false) continue;
+    if (k === 'class') el.className = v;
+    else el.setAttribute(k, v === true ? '' : v);
+  }
+  for (const c of children.flat()) {
+    if (c === null || c === undefined || c === false) continue;
+    el.append(c instanceof Node ? c : document.createTextNode(String(c)));
+  }
+  return el;
+}
+
+const fmtTime = (sec) => {
+  const hh = Math.floor(sec / 3600);
+  const mm = Math.floor((sec % 3600) / 60);
+  const ss = String(sec % 60).padStart(2, '0');
+  return hh ? `${hh}:${String(mm).padStart(2, '0')}:${ss}` : `${mm}:${ss}`;
+};
+const fmtNum = (n) => n.toLocaleString('en-US');
+const norm = (s) => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
+const watchUrl = (id, t) => `https://www.youtube.com/watch?v=${id}${t !== undefined ? `&t=${t}s` : ''}`;
+
+// ─── state ──────────────────────────────────────────────────────────────────
+let data = null;
+let allTracks = []; // flat: { ...track, video, key }
+const state = { q: '', view: 'tracks' };
+let pending = []; // nodes (or node factories) still to render
+let target = null; // container they go into
+
+// ─── rendering ──────────────────────────────────────────────────────────────
+function trackRow(t, { withStream }) {
+  const dur = t.endSec !== null ? fmtTime(t.endSec - t.startSec) : '–';
+  return h(
+    'li',
+    {},
+    h(
+      'a',
+      { class: 'track', href: watchUrl(t.video.id, t.startSec), target: '_blank', rel: 'noopener' },
+      h('span', { class: 'track-time' }, fmtTime(t.startSec)),
+      h('span', { class: 'track-title' }, t.title),
+      withStream && h('span', { class: 'track-stream' }, t.video.title, t.video.publishedAt && ` · ${t.video.publishedAt}`),
+      h('span', { class: 'track-dur', 'aria-label': `Duration ${dur}` }, dur),
+    ),
+  );
+}
+
+function attribution(v) {
+  const s = v.source;
+  if (!s) return null;
+  if (s.kind === 'comment') {
+    return h(
+      'p',
+      { class: 'credit' },
+      'Timestamps by ',
+      h('a', { href: `${watchUrl(v.id)}&lc=${s.commentId}`, target: '_blank', rel: 'noopener' }, s.author || 'a viewer'),
+    );
+  }
+  const text = { description: 'Timestamps from the video description', chapters: 'Timestamps from the video chapters', curated: 'Track list curated by hand' };
+  return h('p', { class: 'credit' }, text[s.kind] || '');
+}
+
+function streamCard(v, tracks) {
+  const count = v.status === 'ok' ? `${tracks.length} track${tracks.length === 1 ? '' : 's'}` : null;
+  return h(
+    'kakao-card',
+    { class: 'stream', 'no-glow': true },
+    h('h2', { slot: 'header', class: 'stream-title' }, h('a', { href: watchUrl(v.id), target: '_blank', rel: 'noopener' }, v.title)),
+    h(
+      'div',
+      { class: 'stream-meta' },
+      v.publishedAt && h('span', {}, v.publishedAt),
+      v.durationSec && h('span', {}, fmtTime(v.durationSec)),
+      count && h('kakao-badge', { tone: 'primary' }, count),
+      v.status === 'no-tracklist' && h('kakao-badge', { outline: true }, 'No track list yet'),
+      v.status === 'fetch-error' && h('kakao-badge', { tone: 'danger' }, 'Could not load'),
+    ),
+    tracks.length > 0 && h('ul', { class: 'track-list compact' }, tracks.map((t) => trackRow(t, { withStream: false }))),
+    attribution(v),
+  );
+}
+
+function renderMore() {
+  if (!target || pending.length === 0) return;
+  const step = state.view === 'streams' ? 20 : CHUNK;
+  const frag = document.createDocumentFragment();
+  for (const make of pending.splice(0, step)) frag.append(make());
+  target.append(frag);
+  // The observer only fires on changes: keep filling while the end is still near.
+  requestAnimationFrame(() => {
+    if (pending.length && $('sentinel').getBoundingClientRect().top < innerHeight + 800) renderMore();
+  });
+}
+
+function render() {
+  const q = norm(state.q.trim());
+  const match = (t) => !q || t.key.includes(q);
+
+  $('track-list').replaceChildren();
+  $('stream-list').replaceChildren();
+
+  let shown = 0;
+  if (state.view === 'tracks') {
+    const rows = allTracks.filter(match);
+    shown = rows.length;
+    pending = rows.map((t) => () => trackRow(t, { withStream: true }));
+    target = $('track-list');
+    $('result-count').textContent = q ? `${fmtNum(shown)} of ${fmtNum(allTracks.length)} tracks` : `${fmtNum(shown)} tracks`;
+  } else {
+    const groups = [];
+    for (const v of data.videos) {
+      const tracks = v.tracks.filter((t) => match(t));
+      if (q && tracks.length === 0) continue;
+      groups.push([v, tracks]);
+      shown += tracks.length;
+    }
+    pending = groups.map(([v, tracks]) => () => streamCard(v, tracks));
+    target = $('stream-list');
+    $('result-count').textContent = `${fmtNum(groups.length)} stream${groups.length === 1 ? '' : 's'} · ${fmtNum(shown)} tracks`;
+    shown = groups.length;
+  }
+  $('empty').hidden = shown > 0;
+  renderMore();
+}
+
+// ─── state <-> URL ──────────────────────────────────────────────────────────
+function readUrl() {
+  const p = new URLSearchParams(location.search);
+  state.q = p.get('q') || '';
+  state.view = p.get('view') === 'streams' ? 'streams' : 'tracks';
+}
+function writeUrl() {
+  const p = new URLSearchParams();
+  if (state.q) p.set('q', state.q);
+  if (state.view !== 'tracks') p.set('view', state.view);
+  const qs = p.toString();
+  history.replaceState(null, '', qs ? `?${qs}` : location.pathname);
+}
+
+// ─── boot ───────────────────────────────────────────────────────────────────
+async function load() {
+  const url = document.querySelector('meta[name="tracks-data"]').content;
+  const res = await fetch(url);
+  if (!res.ok) throw new Error(`Could not load ${url} (${res.status})`);
+  data = await res.json();
+  allTracks = data.videos.flatMap((v) =>
+    v.tracks.map((t) => ({ ...t, video: v, key: norm(`${t.title} ${v.title}`) })),
+  );
+  const withTracks = data.videos.filter((v) => v.tracks.length).length;
+  $('fact-tracks').textContent = fmtNum(allTracks.length);
+  $('fact-streams').textContent = fmtNum(withTracks);
+  $('fact-updated').textContent = data.generatedAt.slice(0, 10);
+}
+
+function wire() {
+  readUrl();
+  const search = $('search');
+  const tabs = $('view-tabs');
+  search.value = state.q;
+
+  let timer;
+  search.addEventListener('input', () => {
+    clearTimeout(timer);
+    timer = setTimeout(() => {
+      state.q = search.value;
+      writeUrl();
+      render();
+    }, 100);
+  });
+  tabs.addEventListener('tab-change', (e) => {
+    state.view = e.detail.controls === 'panel-streams' ? 'streams' : 'tracks';
+    writeUrl();
+    render();
+  });
+  if (state.view === 'streams') customElements.whenDefined('kakao-tabs').then(() => tabs.select('panel-streams'));
+
+  new IntersectionObserver((entries) => entries.some((e) => e.isIntersecting) && renderMore(), {
+    rootMargin: '800px 0px',
+  }).observe($('sentinel'));
+}
+
+const ready = load()
+  .then(() => {
+    wire();
+    render();
+  })
+  .catch((err) => {
+    $('empty').hidden = false;
+    $('empty').textContent = err.message;
+    console.error(err);
+  });
+window.kakaoCloak?.wait?.(ready);
