@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Marc Rebillet track dataset",
+  "type": "object",
+  "required": ["schemaVersion", "generatedAt", "channel", "videos"],
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "generatedAt": { "type": "string", "minLength": 20 },
+    "channel": {
+      "type": "object",
+      "required": ["handle", "url"],
+      "additionalProperties": false,
+      "properties": {
+        "handle": { "type": "string" },
+        "url": { "type": "string" }
+      }
+    },
+    "videos": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "title", "publishedAt", "durationSec", "status", "source", "tracks"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "type": "string", "pattern": "^[A-Za-z0-9_-]{11}$" },
+          "title": { "type": "string" },
+          "publishedAt": { "type": ["string", "null"], "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+          "durationSec": { "type": ["integer", "null"], "minimum": 0 },
+          "status": { "enum": ["ok", "no-tracklist", "fetch-error"] },
+          "source": {
+            "type": ["object", "null"],
+            "required": ["kind"],
+            "additionalProperties": false,
+            "properties": {
+              "kind": { "enum": ["description", "chapters", "comment", "curated"] },
+              "author": { "type": ["string", "null"] },
+              "commentId": { "type": "string" },
+              "likes": { "type": "integer", "minimum": 0 }
+            }
+          },
+          "tracks": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["id", "title", "startSec", "endSec"],
+              "additionalProperties": false,
+              "properties": {
+                "id": { "type": "string" },
+                "title": { "type": "string", "minLength": 1 },
+                "startSec": { "type": "integer", "minimum": 0 },
+                "endSec": { "type": ["integer", "null"], "minimum": 0 }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

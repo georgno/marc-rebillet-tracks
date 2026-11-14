@@ -9,11 +9,11 @@
 
 ## 2. Parsing and dataset core (pure, offline)
 
-- [ ] 2.1 Implement timestamp line parsing in `scripts/lib/parse.mjs` (formats, title cleanup, timestamp-after-title); verify with `test/parse.test.mjs` covering every parsing scenario in the track-harvesting spec
-- [ ] 2.2 Implement candidate scoring and source selection (≥3 lines, tie-break description → chapters → uploader → likes, `no-tracklist`); verify with unit tests for both selection scenarios and every tie-break
-- [ ] 2.3 Implement sorting, dedup, end-time derivation and out-of-range removal; verify with unit tests for the derived end time and out-of-range scenarios
-- [ ] 2.4 Write `data/schema.json` and `scripts/lib/dataset.mjs` (assemble video entries, stable `<videoId>-<startSec>` ids, deterministic serialization, built-in validator); verify that a unit test serializing twice gives byte-identical output apart from `generatedAt`, and that an invalid document fails validation
-- [ ] 2.5 Implement override application (`exclude`, `source`, `rename`, `tracks`); verify with unit tests for the forced-source and excluded-video scenarios
+- [x] 2.1 Implement timestamp line parsing in `scripts/lib/parse.mjs` (formats, title cleanup, timestamp-after-title); verify with `test/parse.test.mjs` covering every parsing scenario in the track-harvesting spec
+- [x] 2.2 Implement candidate scoring and source selection (≥3 lines, tie-break description → chapters → uploader → likes, `no-tracklist`); verify with unit tests for both selection scenarios and every tie-break
+- [x] 2.3 Implement sorting, dedup, end-time derivation and out-of-range removal; verify with unit tests for the derived end time and out-of-range scenarios
+- [x] 2.4 Write `data/schema.json` and `scripts/lib/dataset.mjs` (assemble video entries, stable `<videoId>-<startSec>` ids, deterministic serialization, built-in validator); verify that a unit test serializing twice gives byte-identical output apart from `generatedAt`, and that an invalid document fails validation
+- [x] 2.5 Implement override application (`exclude`, `source`, `rename`, `tracks`); verify with unit tests for the forced-source and excluded-video scenarios
 
 ## 3. YouTube harvesting
 
