@@ -145,7 +145,15 @@ a {
   margin: 8px -14px 0;
 }
 .track-list.compact .track {
-  grid-template-areas: 'title dur';
+  grid-template-columns: 2em minmax(0, 1fr) auto;
+  grid-template-areas: 'num title dur';
+}
+.track-num {
+  grid-area: num;
+  color: var(--kakao-color-muted);
+  font-size: 0.85em;
+  font-variant-numeric: tabular-nums;
+  text-align: end;
 }
 
 /* ─── stream cards ─────────────────────────────────────────────────────── */

@@ -44,10 +44,11 @@ function trackRow(t, { withStream }) {
   const dur = t.endSec !== null ? fmtTime(t.endSec - t.startSec) : '–';
   return h(
     'li',
-    {},
+    { value: withStream ? null : t.n },
     h(
       'a',
       { class: 'track', href: watchUrl(t.video.id, t.startSec), target: '_blank', rel: 'noopener' },
+      !withStream && h('span', { class: 'track-num', 'aria-hidden': 'true' }, t.n),
       h('span', { class: 'track-title' }, t.title),
       withStream &&
         h(
@@ -99,7 +100,7 @@ function streamCard(v, tracks) {
       v.status === 'fetch-error' && h('kakao-badge', { tone: 'danger' }, 'Could not load'),
     ),
     attribution(v),
-    tracks.length > 0 && h('ul', { class: 'track-list compact' }, tracks.map((t) => trackRow(t, { withStream: false }))),
+    tracks.length > 0 && h('ol', { class: 'track-list compact' }, tracks.map((t) => trackRow(t, { withStream: false }))),
   );
 }
 
@@ -167,7 +168,7 @@ async function load() {
   if (!res.ok) throw new Error(`Could not load ${url} (${res.status})`);
   data = await res.json();
   allTracks = data.videos.flatMap((v) =>
-    v.tracks.map((t) => ({ ...t, video: v, key: norm(`${t.title} ${v.title}`) })),
+    v.tracks.map((t, i) => ({ ...t, n: i + 1, video: v, key: norm(`${t.title} ${v.title}`) })),
   );
   tracksByVideo = new Map(data.videos.map((v) => [v.id, []]));
   for (const t of allTracks) tracksByVideo.get(t.video.id).push(t);
