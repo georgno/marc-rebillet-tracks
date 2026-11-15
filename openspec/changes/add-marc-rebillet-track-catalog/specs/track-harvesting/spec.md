@@ -33,11 +33,19 @@ For each eligible video the harvester SHALL consider the video description, YouT
 - **THEN** the video is recorded with zero tracks and status `no-tracklist`
 
 ### Requirement: Timestamp line parsing
-The harvester SHALL parse timestamps written as `M:SS`, `MM:SS` or `H:MM:SS` anywhere on a line. The rest of the line, with list markers, separators (`-`, `–`, `|`, `:`) and surrounding whitespace stripped, SHALL become the track title. Lines without a timestamp SHALL be ignored, and a time of day (followed by am/pm or a time zone) SHALL NOT count as a timestamp.
+The harvester SHALL parse timestamps written as `M:SS`, `MM:SS`, `MMM:SS` or `H:MM:SS` anywhere on a line, and a start–end range (`[1:55 - 12:45]`) anywhere on a line as one track. The rest of the line, with list markers, separators (`-`, `–`, `|`, `:`) and surrounding whitespace stripped, SHALL become the track title. Lines without a timestamp SHALL be ignored, and a time of day (followed by am/pm or a time zone) SHALL NOT count as a timestamp.
 
 #### Scenario: Common formats
 - **WHEN** a comment contains the lines `0:00 intro`, `12:34 - Coffee Song` and `1:02:03 | Gym Bro Anthem`
 - **THEN** tracks start at 0, 754 and 3723 seconds, with titles `intro`, `Coffee Song` and `Gym Bro Anthem`
+
+#### Scenario: Range after the title
+- **WHEN** a comment line reads `2.Waiting On The Bus [1:55 - 12:45]`
+- **THEN** a track titled `Waiting On The Bus` starting at 115 seconds and ending at 765 seconds is produced
+
+#### Scenario: Part lines continue a song
+- **WHEN** a line `(part 2) FEAT. NORY [62:20 - 63:56]` follows the track `COLAB OF A LIFETIME`
+- **THEN** the track is titled `COLAB OF A LIFETIME (part 2) FEAT. NORY`
 
 #### Scenario: Clock times in a story comment
 - **WHEN** a comment tells a story with lines like `5:09 pm EST: on the phone with my sister` and `1:29p we leave`
@@ -48,7 +56,7 @@ The harvester SHALL parse timestamps written as `M:SS`, `MM:SS` or `H:MM:SS` any
 - **THEN** a track titled `Mushroom Song` starting at 2710 seconds is produced
 
 ### Requirement: Track ordering and end times
-Tracks of one video SHALL be sorted by start time, and exact duplicate start times SHALL be merged. Each track's end time SHALL be the next track's start time, and the last track SHALL end at the video duration. A timestamp beyond the video duration SHALL be discarded.
+Tracks of one video SHALL be sorted by start time, and exact duplicate start times SHALL be merged. Each track's end time SHALL be the end its list gives explicitly when that falls before the next track's start; otherwise the next track's start time, and for the last track the video duration. A timestamp beyond the video duration SHALL be discarded.
 
 #### Scenario: Derived end time
 - **WHEN** tracks start at 600 s and 900 s in a 3600 s video
