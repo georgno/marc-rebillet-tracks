@@ -10,6 +10,9 @@ export const MIN_LINES = 3;
 // H:MM:SS, MM:SS or M:SS, not glued to other digits or digit-colon pairs ("3:15:" still matches).
 const TS = /(?<!\d|\d:)(?:(\d{1,2}):)?(\d{1,2}):(\d{2})(?!\d|:\d)/g;
 
+// Text right after a time that makes it a time of day: am/pm, a.m., "p", EST…
+const CLOCK = /^(?:\s?[ap]\.?m\b\.?|[ap](?![a-z])|\s?(?:[ecmp][sd]t|utc|gmt)\b)/i; // bare a/p only when glued on ("1:29p")
+
 // Characters stripped from the start and end of a title.
 const EDGE = /^[\s\-–—|:•·*>~=_.,;]+|[\s\-–—|:•·*>~=_.,;]+$/g;
 
@@ -47,7 +50,9 @@ export function cleanTitle(text) {
  * timestamp leads the line (ranges like "12:00 - 15:30 Song").
  */
 export function parseLine(line) {
-  const matches = [...line.matchAll(TS)];
+  // Clock times ("5:09 pm EST", "1:29p") are not video timestamps: people use
+  // them to tell a story of their day, not to mark the stream.
+  const matches = [...line.matchAll(TS)].filter((m) => !CLOCK.test(line.slice(m.index + m[0].length)));
   if (matches.length === 0) return null;
   const first = matches[0];
   const leading = cleanTitle(line.slice(0, first.index)) === '';

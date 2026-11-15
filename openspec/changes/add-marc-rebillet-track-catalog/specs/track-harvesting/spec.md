@@ -33,11 +33,15 @@ For each eligible video the harvester SHALL consider the video description, YouT
 - **THEN** the video is recorded with zero tracks and status `no-tracklist`
 
 ### Requirement: Timestamp line parsing
-The harvester SHALL parse timestamps written as `M:SS`, `MM:SS` or `H:MM:SS` anywhere on a line. The rest of the line, with list markers, separators (`-`, `–`, `|`, `:`) and surrounding whitespace stripped, SHALL become the track title. Lines without a timestamp SHALL be ignored.
+The harvester SHALL parse timestamps written as `M:SS`, `MM:SS` or `H:MM:SS` anywhere on a line. The rest of the line, with list markers, separators (`-`, `–`, `|`, `:`) and surrounding whitespace stripped, SHALL become the track title. Lines without a timestamp SHALL be ignored, and a time of day (followed by am/pm or a time zone) SHALL NOT count as a timestamp.
 
 #### Scenario: Common formats
 - **WHEN** a comment contains the lines `0:00 intro`, `12:34 - Coffee Song` and `1:02:03 | Gym Bro Anthem`
 - **THEN** tracks start at 0, 754 and 3723 seconds, with titles `intro`, `Coffee Song` and `Gym Bro Anthem`
+
+#### Scenario: Clock times in a story comment
+- **WHEN** a comment tells a story with lines like `5:09 pm EST: on the phone with my sister` and `1:29p we leave`
+- **THEN** none of those lines produce a track
 
 #### Scenario: Timestamp after the title
 - **WHEN** a line reads `Mushroom Song 45:10`

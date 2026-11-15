@@ -118,3 +118,15 @@ test('automatic chapters with more lines do not beat a song comment', () => {
   const comments = [{ id: 'songs', text: lines(18), like_count: 86, parent: 'root' }];
   assert.equal(selectSource(candidatesFromInfo(info({ chapters, comments }))).best.commentId, 'songs');
 });
+
+test('clock times (am/pm, time zones) are not timestamps', () => {
+  assert.equal(parseLine('5:09 pm EST: home in NJ, on the phone with my sister'), null);
+  assert.equal(parseLine('11:39am: Big Daddy replies'), null);
+  assert.equal(parseLine('1:29p we leave'), null);
+  assert.equal(parseLine('3:00 a.m. still up'), null);
+  assert.equal(parseLine('8:00 EST doors open'), null);
+  // …but words that merely start with a or p after a timestamp still count.
+  assert.deepEqual(parseLine('12:34 a song about pizza'), { startSec: 754, title: 'a song about pizza' });
+  assert.deepEqual(parseLine('4:20 Party Time'), { startSec: 260, title: 'Party Time' });
+  assert.deepEqual(parseLine('4:20 pmurt'), { startSec: 260, title: 'pmurt' });
+});

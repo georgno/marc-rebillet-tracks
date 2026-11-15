@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-15T05:14:03.578Z",
+  "generatedAt": "2026-11-15T10:51:23.243Z",
   "channel": {
     "handle": "@marcrebillet",
     "url": "https://www.youtube.com/@marcrebillet"
@@ -5947,64 +5947,115 @@
       ],
       "status": "ok",
       "source": {
-        "kind": "comment",
-        "author": "@seren-tonin",
-        "commentId": "UgyycCnReUVelEfcxhN4AaABAg",
-        "likes": 84
+        "kind": "chapters"
       },
       "tracks": [
         {
-          "id": "qkWISiMPsA0-89",
-          "title": "pm EST: Big daddy picks us up and we load ourselves, our kids, a ziploc baggie of hard boiled eggs, and six sticks of string cheese into the car",
-          "startSec": 89,
-          "endSec": 150
+          "id": "qkWISiMPsA0-0",
+          "title": "Opening performance",
+          "startSec": 0,
+          "endSec": 284
         },
         {
-          "id": "qkWISiMPsA0-150",
-          "title": "pm EST: We arrive a block away from Union Square, Big Daddy parks with ease, grabs his trumpet out of the trunk we pour out of the car, run inside a pub to pee, then hightail it to the park to witness the Loop Daddy live",
-          "startSec": 150,
-          "endSec": 187
+          "id": "qkWISiMPsA0-284",
+          "title": "Blood-themed freestyle",
+          "startSec": 284,
+          "endSec": 858
         },
         {
-          "id": "qkWISiMPsA0-187",
-          "title": "pm: I give my almost-ten-yr-old daughter a 20 and steer her through the crowd shouting “excuse me, excuse me… She wants to give Marc a tip! “",
-          "startSec": 187,
-          "endSec": 191
+          "id": "qkWISiMPsA0-858",
+          "title": "Penis-themed interaction",
+          "startSec": 858,
+          "endSec": 1133
         },
         {
-          "id": "qkWISiMPsA0-191",
-          "title": "pm: we proceed to have one of the best days of our lives, EVER",
-          "startSec": 191,
-          "endSec": 309
+          "id": "qkWISiMPsA0-1133",
+          "title": "Vampiric love song",
+          "startSec": 1133,
+          "endSec": 1475
         },
         {
-          "id": "qkWISiMPsA0-309",
-          "title": "pm EST: home in NJ, on the phone with my sister who’s in Austin, trying to figure out how to get my kids and I to Marc’s “We Outside 6” tomorrow",
-          "startSec": 309,
-          "endSec": 347
+          "id": "qkWISiMPsA0-1475",
+          "title": "Spotlighting community",
+          "startSec": 1475,
+          "endSec": 1785
         },
         {
-          "id": "qkWISiMPsA0-347",
-          "title": "pm EST: Solemnly decide it’s too difficult to orchestrate with the kids…decide to stay home and watch the live stream while internally sulking",
-          "startSec": 347,
-          "endSec": 697
+          "id": "qkWISiMPsA0-1785",
+          "title": "Final musical number",
+          "startSec": 1785,
+          "endSec": 2201
         },
         {
-          "id": "qkWISiMPsA0-697",
-          "title": "am EST- phone rings. It’s my brother Big Daddy, whom I haven’t seen in over a year, asking what I’m doing today",
-          "startSec": 697,
-          "endSec": 698
+          "id": "qkWISiMPsA0-2201",
+          "title": "Crowd interactions",
+          "startSec": 2201,
+          "endSec": 2821
         },
         {
-          "id": "qkWISiMPsA0-698",
-          "title": "am EST",
-          "startSec": 698,
-          "endSec": 699
+          "id": "qkWISiMPsA0-2821",
+          "title": "Meeting other artists",
+          "startSec": 2821,
+          "endSec": 3192
         },
         {
-          "id": "qkWISiMPsA0-699",
-          "title": "am: Big Daddy replies, “sounds like a very specific adventure.”",
-          "startSec": 699,
+          "id": "qkWISiMPsA0-3192",
+          "title": "Mandy Mayhem duet",
+          "startSec": 3192,
+          "endSec": 3841
+        },
+        {
+          "id": "qkWISiMPsA0-3841",
+          "title": "Surprise birthday shoutout",
+          "startSec": 3841,
+          "endSec": 4443
+        },
+        {
+          "id": "qkWISiMPsA0-4443",
+          "title": "Brooklyn United collab",
+          "startSec": 4443,
+          "endSec": 5072
+        },
+        {
+          "id": "qkWISiMPsA0-5072",
+          "title": "Jams with Big Daddy",
+          "startSec": 5072,
+          "endSec": 5778
+        },
+        {
+          "id": "qkWISiMPsA0-5778",
+          "title": "Closing freestyle",
+          "startSec": 5778,
+          "endSec": 6411
+        },
+        {
+          "id": "qkWISiMPsA0-6411",
+          "title": "Film promotion and thanks",
+          "startSec": 6411,
+          "endSec": 6935
+        },
+        {
+          "id": "qkWISiMPsA0-6935",
+          "title": "Post-show meet and greet",
+          "startSec": 6935,
+          "endSec": 7254
+        },
+        {
+          "id": "qkWISiMPsA0-7254",
+          "title": "Fan stories and photos",
+          "startSec": 7254,
+          "endSec": 8012
+        },
+        {
+          "id": "qkWISiMPsA0-8012",
+          "title": "Shoutouts and autographs",
+          "startSec": 8012,
+          "endSec": 8364
+        },
+        {
+          "id": "qkWISiMPsA0-8364",
+          "title": "Final fan conversations",
+          "startSec": 8364,
           "endSec": 9389
         }
       ]
@@ -14667,46 +14718,91 @@
       ],
       "status": "ok",
       "source": {
-        "kind": "comment",
-        "author": "@kbrown2",
-        "commentId": "UgyB4cR8TQztUjAscPV4AaABAg",
-        "likes": 40
+        "kind": "chapters"
       },
       "tracks": [
         {
-          "id": "hrbielT80bE-2174",
-          "title": "the beginning of something BEAUTIFUL!!!",
-          "startSec": 2174,
-          "endSec": 2355
+          "id": "hrbielT80bE-0",
+          "title": "Audio setup and technical check",
+          "startSec": 0,
+          "endSec": 351
         },
         {
-          "id": "hrbielT80bE-2355",
-          "title": "notice the slight thrusting motion(means he's feeling around)",
-          "startSec": 2355,
-          "endSec": 2411
+          "id": "hrbielT80bE-351",
+          "title": "Discussions on skin and body",
+          "startSec": 351,
+          "endSec": 795
         },
         {
-          "id": "hrbielT80bE-2411",
-          "title": "he sprinkles a lil sauce on it",
-          "startSec": 2411,
-          "endSec": 2433
+          "id": "hrbielT80bE-795",
+          "title": "The cereal and body metaphor",
+          "startSec": 795,
+          "endSec": 976
         },
         {
-          "id": "hrbielT80bE-2433",
-          "title": "he adds a fonky bass line",
-          "startSec": 2433,
-          "endSec": 2483
+          "id": "hrbielT80bE-976",
+          "title": "Using new audio equipment",
+          "startSec": 976,
+          "endSec": 1793
         },
         {
-          "id": "hrbielT80bE-2483",
-          "title": "he adds a few keys to accent it nicely",
-          "startSec": 2483,
-          "endSec": 2514
+          "id": "hrbielT80bE-1793",
+          "title": "Emotional audio experimentation",
+          "startSec": 1793,
+          "endSec": 1946
         },
         {
-          "id": "hrbielT80bE-2514",
-          "title": "notice the stirring motion of his arms... Marc knows he's cooked up something HOT!!! You're a true gift my man!",
-          "startSec": 2514,
+          "id": "hrbielT80bE-1946",
+          "title": "Final audio balancing check",
+          "startSec": 1946,
+          "endSec": 2278
+        },
+        {
+          "id": "hrbielT80bE-2278",
+          "title": "Emotional reflections on connection",
+          "startSec": 2278,
+          "endSec": 2871
+        },
+        {
+          "id": "hrbielT80bE-2871",
+          "title": "Driving Tour 2020 announcement",
+          "startSec": 2871,
+          "endSec": 3284
+        },
+        {
+          "id": "hrbielT80bE-3284",
+          "title": "Memorial Day discussions",
+          "startSec": 3284,
+          "endSec": 3607
+        },
+        {
+          "id": "hrbielT80bE-3607",
+          "title": "Tour logistical challenges",
+          "startSec": 3607,
+          "endSec": 4303
+        },
+        {
+          "id": "hrbielT80bE-4303",
+          "title": "Ayahuasca and reality trip",
+          "startSec": 4303,
+          "endSec": 4487
+        },
+        {
+          "id": "hrbielT80bE-4487",
+          "title": "Closing gratitude and high energy",
+          "startSec": 4487,
+          "endSec": 5038
+        },
+        {
+          "id": "hrbielT80bE-5038",
+          "title": "Philosophical thoughts on highs and lows",
+          "startSec": 5038,
+          "endSec": 5385
+        },
+        {
+          "id": "hrbielT80bE-5385",
+          "title": "Final farewell and tour recap",
+          "startSec": 5385,
           "endSec": 5692
         }
       ]
