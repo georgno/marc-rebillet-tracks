@@ -48,7 +48,6 @@ function trackRow(t, { withStream }) {
     h(
       'a',
       { class: 'track', href: watchUrl(t.video.id, t.startSec), target: '_blank', rel: 'noopener' },
-      h('span', { class: 'track-time' }, fmtTime(t.startSec)),
       h('span', { class: 'track-title' }, t.title),
       withStream &&
         h(

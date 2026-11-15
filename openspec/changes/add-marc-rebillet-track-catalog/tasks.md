@@ -26,7 +26,7 @@
 ## 4. Catalog site
 
 - [ ] 4.1 Create `site/index.html` that loads the kakao shared CSS/JS and the components it needs (header-bar, theme-switch, text-input, tabs, card, badge, button) from `../vendor/kakao-components/`, with page-cloak loaded per kakao rules; verify that the page opens from a static server at the repo root without console errors
-- [ ] 4.2 Implement `site/app.js` data loading and the All tracks view (row content, newest-first order, chunked rendering); verify in the browser that the first rows show the title, stream, date, start and duration in the formats from the spec
+- [ ] 4.2 Implement `site/app.js` data loading and the All tracks view (row content, newest-first order, chunked rendering); verify in the browser that the first rows show the title, stream, date and duration (no start time) as in the spec
 - [ ] 4.3 Implement accent- and case-insensitive debounced search with a result count and an empty state; verify that typing "coffee" and a nonsense string give the results described in the spec
 - [ ] 4.4 Implement the By-stream view with tabs: stream cards with track count badges, a full video link, a `no-tracklist` note and source attribution (comment author link, description, chapters, curated); verify that switching tabs keeps the active search and that a stream credits its commenter
 - [ ] 4.5 Add the YouTube deep links (`&t=<s>s`, new tab) and URL state sync (`?q=&view=`); verify that opening `?q=gym&view=streams` restores that state and that a track link opens at the correct second

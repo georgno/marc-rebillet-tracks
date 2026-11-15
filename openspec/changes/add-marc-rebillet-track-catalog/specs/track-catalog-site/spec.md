@@ -7,11 +7,11 @@ Presents the harvested track dataset as a static, searchable web page, so visito
 ## ADDED Requirements
 
 ### Requirement: All tracks view
-The site SHALL show every track from the dataset in a list. Each row SHALL show the track title, its stream's title and date, its start time (`H:MM:SS`) and its duration. The list SHALL be sorted newest stream first by default, with tracks in stream order.
+The site SHALL show every track from the dataset in a list. Each row SHALL show the track title, its stream's title and date, and its duration. The start time SHALL NOT be shown; the row's link carries it (see YouTube deep links). The list SHALL be sorted newest stream first by default, with tracks in stream order.
 
 #### Scenario: Track row content
 - **WHEN** the dataset has a 4-minute track "Coffee Song" at 12:34 in stream "Live from NYC" dated 2025-03-01
-- **THEN** its row shows "Coffee Song", "Live from NYC", "2025-03-01", "12:34" and "4:00"
+- **THEN** its row shows "Coffee Song", "Live from NYC", "2025-03-01" and "4:00", and no "12:34"
 
 ### Requirement: Search
 The site SHALL provide a text search that filters tracks while the user types. Matching SHALL be case- and accent-insensitive against the track title and stream title. The number of matching tracks SHALL be shown.

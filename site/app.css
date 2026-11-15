@@ -104,10 +104,10 @@ a {
 }
 .track {
   display: grid;
-  grid-template-columns: 5.5em minmax(0, 1fr) auto;
+  grid-template-columns: minmax(0, 1fr) auto;
   grid-template-areas:
-    'time title dur'
-    'time stream dur';
+    'title dur'
+    'stream dur';
   column-gap: 12px;
   align-items: baseline;
   padding: 10px 14px;
@@ -118,12 +118,6 @@ a {
 }
 .track:focus-visible {
   outline-offset: -2px;
-}
-.track-time {
-  grid-area: time;
-  color: var(--kakao-color-primary);
-  font-variant-numeric: tabular-nums;
-  font-weight: 600;
 }
 .track-title {
   grid-area: title;
@@ -151,7 +145,7 @@ a {
   margin: 8px -14px 0;
 }
 .track-list.compact .track {
-  grid-template-areas: 'time title dur';
+  grid-template-areas: 'title dur';
 }
 
 /* ─── stream cards ─────────────────────────────────────────────────────── */
@@ -213,7 +207,6 @@ a {
 
 @media (max-width: 520px) {
   .track {
-    grid-template-columns: 4.6em minmax(0, 1fr) auto;
     padding: 10px 12px;
   }
 }
