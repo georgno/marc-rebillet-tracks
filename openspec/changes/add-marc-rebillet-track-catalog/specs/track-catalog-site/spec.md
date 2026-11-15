@@ -82,8 +82,8 @@ Each stream's track list SHALL credit its source: for a comment, the commenter's
 The current search text and view SHALL be reflected in the URL (query string or hash), and opening such a URL SHALL restore that state.
 
 #### Scenario: Shared search link
-- **WHEN** a user opens the site URL with `?q=gym&view=streams`
-- **THEN** the By-stream view is shown filtered by "gym"
+- **WHEN** a user opens the site URL with `?q=daddy&view=streams`
+- **THEN** the By-stream view is shown filtered by "daddy"
 
 ### Requirement: Dataset facts
 The site SHALL show the total number of tracks and streams, and when the dataset was last generated.
