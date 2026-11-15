@@ -180,9 +180,17 @@ a {
   font-variant-numeric: tabular-nums;
 }
 .credit {
-  margin: 12px 0 0;
-  color: var(--kakao-color-muted);
-  font-size: 0.85em;
+  margin: 8px 0 0;
+  color: var(--kakao-color-text-soft);
+  font-size: 0.9em;
+}
+.credit a {
+  color: var(--kakao-color-primary);
+  font-weight: 600;
+  text-decoration: none;
+}
+.credit a:hover {
+  text-decoration: underline;
 }
 
 /* ─── misc ─────────────────────────────────────────────────────────────── */

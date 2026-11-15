@@ -49,7 +49,15 @@ function trackRow(t, { withStream }) {
       { class: 'track', href: watchUrl(t.video.id, t.startSec), target: '_blank', rel: 'noopener' },
       h('span', { class: 'track-time' }, fmtTime(t.startSec)),
       h('span', { class: 'track-title' }, t.title),
-      withStream && h('span', { class: 'track-stream' }, t.video.title, t.video.publishedAt && ` · ${t.video.publishedAt}`),
+      withStream &&
+        h(
+          'span',
+          { class: 'track-stream' },
+          t.video.title,
+          t.video.publishedAt && ` · ${t.video.publishedAt}`,
+          // Plain text here: the row is already a link, links can't nest.
+          t.video.source?.kind === 'comment' && h('span', { class: 'track-credit' }, ` · timestamps by ${t.video.source.author || 'a viewer'}`),
+        ),
       h('span', { class: 'track-dur', 'aria-label': `Duration ${dur}` }, dur),
     ),
   );
@@ -62,8 +70,13 @@ function attribution(v) {
     return h(
       'p',
       { class: 'credit' },
-      'Timestamps by ',
-      h('a', { href: `${watchUrl(v.id)}&lc=${s.commentId}`, target: '_blank', rel: 'noopener' }, s.author || 'a viewer'),
+      'Timestamps compiled by ',
+      h(
+        'a',
+        { href: `${watchUrl(v.id)}&lc=${s.commentId}`, target: '_blank', rel: 'noopener', title: 'Open their comment on YouTube' },
+        s.author || 'a viewer',
+      ),
+      ' — thank you!',
     );
   }
   const text = { description: 'Timestamps from the video description', chapters: 'Timestamps from the video chapters', curated: 'Track list curated by hand' };
@@ -85,8 +98,8 @@ function streamCard(v, tracks) {
       v.status === 'no-tracklist' && h('kakao-badge', { outline: true }, 'No track list yet'),
       v.status === 'fetch-error' && h('kakao-badge', { tone: 'danger' }, 'Could not load'),
     ),
-    tracks.length > 0 && h('ul', { class: 'track-list compact' }, tracks.map((t) => trackRow(t, { withStream: false }))),
     attribution(v),
+    tracks.length > 0 && h('ul', { class: 'track-list compact' }, tracks.map((t) => trackRow(t, { withStream: false }))),
   );
 }
 
