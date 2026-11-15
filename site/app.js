@@ -34,6 +34,7 @@ const watchUrl = (id, t) => `https://www.youtube.com/watch?v=${id}${t !== undefi
 // ─── state ──────────────────────────────────────────────────────────────────
 let data = null;
 let allTracks = []; // flat: { ...track, video, key }
+let tracksByVideo = new Map(); // video id -> the same enriched tracks, in stream order
 const state = { q: '', view: 'tracks' };
 let pending = []; // nodes (or node factories) still to render
 let target = null; // container they go into
@@ -132,7 +133,7 @@ function render() {
   } else {
     const groups = [];
     for (const v of data.videos) {
-      const tracks = v.tracks.filter((t) => match(t));
+      const tracks = (tracksByVideo.get(v.id) || []).filter(match);
       if (q && tracks.length === 0) continue;
       groups.push([v, tracks]);
       shown += tracks.length;
@@ -169,6 +170,8 @@ async function load() {
   allTracks = data.videos.flatMap((v) =>
     v.tracks.map((t) => ({ ...t, video: v, key: norm(`${t.title} ${v.title}`) })),
   );
+  tracksByVideo = new Map(data.videos.map((v) => [v.id, []]));
+  for (const t of allTracks) tracksByVideo.get(t.video.id).push(t);
   const withTracks = data.videos.filter((v) => v.tracks.length).length;
   $('fact-tracks').textContent = fmtNum(allTracks.length);
   $('fact-streams').textContent = fmtNum(withTracks);
