@@ -42,7 +42,7 @@
 - [x] 5.2 Add build failure checks (missing or invalid dataset, missing kakao file with a `git submodule update --init` hint); verify each by temporarily breaking it and checking for a non-zero exit with the expected message
 - [x] 5.3 Implement `scripts/dev.mjs` (build, serve `dist/` on a local port, rebuild on changes to `site/` or `data/`); verify that editing `site/app.css` shows up after a reload
 - [x] 5.4 Verify sub-path serving: serve the parent of a copy at `/marc-rebillet-tracks/` and check that the network tab has no 404s
-- [ ] 5.5 Add `.github/workflows/pages.yml` (checkout with submodules, Node 22, `npm ci`, `npm test`, `npm run build`, upload, deploy) and document the build and deploy in README; verify that the workflow passes `actionlint` (or a dry read) and that the README steps work on a fresh clone
+- [x] 5.5 Add `.github/workflows/pages.yml` (checkout with submodules, Node 22, `npm ci`, `npm test`, `npm run build`, upload, deploy) and document the build and deploy in README; verify that the workflow passes `actionlint` (or a dry read) and that the README steps work on a fresh clone
 - [ ] 5.6 (Deferred by the user: Pages is turned on later.) Check the account plan, then enable Pages with `gh api -X POST repos/georgno/marc-rebillet-tracks/pages -f build_type=workflow`. If the private repo is refused on the Free plan, stop and ask the user whether to make the repo public. Verify that `gh api repos/georgno/marc-rebillet-tracks/pages` returns `build_type: workflow`
 
 ## 6. End-to-end check
