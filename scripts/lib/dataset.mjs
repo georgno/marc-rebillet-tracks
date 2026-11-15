@@ -52,9 +52,13 @@ export function buildVideoEntry(info, overrides = EMPTY_OVERRIDES) {
   let best;
   let runnerUp = null;
 
-  // 2. A forced source comment.
-  if (o.source[info.id]) {
-    best = candidates.find((c) => c.kind === 'comment' && c.commentId === o.source[info.id]) || null;
+  // 2. A forced source: a comment id, or "description" / "chapters" / "none".
+  const forced = o.source[info.id];
+  if (forced) {
+    best =
+      forced === 'none'
+        ? null
+        : candidates.find((c) => (c.kind === 'comment' ? c.commentId === forced : c.kind === forced)) || null;
     if (best && best.tracks.length === 0) best = null;
   } else {
     ({ best, runnerUp } = selectSource(candidates));

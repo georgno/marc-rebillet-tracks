@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-15T00:52:32.742Z",
+  "generatedAt": "2026-11-15T05:14:03.578Z",
   "channel": {
     "handle": "@marcrebillet",
     "url": "https://www.youtube.com/@marcrebillet"
@@ -3935,139 +3935,124 @@
       ],
       "status": "ok",
       "source": {
-        "kind": "chapters"
+        "kind": "comment",
+        "author": "@ljubitje",
+        "commentId": "UgxqVoy5LlA5cTwGZK14AaABAg",
+        "likes": 399
       },
       "tracks": [
         {
-          "id": "Ntif73V9lro-0",
-          "title": "Setting up the live stream",
-          "startSec": 0,
-          "endSec": 313
+          "id": "Ntif73V9lro-122",
+          "title": "I'm Just Warming Up",
+          "startSec": 122,
+          "endSec": 1225
         },
         {
-          "id": "Ntif73V9lro-313",
-          "title": "Warming up with music",
-          "startSec": 313,
-          "endSec": 629
+          "id": "Ntif73V9lro-1225",
+          "title": "We're Skipping School (Skip It)",
+          "startSec": 1225,
+          "endSec": 1735
         },
         {
-          "id": "Ntif73V9lro-629",
-          "title": "Interacting with the audience",
-          "startSec": 629,
-          "endSec": 1039
+          "id": "Ntif73V9lro-1735",
+          "title": "Jon Ham (bass)",
+          "startSec": 1735,
+          "endSec": 2033
         },
         {
-          "id": "Ntif73V9lro-1039",
-          "title": "Meeting young fans",
-          "startSec": 1039,
-          "endSec": 1526
+          "id": "Ntif73V9lro-2033",
+          "title": "Loop Story (saxophone)",
+          "startSec": 2033,
+          "endSec": 2706
         },
         {
-          "id": "Ntif73V9lro-1526",
-          "title": "More school skippers",
-          "startSec": 1526,
-          "endSec": 1853
+          "id": "Ntif73V9lro-2706",
+          "title": "The Duration of the Set",
+          "startSec": 2706,
+          "endSec": 2767
         },
         {
-          "id": "Ntif73V9lro-1853",
-          "title": "Loop League musical act",
-          "startSec": 1853,
-          "endSec": 2263
+          "id": "Ntif73V9lro-2767",
+          "title": "Denver Airport",
+          "startSec": 2767,
+          "endSec": 2846
         },
         {
-          "id": "Ntif73V9lro-2263",
-          "title": "Musical performance and chat",
-          "startSec": 2263,
-          "endSec": 2606
+          "id": "Ntif73V9lro-2846",
+          "title": "intermezzo - bass",
+          "startSec": 2846,
+          "endSec": 3002
         },
         {
-          "id": "Ntif73V9lro-2606",
-          "title": "Apology and Denver history",
-          "startSec": 2606,
-          "endSec": 2859
+          "id": "Ntif73V9lro-3002",
+          "title": "Skip Class (Skip It 2) with Morgan, Caden, Valen, a girl, and Dax",
+          "startSec": 3002,
+          "endSec": 3833
         },
         {
-          "id": "Ntif73V9lro-2859",
-          "title": "Skipping school theme song",
-          "startSec": 2859,
-          "endSec": 3114
+          "id": "Ntif73V9lro-3833",
+          "title": "Laughter",
+          "startSec": 3833,
+          "endSec": 4244
         },
         {
-          "id": "Ntif73V9lro-3114",
-          "title": "The importance of doing what you want",
-          "startSec": 3114,
-          "endSec": 3537
+          "id": "Ntif73V9lro-4244",
+          "title": "A Storm Is Coming",
+          "startSec": 4244,
+          "endSec": 4303
         },
         {
-          "id": "Ntif73V9lro-3537",
-          "title": "Local brand spotlight",
-          "startSec": 3537,
-          "endSec": 3893
+          "id": "Ntif73V9lro-4303",
+          "title": "intermezzo - synth",
+          "startSec": 4303,
+          "endSec": 4441
         },
         {
-          "id": "Ntif73V9lro-3893",
-          "title": "Laughter is important",
-          "startSec": 3893,
-          "endSec": 4252
+          "id": "Ntif73V9lro-4441",
+          "title": "Milo of 303 News Station (flute)",
+          "startSec": 4441,
+          "endSec": 5124
         },
         {
-          "id": "Ntif73V9lro-4252",
-          "title": "Musical performance interlude",
-          "startSec": 4252,
-          "endSec": 4515
+          "id": "Ntif73V9lro-5124",
+          "title": "I Like Older Women with J-Rose Loops (beatbox 1)",
+          "startSec": 5124,
+          "endSec": 5427
         },
         {
-          "id": "Ntif73V9lro-4515",
-          "title": "Meet the 303 Station",
-          "startSec": 4515,
-          "endSec": 4966
+          "id": "Ntif73V9lro-5427",
+          "title": "Too Tall (beatbox 2)",
+          "startSec": 5427,
+          "endSec": 5562
         },
         {
-          "id": "Ntif73V9lro-4966",
-          "title": "Respecting older women",
-          "startSec": 4966,
-          "endSec": 5242
+          "id": "Ntif73V9lro-5562",
+          "title": "Sunstoney (vocal)",
+          "startSec": 5562,
+          "endSec": 6163
         },
         {
-          "id": "Ntif73V9lro-5242",
-          "title": "Guest vocalists and rappers",
-          "startSec": 5242,
-          "endSec": 5570
+          "id": "Ntif73V9lro-6163",
+          "title": "Diana Gomez of Psilocyborg (vocal)",
+          "startSec": 6163,
+          "endSec": 6399
         },
         {
-          "id": "Ntif73V9lro-5570",
-          "title": "Live song creation",
-          "startSec": 5570,
-          "endSec": 6019
+          "id": "Ntif73V9lro-6399",
+          "title": "Dax (looping)",
+          "startSec": 6399,
+          "endSec": 7408
         },
         {
-          "id": "Ntif73V9lro-6019",
-          "title": "Dog meeting and marriage license",
-          "startSec": 6019,
-          "endSec": 6337
+          "id": "Ntif73V9lro-7408",
+          "title": "Reach Out",
+          "startSec": 7408,
+          "endSec": 7898
         },
         {
-          "id": "Ntif73V9lro-6337",
-          "title": "Collaborating with Dax",
-          "startSec": 6337,
-          "endSec": 6688
-        },
-        {
-          "id": "Ntif73V9lro-6688",
-          "title": "Musical finale with Dax",
-          "startSec": 6688,
-          "endSec": 7158
-        },
-        {
-          "id": "Ntif73V9lro-7158",
-          "title": "Final performance",
-          "startSec": 7158,
-          "endSec": 7342
-        },
-        {
-          "id": "Ntif73V9lro-7342",
-          "title": "Show wrap-up and goodbye",
-          "startSec": 7342,
+          "id": "Ntif73V9lro-7898",
+          "title": "A MESSAGE",
+          "startSec": 7898,
           "endSec": 8093
         }
       ]
@@ -5207,145 +5192,70 @@
       ],
       "status": "ok",
       "source": {
-        "kind": "chapters"
+        "kind": "comment",
+        "author": "@g-troit__615",
+        "commentId": "Ugw4LMpK7vqP-ThhM1h4AaABAg",
+        "likes": 278
       },
       "tracks": [
         {
-          "id": "cpVU1TFJ4tM-0",
-          "title": "Introduction and setup",
-          "startSec": 0,
-          "endSec": 204
+          "id": "cpVU1TFJ4tM-184",
+          "title": "Kings idea",
+          "startSec": 184,
+          "endSec": 584
         },
         {
-          "id": "cpVU1TFJ4tM-204",
-          "title": "King's performance begins",
-          "startSec": 204,
-          "endSec": 354
+          "id": "cpVU1TFJ4tM-584",
+          "title": "King dribbling ball",
+          "startSec": 584,
+          "endSec": 1028
         },
         {
-          "id": "cpVU1TFJ4tM-354",
-          "title": "Bus stop interaction",
-          "startSec": 354,
-          "endSec": 454
+          "id": "cpVU1TFJ4tM-1028",
+          "title": "King cartwheeling",
+          "startSec": 1028,
+          "endSec": 1195
         },
         {
-          "id": "cpVU1TFJ4tM-454",
-          "title": "Musical performances",
-          "startSec": 454,
-          "endSec": 560
+          "id": "cpVU1TFJ4tM-1195",
+          "title": "DJ KHALED 😂",
+          "startSec": 1195,
+          "endSec": 1315
         },
         {
-          "id": "cpVU1TFJ4tM-560",
-          "title": "Dance and ball skills",
-          "startSec": 560,
-          "endSec": 860
+          "id": "cpVU1TFJ4tM-1315",
+          "title": "‘Go King’ (slower)",
+          "startSec": 1315,
+          "endSec": 1580
         },
         {
-          "id": "cpVU1TFJ4tM-860",
-          "title": "Crowd engagement",
-          "startSec": 860,
-          "endSec": 1050
+          "id": "cpVU1TFJ4tM-1580",
+          "title": "‘Go King’ (upbeat)",
+          "startSec": 1580,
+          "endSec": 2589
         },
         {
-          "id": "cpVU1TFJ4tM-1050",
-          "title": "Musical competition",
-          "startSec": 1050,
-          "endSec": 1271
+          "id": "cpVU1TFJ4tM-2589",
+          "title": "King of Music baybeh",
+          "startSec": 2589,
+          "endSec": 3025
         },
         {
-          "id": "cpVU1TFJ4tM-1271",
-          "title": "Musical talent showcase",
-          "startSec": 1271,
-          "endSec": 1551
+          "id": "cpVU1TFJ4tM-3025",
+          "title": "King freestyle (MY block)",
+          "startSec": 3025,
+          "endSec": 3510
         },
         {
-          "id": "cpVU1TFJ4tM-1551",
-          "title": "Musical performance",
-          "startSec": 1551,
-          "endSec": 1771
+          "id": "cpVU1TFJ4tM-3510",
+          "title": "You got this (Crowd Control)",
+          "startSec": 3510,
+          "endSec": 4227
         },
         {
-          "id": "cpVU1TFJ4tM-1771",
-          "title": "Musical breakdown",
-          "startSec": 1771,
-          "endSec": 2020
-        },
-        {
-          "id": "cpVU1TFJ4tM-2020",
-          "title": "Musical finale",
-          "startSec": 2020,
-          "endSec": 2311
-        },
-        {
-          "id": "cpVU1TFJ4tM-2311",
-          "title": "Crowd appreciation",
-          "startSec": 2311,
-          "endSec": 2655
-        },
-        {
-          "id": "cpVU1TFJ4tM-2655",
-          "title": "Musical jam session",
-          "startSec": 2655,
-          "endSec": 2987
-        },
-        {
-          "id": "cpVU1TFJ4tM-2987",
-          "title": "Closing statements",
-          "startSec": 2987,
-          "endSec": 3157
-        },
-        {
-          "id": "cpVU1TFJ4tM-3157",
-          "title": "Musical interlude",
-          "startSec": 3157,
-          "endSec": 3306
-        },
-        {
-          "id": "cpVU1TFJ4tM-3306",
-          "title": "Equipment setup",
-          "startSec": 3306,
-          "endSec": 3602
-        },
-        {
-          "id": "cpVU1TFJ4tM-3602",
-          "title": "First paid performance",
-          "startSec": 3602,
-          "endSec": 3750
-        },
-        {
-          "id": "cpVU1TFJ4tM-3750",
-          "title": "Musical performance",
-          "startSec": 3750,
-          "endSec": 3951
-        },
-        {
-          "id": "cpVU1TFJ4tM-3951",
-          "title": "Cooking demonstration",
-          "startSec": 3951,
-          "endSec": 4228
-        },
-        {
-          "id": "cpVU1TFJ4tM-4228",
-          "title": "Musical finale",
-          "startSec": 4228,
-          "endSec": 4493
-        },
-        {
-          "id": "cpVU1TFJ4tM-4493",
-          "title": "Crowd engagement",
-          "startSec": 4493,
-          "endSec": 4848
-        },
-        {
-          "id": "cpVU1TFJ4tM-4848",
-          "title": "Final thank you",
-          "startSec": 4848,
-          "endSec": 5029
-        },
-        {
-          "id": "cpVU1TFJ4tM-5029",
-          "title": "Announcements",
-          "startSec": 5029,
+          "id": "cpVU1TFJ4tM-4227",
+          "title": "King doing ‘Gumbo’ dance",
+          "startSec": 4227,
           "endSec": 5359
         }
       ]
@@ -6037,115 +5947,64 @@
       ],
       "status": "ok",
       "source": {
-        "kind": "chapters"
+        "kind": "comment",
+        "author": "@seren-tonin",
+        "commentId": "UgyycCnReUVelEfcxhN4AaABAg",
+        "likes": 84
       },
       "tracks": [
         {
-          "id": "qkWISiMPsA0-0",
-          "title": "Opening performance",
-          "startSec": 0,
-          "endSec": 284
+          "id": "qkWISiMPsA0-89",
+          "title": "pm EST: Big daddy picks us up and we load ourselves, our kids, a ziploc baggie of hard boiled eggs, and six sticks of string cheese into the car",
+          "startSec": 89,
+          "endSec": 150
         },
         {
-          "id": "qkWISiMPsA0-284",
-          "title": "Blood-themed freestyle",
-          "startSec": 284,
-          "endSec": 858
+          "id": "qkWISiMPsA0-150",
+          "title": "pm EST: We arrive a block away from Union Square, Big Daddy parks with ease, grabs his trumpet out of the trunk we pour out of the car, run inside a pub to pee, then hightail it to the park to witness the Loop Daddy live",
+          "startSec": 150,
+          "endSec": 187
         },
         {
-          "id": "qkWISiMPsA0-858",
-          "title": "Penis-themed interaction",
-          "startSec": 858,
-          "endSec": 1133
+          "id": "qkWISiMPsA0-187",
+          "title": "pm: I give my almost-ten-yr-old daughter a 20 and steer her through the crowd shouting “excuse me, excuse me… She wants to give Marc a tip! “",
+          "startSec": 187,
+          "endSec": 191
         },
         {
-          "id": "qkWISiMPsA0-1133",
-          "title": "Vampiric love song",
-          "startSec": 1133,
-          "endSec": 1475
+          "id": "qkWISiMPsA0-191",
+          "title": "pm: we proceed to have one of the best days of our lives, EVER",
+          "startSec": 191,
+          "endSec": 309
         },
         {
-          "id": "qkWISiMPsA0-1475",
-          "title": "Spotlighting community",
-          "startSec": 1475,
-          "endSec": 1785
+          "id": "qkWISiMPsA0-309",
+          "title": "pm EST: home in NJ, on the phone with my sister who’s in Austin, trying to figure out how to get my kids and I to Marc’s “We Outside 6” tomorrow",
+          "startSec": 309,
+          "endSec": 347
         },
         {
-          "id": "qkWISiMPsA0-1785",
-          "title": "Final musical number",
-          "startSec": 1785,
-          "endSec": 2201
+          "id": "qkWISiMPsA0-347",
+          "title": "pm EST: Solemnly decide it’s too difficult to orchestrate with the kids…decide to stay home and watch the live stream while internally sulking",
+          "startSec": 347,
+          "endSec": 697
         },
         {
-          "id": "qkWISiMPsA0-2201",
-          "title": "Crowd interactions",
-          "startSec": 2201,
-          "endSec": 2821
+          "id": "qkWISiMPsA0-697",
+          "title": "am EST- phone rings. It’s my brother Big Daddy, whom I haven’t seen in over a year, asking what I’m doing today",
+          "startSec": 697,
+          "endSec": 698
         },
         {
-          "id": "qkWISiMPsA0-2821",
-          "title": "Meeting other artists",
-          "startSec": 2821,
-          "endSec": 3192
+          "id": "qkWISiMPsA0-698",
+          "title": "am EST",
+          "startSec": 698,
+          "endSec": 699
         },
         {
-          "id": "qkWISiMPsA0-3192",
-          "title": "Mandy Mayhem duet",
-          "startSec": 3192,
-          "endSec": 3841
-        },
-        {
-          "id": "qkWISiMPsA0-3841",
-          "title": "Surprise birthday shoutout",
-          "startSec": 3841,
-          "endSec": 4443
-        },
-        {
-          "id": "qkWISiMPsA0-4443",
-          "title": "Brooklyn United collab",
-          "startSec": 4443,
-          "endSec": 5072
-        },
-        {
-          "id": "qkWISiMPsA0-5072",
-          "title": "Jams with Big Daddy",
-          "startSec": 5072,
-          "endSec": 5778
-        },
-        {
-          "id": "qkWISiMPsA0-5778",
-          "title": "Closing freestyle",
-          "startSec": 5778,
-          "endSec": 6411
-        },
-        {
-          "id": "qkWISiMPsA0-6411",
-          "title": "Film promotion and thanks",
-          "startSec": 6411,
-          "endSec": 6935
-        },
-        {
-          "id": "qkWISiMPsA0-6935",
-          "title": "Post-show meet and greet",
-          "startSec": 6935,
-          "endSec": 7254
-        },
-        {
-          "id": "qkWISiMPsA0-7254",
-          "title": "Fan stories and photos",
-          "startSec": 7254,
-          "endSec": 8012
-        },
-        {
-          "id": "qkWISiMPsA0-8012",
-          "title": "Shoutouts and autographs",
-          "startSec": 8012,
-          "endSec": 8364
-        },
-        {
-          "id": "qkWISiMPsA0-8364",
-          "title": "Final fan conversations",
-          "startSec": 8364,
+          "id": "qkWISiMPsA0-699",
+          "title": "am: Big Daddy replies, “sounds like a very specific adventure.”",
+          "startSec": 699,
           "endSec": 9389
         }
       ]
@@ -8202,235 +8061,124 @@
       ],
       "status": "ok",
       "source": {
-        "kind": "chapters"
+        "kind": "comment",
+        "author": "@kevmikwa",
+        "commentId": "UgyF4Mxl0s1SHfIf3HN4AaABAg",
+        "likes": 18
       },
       "tracks": [
         {
-          "id": "7yYXbQ05BF8-0",
-          "title": "Park riff and introduction",
-          "startSec": 0,
-          "endSec": 391
+          "id": "7yYXbQ05BF8-30",
+          "title": "Bio Diesel (Drugs In The Park)",
+          "startSec": 30,
+          "endSec": 746
         },
         {
-          "id": "7yYXbQ05BF8-391",
-          "title": "Chaotic scenes in the park",
-          "startSec": 391,
-          "endSec": 451
-        },
-        {
-          "id": "7yYXbQ05BF8-451",
-          "title": "Biodiesel truck performance",
-          "startSec": 451,
-          "endSec": 499
-        },
-        {
-          "id": "7yYXbQ05BF8-499",
-          "title": "Avoiding work and enjoying mess",
-          "startSec": 499,
-          "endSec": 575
-        },
-        {
-          "id": "7yYXbQ05BF8-575",
-          "title": "City critique and ad satire",
-          "startSec": 575,
-          "endSec": 636
-        },
-        {
-          "id": "7yYXbQ05BF8-636",
-          "title": "Street hockey and social commentary",
-          "startSec": 636,
-          "endSec": 717
-        },
-        {
-          "id": "7yYXbQ05BF8-717",
-          "title": "Interacting with the audience",
-          "startSec": 717,
-          "endSec": 866
-        },
-        {
-          "id": "7yYXbQ05BF8-866",
-          "title": "Moving the performance forward",
-          "startSec": 866,
+          "id": "7yYXbQ05BF8-746",
+          "title": "What Is Wrong With Your Ass?",
+          "startSec": 746,
           "endSec": 1048
         },
         {
           "id": "7yYXbQ05BF8-1048",
-          "title": "A puppy in the park",
+          "title": "Look At That Puppy",
           "startSec": 1048,
-          "endSec": 1104
+          "endSec": 1167
         },
         {
-          "id": "7yYXbQ05BF8-1104",
-          "title": "Technical issues and rambling",
-          "startSec": 1104,
-          "endSec": 1425
+          "id": "7yYXbQ05BF8-1167",
+          "title": "Looking Pretty Sexy (Read That Book)",
+          "startSec": 1167,
+          "endSec": 2041
         },
         {
-          "id": "7yYXbQ05BF8-1425",
-          "title": "Reading and knowledge",
-          "startSec": 1425,
-          "endSec": 1595
+          "id": "7yYXbQ05BF8-2041",
+          "title": "You Gotta Work That Shit, Bitch (The Time Has Come For Dancing)",
+          "startSec": 2041,
+          "endSec": 2325
         },
         {
-          "id": "7yYXbQ05BF8-1595",
-          "title": "Kindle and digital distractions",
-          "startSec": 1595,
-          "endSec": 1751
+          "id": "7yYXbQ05BF8-2325",
+          "title": "Sadness (Dear Journal)",
+          "startSec": 2325,
+          "endSec": 2974
         },
         {
-          "id": "7yYXbQ05BF8-1751",
-          "title": "High-energy musical climax",
-          "startSec": 1751,
-          "endSec": 1953
+          "id": "7yYXbQ05BF8-2974",
+          "title": "Sadness Out (Bring It In)",
+          "startSec": 2974,
+          "endSec": 3412
         },
         {
-          "id": "7yYXbQ05BF8-1953",
-          "title": "Performance disclaimers",
-          "startSec": 1953,
-          "endSec": 2046
+          "id": "7yYXbQ05BF8-3412",
+          "title": "Get On The Bike Situation",
+          "startSec": 3412,
+          "endSec": 3953
         },
         {
-          "id": "7yYXbQ05BF8-2046",
-          "title": "Dance and work themes",
-          "startSec": 2046,
-          "endSec": 2276
+          "id": "7yYXbQ05BF8-3953",
+          "title": "Daddy’s Glass Of Whiskey",
+          "startSec": 3953,
+          "endSec": 4169
         },
         {
-          "id": "7yYXbQ05BF8-2276",
-          "title": "A diary entry on sadness",
-          "startSec": 2276,
-          "endSec": 2480
+          "id": "7yYXbQ05BF8-4169",
+          "title": "All I Want To Do (I Like The Way That You Move)",
+          "startSec": 4169,
+          "endSec": 4591
         },
         {
-          "id": "7yYXbQ05BF8-2480",
-          "title": "Strange performance elements",
-          "startSec": 2480,
-          "endSec": 2774
+          "id": "7yYXbQ05BF8-4591",
+          "title": "Something About You, Bitch (I Don’t Know What It Is)",
+          "startSec": 4591,
+          "endSec": 5151
         },
         {
-          "id": "7yYXbQ05BF8-2774",
-          "title": "Dealing with sadness",
-          "startSec": 2774,
-          "endSec": 2942
+          "id": "7yYXbQ05BF8-5151",
+          "title": "Intermezzo",
+          "startSec": 5151,
+          "endSec": 5336
         },
         {
-          "id": "7yYXbQ05BF8-2942",
-          "title": "Stream status and technical check",
-          "startSec": 2942,
-          "endSec": 3198
+          "id": "7yYXbQ05BF8-5336",
+          "title": "Get In Shape, Bitch (Don’t Work Too Hard)",
+          "startSec": 5336,
+          "endSec": 6289
         },
         {
-          "id": "7yYXbQ05BF8-3198",
-          "title": "Sadness out ritual",
-          "startSec": 3198,
-          "endSec": 3554
+          "id": "7yYXbQ05BF8-6289",
+          "title": "Drip, Drip, Drip (I’m Soaking Wet)",
+          "startSec": 6289,
+          "endSec": 6708
         },
         {
-          "id": "7yYXbQ05BF8-3554",
-          "title": "Bike situation interaction",
-          "startSec": 3554,
-          "endSec": 3821
+          "id": "7yYXbQ05BF8-6708",
+          "title": "Amy (Parks Is Da Shit)",
+          "startSec": 6708,
+          "endSec": 7014
         },
         {
-          "id": "7yYXbQ05BF8-3821",
-          "title": "Daddy's whiskey song",
-          "startSec": 3821,
-          "endSec": 4024
+          "id": "7yYXbQ05BF8-7014",
+          "title": "Brass Interlude",
+          "startSec": 7014,
+          "endSec": 7077
         },
         {
-          "id": "7yYXbQ05BF8-4024",
-          "title": "Serious conversation with a child",
-          "startSec": 4024,
-          "endSec": 4200
+          "id": "7yYXbQ05BF8-7077",
+          "title": "Love (Make Some Noise)",
+          "startSec": 7077,
+          "endSec": 8055
         },
         {
-          "id": "7yYXbQ05BF8-4200",
-          "title": "Musical improvisations",
-          "startSec": 4200,
-          "endSec": 4494
+          "id": "7yYXbQ05BF8-8055",
+          "title": "Goodnight To You (And I’m Saying Goodnight)",
+          "startSec": 8055,
+          "endSec": 8867
         },
         {
-          "id": "7yYXbQ05BF8-4494",
-          "title": "Intermed zone and produce",
-          "startSec": 4494,
-          "endSec": 4760
-        },
-        {
-          "id": "7yYXbQ05BF8-4760",
-          "title": "Let them cook riff",
-          "startSec": 4760,
-          "endSec": 5043
-        },
-        {
-          "id": "7yYXbQ05BF8-5043",
-          "title": "Produce and market banter",
-          "startSec": 5043,
-          "endSec": 5277
-        },
-        {
-          "id": "7yYXbQ05BF8-5277",
-          "title": "Gem Spa tribute",
-          "startSec": 5277,
-          "endSec": 5503
-        },
-        {
-          "id": "7yYXbQ05BF8-5503",
-          "title": "Hydration and squats",
-          "startSec": 5503,
-          "endSec": 5806
-        },
-        {
-          "id": "7yYXbQ05BF8-5806",
-          "title": "Soaking wet performance",
-          "startSec": 5806,
-          "endSec": 6465
-        },
-        {
-          "id": "7yYXbQ05BF8-6465",
-          "title": "Power station metrics",
-          "startSec": 6465,
-          "endSec": 6916
-        },
-        {
-          "id": "7yYXbQ05BF8-6916",
-          "title": "Stage banter critique",
-          "startSec": 6916,
-          "endSec": 7435
-        },
-        {
-          "id": "7yYXbQ05BF8-7435",
-          "title": "Advice and sanity",
-          "startSec": 7435,
-          "endSec": 7756
-        },
-        {
-          "id": "7yYXbQ05BF8-7756",
-          "title": "Spring day diary entry",
-          "startSec": 7756,
-          "endSec": 8024
-        },
-        {
-          "id": "7yYXbQ05BF8-8024",
-          "title": "Water song and goodbye",
-          "startSec": 8024,
-          "endSec": 8338
-        },
-        {
-          "id": "7yYXbQ05BF8-8338",
-          "title": "Options and final advice",
-          "startSec": 8338,
-          "endSec": 8547
-        },
-        {
-          "id": "7yYXbQ05BF8-8547",
-          "title": "Push-ups and park laps",
-          "startSec": 8547,
-          "endSec": 8833
-        },
-        {
-          "id": "7yYXbQ05BF8-8833",
-          "title": "Closing remarks and outro",
-          "startSec": 8833,
+          "id": "7yYXbQ05BF8-8867",
+          "title": "Thank Yous / “Goodnight To You” Reprise",
+          "startSec": 8867,
           "endSec": 9032
         }
       ]
@@ -9486,67 +9234,70 @@
       ],
       "status": "ok",
       "source": {
-        "kind": "chapters"
+        "kind": "comment",
+        "author": "@OurBlackFriend",
+        "commentId": "UgzMDJi90acNhBnjFNV4AaABAg",
+        "likes": 951
       },
       "tracks": [
         {
-          "id": "pQHfKQJJwD8-0",
-          "title": "Live musical performance",
-          "startSec": 0,
+          "id": "pQHfKQJJwD8-1",
+          "title": "Take it Easy, Take it Slow",
+          "startSec": 1,
           "endSec": 693
         },
         {
           "id": "pQHfKQJJwD8-693",
-          "title": "Health and personal update",
+          "title": "Marc says Hello!",
           "startSec": 693,
-          "endSec": 852
+          "endSec": 1388
         },
         {
-          "id": "pQHfKQJJwD8-852",
-          "title": "Future creative plans",
-          "startSec": 852,
-          "endSec": 1030
+          "id": "pQHfKQJJwD8-1388",
+          "title": "The Only Thing Marc Really Knows How To Do",
+          "startSec": 1388,
+          "endSec": 1707
         },
         {
-          "id": "pQHfKQJJwD8-1030",
-          "title": "Streaming setup changes",
-          "startSec": 1030,
-          "endSec": 1339
+          "id": "pQHfKQJJwD8-1707",
+          "title": "Liftoff (Keep it Runnin in the Front)",
+          "startSec": 1707,
+          "endSec": 2084
         },
         {
-          "id": "pQHfKQJJwD8-1339",
-          "title": "Musical interlude",
-          "startSec": 1339,
-          "endSec": 1699
+          "id": "pQHfKQJJwD8-2084",
+          "title": "Marc Wants Some Kitty",
+          "startSec": 2084,
+          "endSec": 2169
         },
         {
-          "id": "pQHfKQJJwD8-1699",
-          "title": "Unannounced musical session",
-          "startSec": 1699,
-          "endSec": 2129
+          "id": "pQHfKQJJwD8-2169",
+          "title": "You Lookin Too Good!",
+          "startSec": 2169,
+          "endSec": 2449
         },
         {
-          "id": "pQHfKQJJwD8-2129",
-          "title": "Improvised song performance",
-          "startSec": 2129,
-          "endSec": 2329
+          "id": "pQHfKQJJwD8-2449",
+          "title": "Beautifully Haunting Piano Interlude",
+          "startSec": 2449,
+          "endSec": 2520
         },
         {
-          "id": "pQHfKQJJwD8-2329",
-          "title": "Extended looper jam session",
-          "startSec": 2329,
-          "endSec": 3053
+          "id": "pQHfKQJJwD8-2520",
+          "title": "Breath",
+          "startSec": 2520,
+          "endSec": 2649
         },
         {
-          "id": "pQHfKQJJwD8-3053",
-          "title": "Final musical performance",
-          "startSec": 3053,
-          "endSec": 3388
+          "id": "pQHfKQJJwD8-2649",
+          "title": "He Finds the Right One",
+          "startSec": 2649,
+          "endSec": 3389
         },
         {
-          "id": "pQHfKQJJwD8-3388",
-          "title": "Concluding thoughts and chat",
-          "startSec": 3388,
+          "id": "pQHfKQJJwD8-3389",
+          "title": "Marc Signs Off",
+          "startSec": 3389,
           "endSec": 3615
         }
       ]
@@ -9955,79 +9706,28 @@
       ],
       "status": "ok",
       "source": {
-        "kind": "chapters"
+        "kind": "comment",
+        "author": "@tomanicodin",
+        "commentId": "UgwGrcCgWu8sObQ_Cud4AaABAg",
+        "likes": 2
       },
       "tracks": [
         {
-          "id": "onEV7VxVmtk-0",
-          "title": "Opening reflections",
-          "startSec": 0,
-          "endSec": 659
+          "id": "onEV7VxVmtk-2220",
+          "title": "Min - GODDAMN Motherf***ing Bass!",
+          "startSec": 2220,
+          "endSec": 3305
         },
         {
-          "id": "onEV7VxVmtk-659",
-          "title": "Stream intro and callers",
-          "startSec": 659,
-          "endSec": 956
+          "id": "onEV7VxVmtk-3305",
+          "title": "Min - For the First Time",
+          "startSec": 3305,
+          "endSec": 4860
         },
         {
-          "id": "onEV7VxVmtk-956",
-          "title": "Musical improvisation",
-          "startSec": 956,
-          "endSec": 2230
-        },
-        {
-          "id": "onEV7VxVmtk-2230",
-          "title": "Technical and musical interlude",
-          "startSec": 2230,
-          "endSec": 2646
-        },
-        {
-          "id": "onEV7VxVmtk-2646",
-          "title": "Callers and song ideas",
-          "startSec": 2646,
-          "endSec": 3026
-        },
-        {
-          "id": "onEV7VxVmtk-3026",
-          "title": "Performance: First time",
-          "startSec": 3026,
-          "endSec": 3513
-        },
-        {
-          "id": "onEV7VxVmtk-3513",
-          "title": "Musical breakdown",
-          "startSec": 3513,
-          "endSec": 3870
-        },
-        {
-          "id": "onEV7VxVmtk-3870",
-          "title": "Performance: Clown song",
-          "startSec": 3870,
-          "endSec": 4034
-        },
-        {
-          "id": "onEV7VxVmtk-4034",
-          "title": "Final sponsorship and setup",
-          "startSec": 4034,
-          "endSec": 4168
-        },
-        {
-          "id": "onEV7VxVmtk-4168",
-          "title": "Final caller and song idea",
-          "startSec": 4168,
-          "endSec": 4508
-        },
-        {
-          "id": "onEV7VxVmtk-4508",
-          "title": "Performance: Zombie song",
-          "startSec": 4508,
-          "endSec": 5047
-        },
-        {
-          "id": "onEV7VxVmtk-5047",
-          "title": "Stream conclusion",
-          "startSec": 5047,
+          "id": "onEV7VxVmtk-4860",
+          "title": "Min - The Interrupted Chill",
+          "startSec": 4860,
           "endSec": 5210
         }
       ]
@@ -10193,7 +9893,7 @@
         },
         {
           "id": "0J8G9qNT7gQ-660",
-          "title": "\"You Gotta (Horchata Armada)\"",
+          "title": "You Gotta (Horchata Armada)",
           "startSec": 660,
           "endSec": 797
         },
@@ -10229,7 +9929,7 @@
         },
         {
           "id": "0J8G9qNT7gQ-1380",
-          "title": "\"Baby, What's The Matter?\"",
+          "title": "Baby, What's The Matter?",
           "startSec": 1380,
           "endSec": 1680
         },
@@ -10265,7 +9965,7 @@
         },
         {
           "id": "0J8G9qNT7gQ-2180",
-          "title": "\"Don't Go Talkin' That Trash\"",
+          "title": "Don't Go Talkin' That Trash",
           "startSec": 2180,
           "endSec": 2331
         },
@@ -10319,7 +10019,7 @@
         },
         {
           "id": "0J8G9qNT7gQ-3180",
-          "title": "\"It's The Same Tempo\"",
+          "title": "It's The Same Tempo",
           "startSec": 3180,
           "endSec": 3611
         },
@@ -10556,67 +10256,58 @@
       ],
       "status": "ok",
       "source": {
-        "kind": "chapters"
+        "kind": "comment",
+        "author": "@psyguy8681",
+        "commentId": "UgzQ_LgrdfqFUUPUZOp4AaABAg",
+        "likes": 613
       },
       "tracks": [
         {
           "id": "D4PaErGwMa4-0",
-          "title": "The importance of showing up",
+          "title": "Get in front of your shit",
           "startSec": 0,
-          "endSec": 795
+          "endSec": 956
         },
         {
-          "id": "D4PaErGwMa4-795",
-          "title": "Finding rhythm and inspiration",
-          "startSec": 795,
+          "id": "D4PaErGwMa4-956",
+          "title": "Breathe",
+          "startSec": 956,
           "endSec": 1762
         },
         {
           "id": "D4PaErGwMa4-1762",
-          "title": "Tour dates and opening phone lines",
+          "title": "Interlude 1/ THIRD DOSE TOUR INFO/ Call 1",
           "startSec": 1762,
-          "endSec": 1951
+          "endSec": 2116
         },
         {
-          "id": "D4PaErGwMa4-1951",
-          "title": "Fan call and improvisation",
-          "startSec": 1951,
-          "endSec": 2184
+          "id": "D4PaErGwMa4-2116",
+          "title": "Reservation for Mr. Ho (Skit)",
+          "startSec": 2116,
+          "endSec": 2157
         },
         {
-          "id": "D4PaErGwMa4-2184",
-          "title": "Improvised musical segments",
-          "startSec": 2184,
-          "endSec": 2877
+          "id": "D4PaErGwMa4-2157",
+          "title": "Gettin' fucked up today 😎🌅🔥",
+          "startSec": 2157,
+          "endSec": 3269
         },
         {
-          "id": "D4PaErGwMa4-2877",
-          "title": "Sponsor talk and dramatic song",
-          "startSec": 2877,
-          "endSec": 3127
+          "id": "D4PaErGwMa4-3269",
+          "title": "Gettin' fucked up tonight 🚀🌌🔥",
+          "startSec": 3269,
+          "endSec": 3989
         },
         {
-          "id": "D4PaErGwMa4-3127",
-          "title": "More musical improvisations",
-          "startSec": 3127,
-          "endSec": 3990
+          "id": "D4PaErGwMa4-3989",
+          "title": "Interlude 2",
+          "startSec": 3989,
+          "endSec": 4090
         },
         {
-          "id": "D4PaErGwMa4-3990",
-          "title": "Deciding to end the stream",
-          "startSec": 3990,
-          "endSec": 4231
-        },
-        {
-          "id": "D4PaErGwMa4-4231",
-          "title": "Finale and closing message",
-          "startSec": 4231,
-          "endSec": 5170
-        },
-        {
-          "id": "D4PaErGwMa4-5170",
-          "title": "Final sign off",
-          "startSec": 5170,
+          "id": "D4PaErGwMa4-4090",
+          "title": "For the last time (Finale) 🔥🔥🥁🌌👽",
+          "startSec": 4090,
           "endSec": 5220
         }
       ]
@@ -11198,133 +10889,88 @@
       ],
       "status": "ok",
       "source": {
-        "kind": "chapters"
+        "kind": "comment",
+        "author": "@hugokentmovies4690",
+        "commentId": "Ugyqlj1Vdx86b7S2Jjp4AaABAg",
+        "likes": 251
       },
       "tracks": [
         {
           "id": "acnvRrpvwlk-0",
-          "title": "Welcome to the studio",
+          "title": "Intros, casual chats",
           "startSec": 0,
-          "endSec": 97
+          "endSec": 240
         },
         {
-          "id": "acnvRrpvwlk-97",
-          "title": "Manhattan mornings",
-          "startSec": 97,
-          "endSec": 154
+          "id": "acnvRrpvwlk-240",
+          "title": "BEAT 1: It's Daytime/Got That Attitude/I Got it (Wayne Brady freestyle at , Rebillet/Brady back-and-forth at )",
+          "startSec": 240,
+          "endSec": 821
         },
         {
-          "id": "acnvRrpvwlk-154",
-          "title": "Setting up the scene",
-          "startSec": 154,
-          "endSec": 236
+          "id": "acnvRrpvwlk-821",
+          "title": "Rebillet and Brady talk the beauty of improvisation and being present",
+          "startSec": 821,
+          "endSec": 1070
         },
         {
-          "id": "acnvRrpvwlk-236",
-          "title": "First musical jam",
-          "startSec": 236,
-          "endSec": 517
+          "id": "acnvRrpvwlk-1070",
+          "title": "BEAT 2: Together Part 1 (Wayne Brady Singing Freestyles #1 , #2 . Some nice harmonies at . Rebillet Piano Noodles at )",
+          "startSec": 1070,
+          "endSec": 1669
         },
         {
-          "id": "acnvRrpvwlk-517",
-          "title": "Brunch in the club",
-          "startSec": 517,
-          "endSec": 769
+          "id": "acnvRrpvwlk-1669",
+          "title": "Together Part 2 (Rebillet experiments but lands on a new idea at )",
+          "startSec": 1669,
+          "endSec": 1847
         },
         {
-          "id": "acnvRrpvwlk-769",
-          "title": "Radio transitions",
-          "startSec": 769,
-          "endSec": 833
+          "id": "acnvRrpvwlk-1847",
+          "title": "Together Part 3/We've Got To. (Wayne Brady freestyle at , Rebillet at",
+          "startSec": 1847,
+          "endSec": 2132
         },
         {
-          "id": "acnvRrpvwlk-833",
-          "title": "The art of improvisation",
-          "startSec": 833,
-          "endSec": 1074
+          "id": "acnvRrpvwlk-2132",
+          "title": "Rebillet and Brady talk more about the intricacies of improvisation and other stuff",
+          "startSec": 2132,
+          "endSec": 2470
         },
         {
-          "id": "acnvRrpvwlk-1074",
-          "title": "Building the mood",
-          "startSec": 1074,
-          "endSec": 1205
+          "id": "acnvRrpvwlk-2470",
+          "title": "Anthony Fantano calls in to drop a suggestion",
+          "startSec": 2470,
+          "endSec": 2636
         },
         {
-          "id": "acnvRrpvwlk-1205",
-          "title": "Overcoming obstacles",
-          "startSec": 1205,
-          "endSec": 1464
+          "id": "acnvRrpvwlk-2636",
+          "title": "BEAT 3 (short lived): Turtle Power",
+          "startSec": 2636,
+          "endSec": 2729
         },
         {
-          "id": "acnvRrpvwlk-1464",
-          "title": "Together through trials",
-          "startSec": 1464,
-          "endSec": 1645
+          "id": "acnvRrpvwlk-2729",
+          "title": "BEAT 4: Turtle Beef (A string of freestyles starts at )",
+          "startSec": 2729,
+          "endSec": 3495
         },
         {
-          "id": "acnvRrpvwlk-1645",
-          "title": "Preparing the next beat",
-          "startSec": 1645,
-          "endSec": 1743
+          "id": "acnvRrpvwlk-3495",
+          "title": "BEAT 4, NEW TOPIC: Maskless Love",
+          "startSec": 3495,
+          "endSec": 3795
         },
         {
-          "id": "acnvRrpvwlk-1743",
-          "title": "A track about survival",
-          "startSec": 1743,
-          "endSec": 1941
+          "id": "acnvRrpvwlk-3795",
+          "title": "BEAT 5: Finale",
+          "startSec": 3795,
+          "endSec": 4353
         },
         {
-          "id": "acnvRrpvwlk-1941",
-          "title": "Uplifting club vibes",
-          "startSec": 1941,
-          "endSec": 2161
-        },
-        {
-          "id": "acnvRrpvwlk-2161",
-          "title": "Tour talk and freedom",
-          "startSec": 2161,
-          "endSec": 2404
-        },
-        {
-          "id": "acnvRrpvwlk-2404",
-          "title": "Anthony Fantano calls in",
-          "startSec": 2404,
-          "endSec": 2614
-        },
-        {
-          "id": "acnvRrpvwlk-2614",
-          "title": "TMNT turtle beef rap",
-          "startSec": 2614,
-          "endSec": 3376
-        },
-        {
-          "id": "acnvRrpvwlk-3376",
-          "title": "Star Trek transition",
-          "startSec": 3376,
-          "endSec": 3462
-        },
-        {
-          "id": "acnvRrpvwlk-3462",
-          "title": "Maskless lovemaking",
-          "startSec": 3462,
-          "endSec": 3710
-        },
-        {
-          "id": "acnvRrpvwlk-3710",
-          "title": "One shot rhythm",
-          "startSec": 3710,
-          "endSec": 3816
-        },
-        {
-          "id": "acnvRrpvwlk-3816",
-          "title": "Finale of love",
-          "startSec": 3816,
-          "endSec": 4356
-        },
-        {
-          "id": "acnvRrpvwlk-4356",
-          "title": "Show wrap-up and plugs",
-          "startSec": 4356,
+          "id": "acnvRrpvwlk-4353",
+          "title": "Outro, Shoutouts, etc",
+          "startSec": 4353,
           "endSec": 4460
         }
       ]
@@ -11446,91 +11092,64 @@
       ],
       "status": "ok",
       "source": {
-        "kind": "chapters"
+        "kind": "comment",
+        "author": "@Klik3000",
+        "commentId": "UgwIkXBmY3BRPUqoXUV4AaABAg",
+        "likes": 568
       },
       "tracks": [
         {
           "id": "pKtEJ9-GVoE-0",
-          "title": "Music improvisation",
+          "title": "Be With Me (Lets Party Together)",
           "startSec": 0,
-          "endSec": 708
+          "endSec": 953
         },
         {
-          "id": "pKtEJ9-GVoE-708",
-          "title": "Welcoming Madison McFerrin",
-          "startSec": 708,
-          "endSec": 938
+          "id": "pKtEJ9-GVoE-953",
+          "title": "Smooth (Spread It)",
+          "startSec": 953,
+          "endSec": 1660
         },
         {
-          "id": "pKtEJ9-GVoE-938",
-          "title": "Butter music conversation",
-          "startSec": 938,
-          "endSec": 1260
+          "id": "pKtEJ9-GVoE-1660",
+          "title": "Gotta Move",
+          "startSec": 1660,
+          "endSec": 2145
         },
         {
-          "id": "pKtEJ9-GVoE-1260",
-          "title": "Musical collaboration",
-          "startSec": 1260,
-          "endSec": 2142
+          "id": "pKtEJ9-GVoE-2145",
+          "title": "Call 1 - Teacher from Tennessee",
+          "startSec": 2145,
+          "endSec": 2730
         },
         {
-          "id": "pKtEJ9-GVoE-2142",
-          "title": "First caller interaction",
-          "startSec": 2142,
-          "endSec": 2449
+          "id": "pKtEJ9-GVoE-2730",
+          "title": "It’s Not Done Yet",
+          "startSec": 2730,
+          "endSec": 3936
         },
         {
-          "id": "pKtEJ9-GVoE-2449",
-          "title": "Call continues with Callie",
-          "startSec": 2449,
-          "endSec": 2828
+          "id": "pKtEJ9-GVoE-3936",
+          "title": "Call 2 - Isaac from Minnesota",
+          "startSec": 3936,
+          "endSec": 4640
         },
         {
-          "id": "pKtEJ9-GVoE-2828",
-          "title": "Jam session and chat",
-          "startSec": 2828,
-          "endSec": 3514
+          "id": "pKtEJ9-GVoE-4640",
+          "title": "Festival Sithlord (Skit)",
+          "startSec": 4640,
+          "endSec": 4685
         },
         {
-          "id": "pKtEJ9-GVoE-3514",
-          "title": "Madison plays for audience",
-          "startSec": 3514,
-          "endSec": 3741
+          "id": "pKtEJ9-GVoE-4685",
+          "title": "Don't Hate",
+          "startSec": 4685,
+          "endSec": 5560
         },
         {
-          "id": "pKtEJ9-GVoE-3741",
-          "title": "Promotion and social media",
-          "startSec": 3741,
-          "endSec": 3881
-        },
-        {
-          "id": "pKtEJ9-GVoE-3881",
-          "title": "Technical and musical chat",
-          "startSec": 3881,
-          "endSec": 4067
-        },
-        {
-          "id": "pKtEJ9-GVoE-4067",
-          "title": "Caller Isaac from Minneapolis",
-          "startSec": 4067,
-          "endSec": 4434
-        },
-        {
-          "id": "pKtEJ9-GVoE-4434",
-          "title": "Anti-hate musical segment",
-          "startSec": 4434,
-          "endSec": 5236
-        },
-        {
-          "id": "pKtEJ9-GVoE-5236",
-          "title": "Politics in music discussion",
-          "startSec": 5236,
-          "endSec": 5608
-        },
-        {
-          "id": "pKtEJ9-GVoE-5608",
-          "title": "Wrap up and final thoughts",
-          "startSec": 5608,
+          "id": "pKtEJ9-GVoE-5560",
+          "title": "Epilogue",
+          "startSec": 5560,
           "endSec": 5866
         }
       ]
@@ -13173,7 +12792,7 @@
         },
         {
           "id": "mPY7Mq4M_Co-5400",
-          "title": "\"Let's figure something out\"",
+          "title": "Let's figure something out",
           "startSec": 5400,
           "endSec": 5493
         },
@@ -15048,91 +14667,46 @@
       ],
       "status": "ok",
       "source": {
-        "kind": "chapters"
+        "kind": "comment",
+        "author": "@kbrown2",
+        "commentId": "UgyB4cR8TQztUjAscPV4AaABAg",
+        "likes": 40
       },
       "tracks": [
         {
-          "id": "hrbielT80bE-0",
-          "title": "Audio setup and technical check",
-          "startSec": 0,
-          "endSec": 351
+          "id": "hrbielT80bE-2174",
+          "title": "the beginning of something BEAUTIFUL!!!",
+          "startSec": 2174,
+          "endSec": 2355
         },
         {
-          "id": "hrbielT80bE-351",
-          "title": "Discussions on skin and body",
-          "startSec": 351,
-          "endSec": 795
+          "id": "hrbielT80bE-2355",
+          "title": "notice the slight thrusting motion(means he's feeling around)",
+          "startSec": 2355,
+          "endSec": 2411
         },
         {
-          "id": "hrbielT80bE-795",
-          "title": "The cereal and body metaphor",
-          "startSec": 795,
-          "endSec": 976
+          "id": "hrbielT80bE-2411",
+          "title": "he sprinkles a lil sauce on it",
+          "startSec": 2411,
+          "endSec": 2433
         },
         {
-          "id": "hrbielT80bE-976",
-          "title": "Using new audio equipment",
-          "startSec": 976,
-          "endSec": 1793
+          "id": "hrbielT80bE-2433",
+          "title": "he adds a fonky bass line",
+          "startSec": 2433,
+          "endSec": 2483
         },
         {
-          "id": "hrbielT80bE-1793",
-          "title": "Emotional audio experimentation",
-          "startSec": 1793,
-          "endSec": 1946
+          "id": "hrbielT80bE-2483",
+          "title": "he adds a few keys to accent it nicely",
+          "startSec": 2483,
+          "endSec": 2514
         },
         {
-          "id": "hrbielT80bE-1946",
-          "title": "Final audio balancing check",
-          "startSec": 1946,
-          "endSec": 2278
-        },
-        {
-          "id": "hrbielT80bE-2278",
-          "title": "Emotional reflections on connection",
-          "startSec": 2278,
-          "endSec": 2871
-        },
-        {
-          "id": "hrbielT80bE-2871",
-          "title": "Driving Tour 2020 announcement",
-          "startSec": 2871,
-          "endSec": 3284
-        },
-        {
-          "id": "hrbielT80bE-3284",
-          "title": "Memorial Day discussions",
-          "startSec": 3284,
-          "endSec": 3607
-        },
-        {
-          "id": "hrbielT80bE-3607",
-          "title": "Tour logistical challenges",
-          "startSec": 3607,
-          "endSec": 4303
-        },
-        {
-          "id": "hrbielT80bE-4303",
-          "title": "Ayahuasca and reality trip",
-          "startSec": 4303,
-          "endSec": 4487
-        },
-        {
-          "id": "hrbielT80bE-4487",
-          "title": "Closing gratitude and high energy",
-          "startSec": 4487,
-          "endSec": 5038
-        },
-        {
-          "id": "hrbielT80bE-5038",
-          "title": "Philosophical thoughts on highs and lows",
-          "startSec": 5038,
-          "endSec": 5385
-        },
-        {
-          "id": "hrbielT80bE-5385",
-          "title": "Final farewell and tour recap",
-          "startSec": 5385,
+          "id": "hrbielT80bE-2514",
+          "title": "notice the stirring motion of his arms... Marc knows he's cooked up something HOT!!! You're a true gift my man!",
+          "startSec": 2514,
           "endSec": 5692
         }
       ]
@@ -15421,79 +14995,46 @@
       ],
       "status": "ok",
       "source": {
-        "kind": "chapters"
+        "kind": "comment",
+        "author": "@myopinionoriginal",
+        "commentId": "UgwLB7twYtUzX0eMgmV4AaABAg",
+        "likes": 54
       },
       "tracks": [
         {
-          "id": "ExPxVIuwHX8-0",
-          "title": "Mother's Day call",
-          "startSec": 0,
-          "endSec": 693
+          "id": "ExPxVIuwHX8-1",
+          "title": "Oh Hey!",
+          "startSec": 1,
+          "endSec": 475
         },
         {
-          "id": "ExPxVIuwHX8-693",
-          "title": "Opening phone lines",
-          "startSec": 693,
-          "endSec": 855
+          "id": "ExPxVIuwHX8-475",
+          "title": "Marc's Mom",
+          "startSec": 475,
+          "endSec": 1120
         },
         {
-          "id": "ExPxVIuwHX8-855",
-          "title": "Amsterdam listener call",
-          "startSec": 855,
-          "endSec": 1061
+          "id": "ExPxVIuwHX8-1120",
+          "title": "Take Care of You",
+          "startSec": 1120,
+          "endSec": 2221
         },
         {
-          "id": "ExPxVIuwHX8-1061",
-          "title": "Song: Take care of you",
-          "startSec": 1061,
-          "endSec": 1497
+          "id": "ExPxVIuwHX8-2221",
+          "title": "Birthday Freedom",
+          "startSec": 2221,
+          "endSec": 3685
         },
         {
-          "id": "ExPxVIuwHX8-1497",
-          "title": "Second song: Foot washing",
-          "startSec": 1497,
-          "endSec": 1846
+          "id": "ExPxVIuwHX8-3685",
+          "title": "Working on Mothers Day",
+          "startSec": 3685,
+          "endSec": 4656
         },
         {
-          "id": "ExPxVIuwHX8-1846",
-          "title": "Birthday freedom call",
-          "startSec": 1846,
-          "endSec": 2242
-        },
-        {
-          "id": "ExPxVIuwHX8-2242",
-          "title": "Space station birthday",
-          "startSec": 2242,
-          "endSec": 3153
-        },
-        {
-          "id": "ExPxVIuwHX8-3153",
-          "title": "Working on Mother's Day",
-          "startSec": 3153,
-          "endSec": 3990
-        },
-        {
-          "id": "ExPxVIuwHX8-3990",
-          "title": "Live show logistics",
-          "startSec": 3990,
-          "endSec": 4335
-        },
-        {
-          "id": "ExPxVIuwHX8-4335",
-          "title": "Mothers in the sky call",
-          "startSec": 4335,
-          "endSec": 4627
-        },
-        {
-          "id": "ExPxVIuwHX8-4627",
-          "title": "Song: Mothers in the sky",
-          "startSec": 4627,
-          "endSec": 5906
-        },
-        {
-          "id": "ExPxVIuwHX8-5906",
-          "title": "Wrap up and farewell",
-          "startSec": 5906,
+          "id": "ExPxVIuwHX8-4656",
+          "title": "To the Moms in the Sky",
+          "startSec": 4656,
           "endSec": 6108
         }
       ]
@@ -15818,43 +15359,46 @@
       ],
       "status": "ok",
       "source": {
-        "kind": "chapters"
+        "kind": "comment",
+        "author": "@ItsMrAsync",
+        "commentId": "UgwkgmHomTJVBQbv7lZ4AaABAg",
+        "likes": 1500
       },
       "tracks": [
         {
           "id": "8Gh76yHTcxs-0",
-          "title": "Starting without a plan",
+          "title": "No plan camera man",
           "startSec": 0,
-          "endSec": 94
+          "endSec": 200
         },
         {
-          "id": "8Gh76yHTcxs-94",
-          "title": "Questioning the need for plans",
-          "startSec": 94,
-          "endSec": 145
+          "id": "8Gh76yHTcxs-200",
+          "title": "None of it compares to you",
+          "startSec": 200,
+          "endSec": 660
         },
         {
-          "id": "8Gh76yHTcxs-145",
-          "title": "Creating music without plans",
-          "startSec": 145,
-          "endSec": 202
+          "id": "8Gh76yHTcxs-660",
+          "title": "None of it compares to you (Stank remix)",
+          "startSec": 660,
+          "endSec": 830
         },
         {
-          "id": "8Gh76yHTcxs-202",
-          "title": "Interlude and reflection",
-          "startSec": 202,
-          "endSec": 419
+          "id": "8Gh76yHTcxs-830",
+          "title": "None of it compares to you (MegaStank remix)",
+          "startSec": 830,
+          "endSec": 910
         },
         {
-          "id": "8Gh76yHTcxs-419",
-          "title": "Life and musical elements",
-          "startSec": 419,
-          "endSec": 1447
+          "id": "8Gh76yHTcxs-910",
+          "title": "Say goodbye",
+          "startSec": 910,
+          "endSec": 1255
         },
         {
-          "id": "8Gh76yHTcxs-1447",
-          "title": "Finalizing the music structure",
-          "startSec": 1447,
+          "id": "8Gh76yHTcxs-1255",
+          "title": "Music music music music",
+          "startSec": 1255,
           "endSec": 1521
         }
       ]
@@ -15976,67 +15520,64 @@
       ],
       "status": "ok",
       "source": {
-        "kind": "chapters"
+        "kind": "comment",
+        "author": "@myopinionoriginal",
+        "commentId": "UgxVE1-tdPbST6taTB14AaABAg",
+        "likes": 325
       },
       "tracks": [
         {
-          "id": "Yaz2BVGrc0k-0",
-          "title": "Introduction and welcome",
-          "startSec": 0,
-          "endSec": 605
+          "id": "Yaz2BVGrc0k-1",
+          "title": "Coming in the Morning",
+          "startSec": 1,
+          "endSec": 870
         },
         {
-          "id": "Yaz2BVGrc0k-605",
-          "title": "First caller: French romance",
-          "startSec": 605,
-          "endSec": 1237
+          "id": "Yaz2BVGrc0k-870",
+          "title": "French Kissing",
+          "startSec": 870,
+          "endSec": 1860
         },
         {
-          "id": "Yaz2BVGrc0k-1237",
-          "title": "Musical creation: French kiss",
-          "startSec": 1237,
-          "endSec": 1648
+          "id": "Yaz2BVGrc0k-1860",
+          "title": "Running (Version 1)",
+          "startSec": 1860,
+          "endSec": 2344
         },
         {
-          "id": "Yaz2BVGrc0k-1648",
-          "title": "Second caller: Danish running",
-          "startSec": 1648,
-          "endSec": 2299
+          "id": "Yaz2BVGrc0k-2344",
+          "title": "Running (Version 2)",
+          "startSec": 2344,
+          "endSec": 3173
         },
         {
-          "id": "Yaz2BVGrc0k-2299",
-          "title": "Musical creation: Running",
-          "startSec": 2299,
-          "endSec": 2963
+          "id": "Yaz2BVGrc0k-3173",
+          "title": "Space and Time",
+          "startSec": 3173,
+          "endSec": 4139
         },
         {
-          "id": "Yaz2BVGrc0k-2963",
-          "title": "Third caller: Space and time",
-          "startSec": 2963,
-          "endSec": 3538
+          "id": "Yaz2BVGrc0k-4139",
+          "title": "Smoke that Shit",
+          "startSec": 4139,
+          "endSec": 5120
         },
         {
-          "id": "Yaz2BVGrc0k-3538",
-          "title": "Musical creation: Space time",
-          "startSec": 3538,
-          "endSec": 4016
+          "id": "Yaz2BVGrc0k-5120",
+          "title": "Keep Going",
+          "startSec": 5120,
+          "endSec": 5748
         },
         {
-          "id": "Yaz2BVGrc0k-4016",
-          "title": "Personal break and jamming",
-          "startSec": 4016,
-          "endSec": 4779
+          "id": "Yaz2BVGrc0k-5748",
+          "title": "Move",
+          "startSec": 5748,
+          "endSec": 6468
         },
         {
-          "id": "Yaz2BVGrc0k-4779",
-          "title": "Final caller and optimism",
-          "startSec": 4779,
-          "endSec": 5663
-        },
-        {
-          "id": "Yaz2BVGrc0k-5663",
-          "title": "Closing and goodbye",
-          "startSec": 5663,
+          "id": "Yaz2BVGrc0k-6468",
+          "title": "End of the World",
+          "startSec": 6468,
           "endSec": 7143
         }
       ]
@@ -16351,7 +15892,7 @@
         },
         {
           "id": "kgIKeLjxS-Q-772",
-          "title": "[Caller #1 - Canada \"3 Girls One Quarantine\"]",
+          "title": "Caller #1 - Canada \"3 Girls One Quarantine\"",
           "startSec": 772,
           "endSec": 1013
         },
@@ -16363,7 +15904,7 @@
         },
         {
           "id": "kgIKeLjxS-Q-1800",
-          "title": "[Caller #2 - Colorado \"It's Fucking Snowing\"]",
+          "title": "Caller #2 - Colorado \"It's Fucking Snowing\"",
           "startSec": 1800,
           "endSec": 2023
         },
@@ -16375,7 +15916,7 @@
         },
         {
           "id": "kgIKeLjxS-Q-3000",
-          "title": "[Caller #3 - Chicago \"Turn The Volume Down / A Bit \"Pissed\" Off]",
+          "title": "Caller #3 - Chicago \"Turn The Volume Down / A Bit \"Pissed\" Off",
           "startSec": 3000,
           "endSec": 3375
         },
@@ -16387,7 +15928,7 @@
         },
         {
           "id": "kgIKeLjxS-Q-3963",
-          "title": "[Caller #4 - BRAZIL! \"Come to Brazil\"]",
+          "title": "Caller #4 - BRAZIL! \"Come to Brazil\"",
           "startSec": 3963,
           "endSec": 4240
         },
@@ -16405,7 +15946,7 @@
         },
         {
           "id": "kgIKeLjxS-Q-5544",
-          "title": "[Caller #5 - \"Essential Workers\"]",
+          "title": "Caller #5 - \"Essential Workers\"",
           "startSec": 5544,
           "endSec": 5850
         },
@@ -16417,7 +15958,7 @@
         },
         {
           "id": "kgIKeLjxS-Q-6630",
-          "title": "[Caller #6 - BIG TEXAS \"Easter Special\"]",
+          "title": "Caller #6 - BIG TEXAS \"Easter Special\"",
           "startSec": 6630,
           "endSec": 6873
         },
@@ -16799,7 +16340,7 @@
         },
         {
           "id": "eYNNz0tvWvM-4530",
-          "title": "(we're all here together + a hopeful call)",
+          "title": "we're all here together + a hopeful call",
           "startSec": 4530,
           "endSec": 4737
         },
@@ -17143,109 +16684,52 @@
       ],
       "status": "ok",
       "source": {
-        "kind": "chapters"
+        "kind": "comment",
+        "author": "@SpamBAT",
+        "commentId": "UgyvKlYoKvA8aA2N7qJ4AaABAg",
+        "likes": 303
       },
       "tracks": [
         {
           "id": "KgbrvN_gVSo-0",
-          "title": "Opening and sponsorship",
+          "title": "All For You",
           "startSec": 0,
-          "endSec": 596
+          "endSec": 940
         },
         {
-          "id": "KgbrvN_gVSo-596",
-          "title": "Sponsorship spotlight",
-          "startSec": 596,
-          "endSec": 744
+          "id": "KgbrvN_gVSo-940",
+          "title": "Government Cover-Up",
+          "startSec": 940,
+          "endSec": 1996
         },
         {
-          "id": "KgbrvN_gVSo-744",
-          "title": "First call: Government conspiracies",
-          "startSec": 744,
-          "endSec": 1047
+          "id": "KgbrvN_gVSo-1996",
+          "title": "Trouble Finding Love",
+          "startSec": 1996,
+          "endSec": 3116
         },
         {
-          "id": "KgbrvN_gVSo-1047",
-          "title": "Musical interlude",
-          "startSec": 1047,
-          "endSec": 1388
+          "id": "KgbrvN_gVSo-3116",
+          "title": "Endtime Fashion",
+          "startSec": 3116,
+          "endSec": 4104
         },
         {
-          "id": "KgbrvN_gVSo-1388",
-          "title": "Government cover-up sketch",
-          "startSec": 1388,
-          "endSec": 1802
+          "id": "KgbrvN_gVSo-4104",
+          "title": "Poker",
+          "startSec": 4104,
+          "endSec": 5195
         },
         {
-          "id": "KgbrvN_gVSo-1802",
-          "title": "Second call: Finding love",
-          "startSec": 1802,
-          "endSec": 2085
+          "id": "KgbrvN_gVSo-5195",
+          "title": "Teddy Bear Kisses",
+          "startSec": 5195,
+          "endSec": 6313
         },
         {
-          "id": "KgbrvN_gVSo-2085",
-          "title": "Musical performance: Search for love",
-          "startSec": 2085,
-          "endSec": 2918
-        },
-        {
-          "id": "KgbrvN_gVSo-2918",
-          "title": "Third call: End-time fashion",
-          "startSec": 2918,
-          "endSec": 3202
-        },
-        {
-          "id": "KgbrvN_gVSo-3202",
-          "title": "Musical performance: End-time fashion",
-          "startSec": 3202,
-          "endSec": 3775
-        },
-        {
-          "id": "KgbrvN_gVSo-3775",
-          "title": "Fourth call: Poker night",
-          "startSec": 3775,
-          "endSec": 4039
-        },
-        {
-          "id": "KgbrvN_gVSo-4039",
-          "title": "Musical performance: Poker",
-          "startSec": 4039,
-          "endSec": 4837
-        },
-        {
-          "id": "KgbrvN_gVSo-4837",
-          "title": "Fifth call: Teddy bear kisses",
-          "startSec": 4837,
-          "endSec": 5159
-        },
-        {
-          "id": "KgbrvN_gVSo-5159",
-          "title": "Musical performance: Teddy bear kisses",
-          "startSec": 5159,
-          "endSec": 5990
-        },
-        {
-          "id": "KgbrvN_gVSo-5990",
-          "title": "Sixth call: FaceTime sex",
-          "startSec": 5990,
-          "endSec": 6252
-        },
-        {
-          "id": "KgbrvN_gVSo-6252",
-          "title": "Sponsorship and musical prep",
-          "startSec": 6252,
-          "endSec": 6691
-        },
-        {
-          "id": "KgbrvN_gVSo-6691",
-          "title": "Musical performance: FaceTime sex",
-          "startSec": 6691,
-          "endSec": 7155
-        },
-        {
-          "id": "KgbrvN_gVSo-7155",
-          "title": "Closing and wrap-up",
-          "startSec": 7155,
+          "id": "KgbrvN_gVSo-6313",
+          "title": "Facetime Sex",
+          "startSec": 6313,
           "endSec": 7330
         }
       ]
@@ -18095,79 +17579,52 @@
       ],
       "status": "ok",
       "source": {
-        "kind": "chapters"
+        "kind": "comment",
+        "author": "@ryanpearce5798",
+        "commentId": "Ugzg_u4b-gXQhxiiPap4AaABAg",
+        "likes": 1700
       },
       "tracks": [
         {
           "id": "9FX7orppiu8-0",
-          "title": "surrounded",
+          "title": "SURROUNDED",
           "startSec": 0,
-          "endSec": 250
+          "endSec": 551
         },
         {
-          "id": "9FX7orppiu8-250",
-          "title": "touch a kuch",
-          "startSec": 250,
-          "endSec": 950
+          "id": "9FX7orppiu8-551",
+          "title": "Marc Asks How You Are Interlude",
+          "startSec": 551,
+          "endSec": 739
         },
         {
-          "id": "9FX7orppiu8-950",
-          "title": "a little nip",
-          "startSec": 950,
-          "endSec": 1135
+          "id": "9FX7orppiu8-739",
+          "title": "Angel In The Club",
+          "startSec": 739,
+          "endSec": 1291
         },
         {
-          "id": "9FX7orppiu8-1135",
-          "title": "dancing",
-          "startSec": 1135,
-          "endSec": 1290
+          "id": "9FX7orppiu8-1291",
+          "title": "COCAINE GENERATION",
+          "startSec": 1291,
+          "endSec": 1790
         },
         {
-          "id": "9FX7orppiu8-1290",
-          "title": "lonely",
-          "startSec": 1290,
-          "endSec": 1665
-        },
-        {
-          "id": "9FX7orppiu8-1665",
-          "title": "big love",
-          "startSec": 1665,
-          "endSec": 1840
-        },
-        {
-          "id": "9FX7orppiu8-1840",
-          "title": "dog",
-          "startSec": 1840,
+          "id": "9FX7orppiu8-1790",
+          "title": "Shut That Dog Up!",
+          "startSec": 1790,
           "endSec": 2365
         },
         {
           "id": "9FX7orppiu8-2365",
-          "title": "I love you",
+          "title": "Do It With Love",
           "startSec": 2365,
-          "endSec": 2663
+          "endSec": 3282
         },
         {
-          "id": "9FX7orppiu8-2663",
-          "title": "Blow Your Kiss",
-          "startSec": 2663,
-          "endSec": 2878
-        },
-        {
-          "id": "9FX7orppiu8-2878",
-          "title": "Stormy Days",
-          "startSec": 2878,
-          "endSec": 3035
-        },
-        {
-          "id": "9FX7orppiu8-3035",
-          "title": "Love",
-          "startSec": 3035,
-          "endSec": 3353
-        },
-        {
-          "id": "9FX7orppiu8-3353",
-          "title": "Pretty Little Princess",
-          "startSec": 3353,
+          "id": "9FX7orppiu8-3282",
+          "title": "FUCK ME (TIL IT HURTS)",
+          "startSec": 3282,
           "endSec": 3641
         }
       ]
@@ -18886,109 +18343,100 @@
       ],
       "status": "ok",
       "source": {
-        "kind": "chapters"
+        "kind": "comment",
+        "author": "@ClarkPianoManKent",
+        "commentId": "UgxME9I25MPyyfPOExZ4AaABAg",
+        "likes": 273
       },
       "tracks": [
         {
           "id": "F3ehDDT-NBU-0",
-          "title": "Live introduction",
+          "title": "too long without it",
           "startSec": 0,
-          "endSec": 387
+          "endSec": 465
         },
         {
-          "id": "F3ehDDT-NBU-387",
-          "title": "Setting up the stream",
-          "startSec": 387,
-          "endSec": 536
+          "id": "F3ehDDT-NBU-465",
+          "title": "Intro to Church",
+          "startSec": 465,
+          "endSec": 535
         },
         {
-          "id": "F3ehDDT-NBU-536",
-          "title": "First call and topic",
-          "startSec": 536,
-          "endSec": 892
+          "id": "F3ehDDT-NBU-535",
+          "title": "1st Caller",
+          "startSec": 535,
+          "endSec": 720
         },
         {
-          "id": "F3ehDDT-NBU-892",
-          "title": "Leather pants song",
-          "startSec": 892,
-          "endSec": 1229
+          "id": "F3ehDDT-NBU-720",
+          "title": "leather pants",
+          "startSec": 720,
+          "endSec": 1240
         },
         {
-          "id": "F3ehDDT-NBU-1229",
-          "title": "Second call and topic",
-          "startSec": 1229,
-          "endSec": 1453
+          "id": "F3ehDDT-NBU-1240",
+          "title": "2nd Caller",
+          "startSec": 1240,
+          "endSec": 1482
         },
         {
-          "id": "F3ehDDT-NBU-1453",
-          "title": "Farmhand song",
-          "startSec": 1453,
-          "endSec": 2136
+          "id": "F3ehDDT-NBU-1482",
+          "title": "farmhand and father's daughter",
+          "startSec": 1482,
+          "endSec": 2170
         },
         {
-          "id": "F3ehDDT-NBU-2136",
-          "title": "Prince tribute call",
-          "startSec": 2136,
-          "endSec": 2875
+          "id": "F3ehDDT-NBU-2170",
+          "title": "3rd Caller",
+          "startSec": 2170,
+          "endSec": 2354
         },
         {
-          "id": "F3ehDDT-NBU-2875",
-          "title": "Prince tribute song",
-          "startSec": 2875,
-          "endSec": 3055
+          "id": "F3ehDDT-NBU-2354",
+          "title": "prince (tribute)",
+          "startSec": 2354,
+          "endSec": 3073
         },
         {
-          "id": "F3ehDDT-NBU-3055",
-          "title": "Strip club call",
-          "startSec": 3055,
-          "endSec": 3236
+          "id": "F3ehDDT-NBU-3073",
+          "title": "4th Caller",
+          "startSec": 3073,
+          "endSec": 3272
         },
         {
-          "id": "F3ehDDT-NBU-3236",
-          "title": "Grandma stripper song",
-          "startSec": 3236,
-          "endSec": 4046
+          "id": "F3ehDDT-NBU-3272",
+          "title": "grandma strippers",
+          "startSec": 3272,
+          "endSec": 4240
         },
         {
-          "id": "F3ehDDT-NBU-4046",
-          "title": "Gretchen's stage debut",
-          "startSec": 4046,
-          "endSec": 4214
+          "id": "F3ehDDT-NBU-4240",
+          "title": "5th Caller",
+          "startSec": 4240,
+          "endSec": 4563
         },
         {
-          "id": "F3ehDDT-NBU-4214",
-          "title": "Hurricane Dorian call",
-          "startSec": 4214,
-          "endSec": 4516
+          "id": "F3ehDDT-NBU-4563",
+          "title": "fuck dorian",
+          "startSec": 4563,
+          "endSec": 5561
         },
         {
-          "id": "F3ehDDT-NBU-4516",
-          "title": "Hurricane song",
-          "startSec": 4516,
-          "endSec": 5121
+          "id": "F3ehDDT-NBU-5561",
+          "title": "6th Caller",
+          "startSec": 5561,
+          "endSec": 5836
         },
         {
-          "id": "F3ehDDT-NBU-5121",
-          "title": "Intermission song",
-          "startSec": 5121,
-          "endSec": 5531
+          "id": "F3ehDDT-NBU-5836",
+          "title": "intermission (breathing)",
+          "startSec": 5836,
+          "endSec": 6812
         },
         {
-          "id": "F3ehDDT-NBU-5531",
-          "title": "Final call",
-          "startSec": 5531,
-          "endSec": 5831
-        },
-        {
-          "id": "F3ehDDT-NBU-5831",
-          "title": "Breathing song",
-          "startSec": 5831,
-          "endSec": 6554
-        },
-        {
-          "id": "F3ehDDT-NBU-6554",
-          "title": "Closing remarks",
-          "startSec": 6554,
+          "id": "F3ehDDT-NBU-6812",
+          "title": "Outro",
+          "startSec": 6812,
           "endSec": 6997
         }
       ]
@@ -19110,85 +18558,64 @@
       ],
       "status": "ok",
       "source": {
-        "kind": "chapters"
+        "kind": "comment",
+        "author": "@soupcan_harry",
+        "commentId": "UgxJShVF62C9U_YNYCB4AaABAg",
+        "likes": 250
       },
       "tracks": [
         {
           "id": "lOIh9ll2pRo-0",
-          "title": "The first caller",
+          "title": "The Time is Now",
           "startSec": 0,
-          "endSec": 656
+          "endSec": 660
         },
         {
-          "id": "lOIh9ll2pRo-656",
-          "title": "Restaurant date",
-          "startSec": 656,
-          "endSec": 1125
+          "id": "lOIh9ll2pRo-660",
+          "title": "Butt Dialing",
+          "startSec": 660,
+          "endSec": 1340
         },
         {
-          "id": "lOIh9ll2pRo-1125",
-          "title": "Salt Lake City fans",
-          "startSec": 1125,
-          "endSec": 1617
+          "id": "lOIh9ll2pRo-1340",
+          "title": "SCARY",
+          "startSec": 1340,
+          "endSec": 2105
         },
         {
-          "id": "lOIh9ll2pRo-1617",
-          "title": "Spooky song performance",
-          "startSec": 1617,
-          "endSec": 1834
+          "id": "lOIh9ll2pRo-2105",
+          "title": "Entitlement",
+          "startSec": 2105,
+          "endSec": 3025
         },
         {
-          "id": "lOIh9ll2pRo-1834",
-          "title": "Entitlement theme",
-          "startSec": 1834,
-          "endSec": 2316
+          "id": "lOIh9ll2pRo-3025",
+          "title": "Mushroom Trip",
+          "startSec": 3025,
+          "endSec": 3960
         },
         {
-          "id": "lOIh9ll2pRo-2316",
-          "title": "Entitlement song performance",
-          "startSec": 2316,
-          "endSec": 2741
+          "id": "lOIh9ll2pRo-3960",
+          "title": "Horny & Paralyzed",
+          "startSec": 3960,
+          "endSec": 4881
         },
         {
-          "id": "lOIh9ll2pRo-2741",
-          "title": "Mushroom tripping call",
-          "startSec": 2741,
-          "endSec": 3295
+          "id": "lOIh9ll2pRo-4881",
+          "title": "Dr. Rebillet",
+          "startSec": 4881,
+          "endSec": 5846
         },
         {
-          "id": "lOIh9ll2pRo-3295",
-          "title": "Mushroom trip song",
-          "startSec": 3295,
-          "endSec": 3720
+          "id": "lOIh9ll2pRo-5846",
+          "title": "Strong Cup of Coffee",
+          "startSec": 5846,
+          "endSec": 6490
         },
         {
-          "id": "lOIh9ll2pRo-3720",
-          "title": "Paralyzed caller song",
-          "startSec": 3720,
-          "endSec": 4302
-        },
-        {
-          "id": "lOIh9ll2pRo-4302",
-          "title": "Dr. Rebillet saga",
-          "startSec": 4302,
-          "endSec": 5201
-        },
-        {
-          "id": "lOIh9ll2pRo-5201",
-          "title": "Dr. Rebillet performance",
-          "startSec": 5201,
-          "endSec": 6029
-        },
-        {
-          "id": "lOIh9ll2pRo-6029",
-          "title": "Coffee and false alarms",
-          "startSec": 6029,
-          "endSec": 6485
-        },
-        {
-          "id": "lOIh9ll2pRo-6485",
-          "title": "Final performance and sign-off",
-          "startSec": 6485,
+          "id": "lOIh9ll2pRo-6490",
+          "title": "False Alarm on my Heart",
+          "startSec": 6490,
           "endSec": 7333
         }
       ]
@@ -19310,127 +18737,70 @@
       ],
       "status": "ok",
       "source": {
-        "kind": "chapters"
+        "kind": "comment",
+        "author": "@TheTeeJayGreen",
+        "commentId": "UgxvF7Ruvd2NjZOiKNN4AaABAg",
+        "likes": 300
       },
       "tracks": [
         {
           "id": "mrF8b1_utiA-0",
-          "title": "Intense weekend binging",
+          "title": "it's happening",
           "startSec": 0,
-          "endSec": 398
+          "endSec": 674
         },
         {
-          "id": "mrF8b1_utiA-398",
-          "title": "Welcome and first caller",
-          "startSec": 398,
-          "endSec": 869
+          "id": "mrF8b1_utiA-674",
+          "title": "NYC Streets",
+          "startSec": 674,
+          "endSec": 1412
         },
         {
-          "id": "mrF8b1_utiA-869",
-          "title": "New York groove song",
-          "startSec": 869,
-          "endSec": 1196
+          "id": "mrF8b1_utiA-1412",
+          "title": "weekend binging",
+          "startSec": 1412,
+          "endSec": 2258
         },
         {
-          "id": "mrF8b1_utiA-1196",
-          "title": "Second caller and tour news",
-          "startSec": 1196,
-          "endSec": 1368
+          "id": "mrF8b1_utiA-2258",
+          "title": "Obsession",
+          "startSec": 2258,
+          "endSec": 2924
         },
         {
-          "id": "mrF8b1_utiA-1368",
-          "title": "Reflecting on tour success",
-          "startSec": 1368,
-          "endSec": 1628
+          "id": "mrF8b1_utiA-2924",
+          "title": "cooking in the stew",
+          "startSec": 2924,
+          "endSec": 3665
         },
         {
-          "id": "mrF8b1_utiA-1628",
-          "title": "Grocery shopping song",
-          "startSec": 1628,
-          "endSec": 1993
+          "id": "mrF8b1_utiA-3665",
+          "title": "making movies",
+          "startSec": 3665,
+          "endSec": 4638
         },
         {
-          "id": "mrF8b1_utiA-1993",
-          "title": "Third caller: obsessive reading",
-          "startSec": 1993,
-          "endSec": 2235
+          "id": "mrF8b1_utiA-4638",
+          "title": "be thankful",
+          "startSec": 4638,
+          "endSec": 5649
         },
         {
-          "id": "mrF8b1_utiA-2235",
-          "title": "Intense cleaning song",
-          "startSec": 2235,
-          "endSec": 2678
+          "id": "mrF8b1_utiA-5649",
+          "title": "area 51 raid",
+          "startSec": 5649,
+          "endSec": 6404
         },
         {
-          "id": "mrF8b1_utiA-2678",
-          "title": "Fourth caller and cinematic song",
-          "startSec": 2678,
-          "endSec": 3252
+          "id": "mrF8b1_utiA-6404",
+          "title": "ode to chilling",
+          "startSec": 6404,
+          "endSec": 7241
         },
         {
-          "id": "mrF8b1_utiA-3252",
-          "title": "Fifth caller: moving to Chicago",
-          "startSec": 3252,
-          "endSec": 3656
-        },
-        {
-          "id": "mrF8b1_utiA-3656",
-          "title": "Quiet on set song",
-          "startSec": 3656,
-          "endSec": 4253
-        },
-        {
-          "id": "mrF8b1_utiA-4253",
-          "title": "Sixth caller: appreciation and loss",
-          "startSec": 4253,
-          "endSec": 4547
-        },
-        {
-          "id": "mrF8b1_utiA-4547",
-          "title": "Thankful song",
-          "startSec": 4547,
-          "endSec": 5211
-        },
-        {
-          "id": "mrF8b1_utiA-5211",
-          "title": "Seventh caller: Area 51",
-          "startSec": 5211,
-          "endSec": 5552
-        },
-        {
-          "id": "mrF8b1_utiA-5552",
-          "title": "Area 51 raid song",
-          "startSec": 5552,
-          "endSec": 6013
-        },
-        {
-          "id": "mrF8b1_utiA-6013",
-          "title": "Eighth caller: chilling out",
-          "startSec": 6013,
-          "endSec": 6386
-        },
-        {
-          "id": "mrF8b1_utiA-6386",
-          "title": "Chilling out song",
-          "startSec": 6386,
-          "endSec": 6911
-        },
-        {
-          "id": "mrF8b1_utiA-6911",
-          "title": "Final caller: romance in Ukraine",
-          "startSec": 6911,
-          "endSec": 7202
-        },
-        {
-          "id": "mrF8b1_utiA-7202",
-          "title": "Sexy finale song",
-          "startSec": 7202,
-          "endSec": 7894
-        },
-        {
-          "id": "mrF8b1_utiA-7894",
-          "title": "Outro and thanks",
-          "startSec": 7894,
+          "id": "mrF8b1_utiA-7241",
+          "title": "sexy with it",
+          "startSec": 7241,
           "endSec": 8036
         }
       ]
@@ -19552,97 +18922,70 @@
       ],
       "status": "ok",
       "source": {
-        "kind": "chapters"
+        "kind": "comment",
+        "author": "@joshdominguez2545",
+        "commentId": "UgwGMqoykwln1Pq9wU14AaABAg",
+        "likes": 52
       },
       "tracks": [
         {
           "id": "SUL-ECwqp6I-0",
-          "title": "Opening jams",
+          "title": "Without You",
           "startSec": 0,
-          "endSec": 396
+          "endSec": 630
         },
         {
-          "id": "SUL-ECwqp6I-396",
-          "title": "First caller and challenge",
-          "startSec": 396,
-          "endSec": 629
+          "id": "SUL-ECwqp6I-630",
+          "title": "Time w/ New Time Signature",
+          "startSec": 630,
+          "endSec": 1346
         },
         {
-          "id": "SUL-ECwqp6I-629",
-          "title": "Time signature performance",
-          "startSec": 629,
-          "endSec": 1107
+          "id": "SUL-ECwqp6I-1346",
+          "title": "Firefighters",
+          "startSec": 1346,
+          "endSec": 2090
         },
         {
-          "id": "SUL-ECwqp6I-1107",
-          "title": "Firefighter song discussion",
-          "startSec": 1107,
-          "endSec": 1469
+          "id": "SUL-ECwqp6I-2090",
+          "title": "Genital Exams",
+          "startSec": 2090,
+          "endSec": 2813
         },
         {
-          "id": "SUL-ECwqp6I-1469",
-          "title": "Firefighter performance",
-          "startSec": 1469,
-          "endSec": 1868
+          "id": "SUL-ECwqp6I-2813",
+          "title": "Airplane Safety",
+          "startSec": 2813,
+          "endSec": 3424
         },
         {
-          "id": "SUL-ECwqp6I-1868",
-          "title": "Genital exam PSA",
-          "startSec": 1868,
-          "endSec": 2110
+          "id": "SUL-ECwqp6I-3424",
+          "title": "Craft Beer",
+          "startSec": 3424,
+          "endSec": 4370
         },
         {
-          "id": "SUL-ECwqp6I-2110",
-          "title": "Fatal diagnosis song",
-          "startSec": 2110,
-          "endSec": 2627
+          "id": "SUL-ECwqp6I-4370",
+          "title": "Work Sucks",
+          "startSec": 4370,
+          "endSec": 5089
         },
         {
-          "id": "SUL-ECwqp6I-2627",
-          "title": "Airplane safety topic",
-          "startSec": 2627,
-          "endSec": 2815
+          "id": "SUL-ECwqp6I-5089",
+          "title": "8-Bit Facking",
+          "startSec": 5089,
+          "endSec": 5825
         },
         {
-          "id": "SUL-ECwqp6I-2815",
-          "title": "Butt Airlines performance",
-          "startSec": 2815,
-          "endSec": 3228
+          "id": "SUL-ECwqp6I-5825",
+          "title": "I Need Your Manager",
+          "startSec": 5825,
+          "endSec": 6461
         },
         {
-          "id": "SUL-ECwqp6I-3228",
-          "title": "Craft beer discussion",
-          "startSec": 3228,
-          "endSec": 3719
-        },
-        {
-          "id": "SUL-ECwqp6I-3719",
-          "title": "Craft beer performance",
-          "startSec": 3719,
-          "endSec": 4256
-        },
-        {
-          "id": "SUL-ECwqp6I-4256",
-          "title": "Work sucks song",
-          "startSec": 4256,
-          "endSec": 4612
-        },
-        {
-          "id": "SUL-ECwqp6I-4612",
-          "title": "8-bit retro theme",
-          "startSec": 4612,
-          "endSec": 5167
-        },
-        {
-          "id": "SUL-ECwqp6I-5167",
-          "title": "Retail frustrations call",
-          "startSec": 5167,
-          "endSec": 5602
-        },
-        {
-          "id": "SUL-ECwqp6I-5602",
-          "title": "Closing and farewell",
-          "startSec": 5602,
+          "id": "SUL-ECwqp6I-6461",
+          "title": "Goodbye",
+          "startSec": 6461,
           "endSec": 7109
         }
       ]
@@ -19764,73 +19107,58 @@
       ],
       "status": "ok",
       "source": {
-        "kind": "chapters"
+        "kind": "comment",
+        "author": "@TheTeeJayGreen",
+        "commentId": "UgzGJe1qLl0-fsUEhm94AaABAg",
+        "likes": 123
       },
       "tracks": [
         {
           "id": "yAytxC1LJW4-0",
-          "title": "Opening remarks",
+          "title": "please be seated",
           "startSec": 0,
-          "endSec": 443
+          "endSec": 629
         },
         {
-          "id": "yAytxC1LJW4-443",
-          "title": "The pulpit performance",
-          "startSec": 443,
-          "endSec": 662
+          "id": "yAytxC1LJW4-629",
+          "title": "Pooping in the pulpit",
+          "startSec": 629,
+          "endSec": 1211
         },
         {
-          "id": "yAytxC1LJW4-662",
-          "title": "Firefighter call",
-          "startSec": 662,
-          "endSec": 1157
+          "id": "yAytxC1LJW4-1211",
+          "title": "butt bleed",
+          "startSec": 1211,
+          "endSec": 1949
         },
         {
-          "id": "yAytxC1LJW4-1157",
-          "title": "Continuing the improv",
-          "startSec": 1157,
-          "endSec": 1668
+          "id": "yAytxC1LJW4-1949",
+          "title": "naked earthquake",
+          "startSec": 1949,
+          "endSec": 2680
         },
         {
-          "id": "yAytxC1LJW4-1668",
-          "title": "Earthquake discussion",
-          "startSec": 1668,
-          "endSec": 2127
+          "id": "yAytxC1LJW4-2680",
+          "title": "anxiety",
+          "startSec": 2680,
+          "endSec": 3474
         },
         {
-          "id": "yAytxC1LJW4-2127",
-          "title": "The earthquake song",
-          "startSec": 2127,
-          "endSec": 2383
+          "id": "yAytxC1LJW4-3474",
+          "title": "captain's log",
+          "startSec": 3474,
+          "endSec": 4594
         },
         {
-          "id": "yAytxC1LJW4-2383",
-          "title": "Anxiety and vulnerability",
-          "startSec": 2383,
-          "endSec": 3266
+          "id": "yAytxC1LJW4-4594",
+          "title": "insecure drivers",
+          "startSec": 4594,
+          "endSec": 5377
         },
         {
-          "id": "yAytxC1LJW4-3266",
-          "title": "Captain's log",
-          "startSec": 3266,
-          "endSec": 4328
-        },
-        {
-          "id": "yAytxC1LJW4-4328",
-          "title": "Insecure driver jam",
-          "startSec": 4328,
-          "endSec": 4876
-        },
-        {
-          "id": "yAytxC1LJW4-4876",
-          "title": "Wrestling championship",
-          "startSec": 4876,
-          "endSec": 5701
-        },
-        {
-          "id": "yAytxC1LJW4-5701",
-          "title": "Closing the stream",
-          "startSec": 5701,
+          "id": "yAytxC1LJW4-5377",
+          "title": "wrestling",
+          "startSec": 5377,
           "endSec": 7011
         }
       ]
@@ -20143,91 +19471,28 @@
       ],
       "status": "ok",
       "source": {
-        "kind": "chapters"
+        "kind": "comment",
+        "author": "@Steve-ArfArf",
+        "commentId": "UgyETZlInYNC9UZJpGF4AaABAg",
+        "likes": 5
       },
       "tracks": [
         {
-          "id": "Dc7hxt3Yajw-0",
-          "title": "The warm-up and chat",
-          "startSec": 0,
-          "endSec": 298
+          "id": "Dc7hxt3Yajw-1280",
+          "title": "Doom",
+          "startSec": 1280,
+          "endSec": 1980
         },
         {
-          "id": "Dc7hxt3Yajw-298",
-          "title": "First callers and dieting",
-          "startSec": 298,
-          "endSec": 646
+          "id": "Dc7hxt3Yajw-1980",
+          "title": "Sexy Fetus",
+          "startSec": 1980,
+          "endSec": 6720
         },
         {
-          "id": "Dc7hxt3Yajw-646",
-          "title": "Second caller and hot takes",
-          "startSec": 646,
-          "endSec": 1050
-        },
-        {
-          "id": "Dc7hxt3Yajw-1050",
-          "title": "Callers and Doom song",
-          "startSec": 1050,
-          "endSec": 1691
-        },
-        {
-          "id": "Dc7hxt3Yajw-1691",
-          "title": "Pregnancy song caller",
-          "startSec": 1691,
-          "endSec": 2305
-        },
-        {
-          "id": "Dc7hxt3Yajw-2305",
-          "title": "Hormone therapy and callers",
-          "startSec": 2305,
-          "endSec": 2903
-        },
-        {
-          "id": "Dc7hxt3Yajw-2903",
-          "title": "The comeback tour update",
-          "startSec": 2903,
-          "endSec": 3494
-        },
-        {
-          "id": "Dc7hxt3Yajw-3494",
-          "title": "Pinball and bread song",
-          "startSec": 3494,
-          "endSec": 4237
-        },
-        {
-          "id": "Dc7hxt3Yajw-4237",
-          "title": "Pinball song performance",
-          "startSec": 4237,
-          "endSec": 4970
-        },
-        {
-          "id": "Dc7hxt3Yajw-4970",
-          "title": "Worshipping Nic Cage",
-          "startSec": 4970,
-          "endSec": 5605
-        },
-        {
-          "id": "Dc7hxt3Yajw-5605",
-          "title": "International lover song",
-          "startSec": 5605,
-          "endSec": 6192
-        },
-        {
-          "id": "Dc7hxt3Yajw-6192",
-          "title": "Pregnancy announcement song",
-          "startSec": 6192,
-          "endSec": 6715
-        },
-        {
-          "id": "Dc7hxt3Yajw-6715",
-          "title": "Final callers and wrap-up",
-          "startSec": 6715,
-          "endSec": 7336
-        },
-        {
-          "id": "Dc7hxt3Yajw-7336",
-          "title": "The final performance",
-          "startSec": 7336,
+          "id": "Dc7hxt3Yajw-6720",
+          "title": "Katie's Pregnant",
+          "startSec": 6720,
           "endSec": 8225
         }
       ]
@@ -20570,85 +19835,52 @@
       ],
       "status": "ok",
       "source": {
-        "kind": "chapters"
+        "kind": "comment",
+        "author": "@TheTeeJayGreen",
+        "commentId": "Ugz3eUXIqJ60iLQLpbh4AaABAg",
+        "likes": 2
       },
       "tracks": [
         {
-          "id": "E_hwdOCZ340-0",
-          "title": "Internet connection issues",
-          "startSec": 0,
-          "endSec": 155
+          "id": "E_hwdOCZ340-15",
+          "title": "Fuck Internet",
+          "startSec": 15,
+          "endSec": 891
         },
         {
-          "id": "E_hwdOCZ340-155",
-          "title": "Technical troubleshooting",
-          "startSec": 155,
-          "endSec": 476
+          "id": "E_hwdOCZ340-891",
+          "title": "Self-Hatred",
+          "startSec": 891,
+          "endSec": 1962
         },
         {
-          "id": "E_hwdOCZ340-476",
-          "title": "First caller and self-hatred",
-          "startSec": 476,
-          "endSec": 835
+          "id": "E_hwdOCZ340-1962",
+          "title": "Tony Tinderholt",
+          "startSec": 1962,
+          "endSec": 2960
         },
         {
-          "id": "E_hwdOCZ340-835",
-          "title": "Self-hatred performance",
-          "startSec": 835,
-          "endSec": 1537
+          "id": "E_hwdOCZ340-2960",
+          "title": "Time and Money",
+          "startSec": 2960,
+          "endSec": 3742
         },
         {
-          "id": "E_hwdOCZ340-1537",
-          "title": "Call with Perry Gilpin",
-          "startSec": 1537,
-          "endSec": 1912
+          "id": "E_hwdOCZ340-3742",
+          "title": "Camgirls",
+          "startSec": 3742,
+          "endSec": 4500
         },
         {
-          "id": "E_hwdOCZ340-1912",
-          "title": "Tony Tinderholt song",
-          "startSec": 1912,
-          "endSec": 2408
+          "id": "E_hwdOCZ340-4500",
+          "title": "Moldy House",
+          "startSec": 4500,
+          "endSec": 5795
         },
         {
-          "id": "E_hwdOCZ340-2408",
-          "title": "Call about time and money",
-          "startSec": 2408,
-          "endSec": 2947
-        },
-        {
-          "id": "E_hwdOCZ340-2947",
-          "title": "Time and money performance",
-          "startSec": 2947,
-          "endSec": 3469
-        },
-        {
-          "id": "E_hwdOCZ340-3469",
-          "title": "Cam girl anecdote and song",
-          "startSec": 3469,
-          "endSec": 4082
-        },
-        {
-          "id": "E_hwdOCZ340-4082",
-          "title": "Moldy house seance",
-          "startSec": 4082,
-          "endSec": 4731
-        },
-        {
-          "id": "E_hwdOCZ340-4731",
-          "title": "Hunger and food song",
-          "startSec": 4731,
-          "endSec": 5308
-        },
-        {
-          "id": "E_hwdOCZ340-5308",
-          "title": "Vegas hangover call",
-          "startSec": 5308,
-          "endSec": 5731
-        },
-        {
-          "id": "E_hwdOCZ340-5731",
-          "title": "Closing Vegas song and sign-off",
-          "startSec": 5731,
+          "id": "E_hwdOCZ340-5795",
+          "title": "Vegas Hangover",
+          "startSec": 5795,
           "endSec": 6721
         }
       ]
@@ -21594,73 +20826,46 @@
       "heatmap": null,
       "status": "ok",
       "source": {
-        "kind": "chapters"
+        "kind": "comment",
+        "author": "@dmc4793",
+        "commentId": "Ugz_7VhPjPN02-caPSh4AaABAg",
+        "likes": 28
       },
       "tracks": [
         {
-          "id": "I2ul2t_NVqM-0",
-          "title": "Livestream setup issues",
-          "startSec": 0,
-          "endSec": 622
+          "id": "I2ul2t_NVqM-610",
+          "title": "Nuke Proliferation",
+          "startSec": 610,
+          "endSec": 1338
         },
         {
-          "id": "I2ul2t_NVqM-622",
-          "title": "Nuclear proliferation song",
-          "startSec": 622,
-          "endSec": 1187
+          "id": "I2ul2t_NVqM-1338",
+          "title": "Twinkle Twinkle",
+          "startSec": 1338,
+          "endSec": 2130
         },
         {
-          "id": "I2ul2t_NVqM-1187",
-          "title": "Call with a parent",
-          "startSec": 1187,
-          "endSec": 1409
+          "id": "I2ul2t_NVqM-2130",
+          "title": "Return Policy",
+          "startSec": 2130,
+          "endSec": 3012
         },
         {
-          "id": "I2ul2t_NVqM-1409",
-          "title": "Twinkle twinkle song",
-          "startSec": 1409,
-          "endSec": 1831
+          "id": "I2ul2t_NVqM-3012",
+          "title": "Opera",
+          "startSec": 3012,
+          "endSec": 5490
         },
         {
-          "id": "I2ul2t_NVqM-1831",
-          "title": "Return policy song",
-          "startSec": 1831,
-          "endSec": 2203
+          "id": "I2ul2t_NVqM-5490",
+          "title": "Nick Cage",
+          "startSec": 5490,
+          "endSec": 6214
         },
         {
-          "id": "I2ul2t_NVqM-2203",
-          "title": "Call with German support",
-          "startSec": 2203,
-          "endSec": 3087
-        },
-        {
-          "id": "I2ul2t_NVqM-3087",
-          "title": "Opera song performance",
-          "startSec": 3087,
-          "endSec": 3518
-        },
-        {
-          "id": "I2ul2t_NVqM-3518",
-          "title": "School spirit discussion",
-          "startSec": 3518,
-          "endSec": 4350
-        },
-        {
-          "id": "I2ul2t_NVqM-4350",
-          "title": "School spirit song",
-          "startSec": 4350,
-          "endSec": 5142
-        },
-        {
-          "id": "I2ul2t_NVqM-5142",
-          "title": "Call from the Netherlands",
-          "startSec": 5142,
-          "endSec": 5725
-        },
-        {
-          "id": "I2ul2t_NVqM-5725",
-          "title": "Final songs and wrap up",
-          "startSec": 5725,
+          "id": "I2ul2t_NVqM-6214",
+          "title": "Encore? Maybe, click to find out",
+          "startSec": 6214,
           "endSec": 6580
         }
       ]
@@ -23630,223 +22835,148 @@
       ],
       "status": "ok",
       "source": {
-        "kind": "chapters"
+        "kind": "comment",
+        "author": "@WillyxWill",
+        "commentId": "Ugwiy-btsBln03va2EZ4AaABAg",
+        "likes": 135
       },
       "tracks": [
         {
-          "id": "OoXfY3sQMJU-0",
-          "title": "Introduction",
-          "startSec": 0,
-          "endSec": 269
+          "id": "OoXfY3sQMJU-148",
+          "title": "Misdemeanor Assault",
+          "startSec": 148,
+          "endSec": 482
         },
         {
-          "id": "OoXfY3sQMJU-269",
-          "title": "Taking it easy on Sunday",
-          "startSec": 269,
-          "endSec": 392
+          "id": "OoXfY3sQMJU-482",
+          "title": "No Time",
+          "startSec": 482,
+          "endSec": 764
         },
         {
-          "id": "OoXfY3sQMJU-392",
-          "title": "Restaurant interactions",
-          "startSec": 392,
-          "endSec": 579
+          "id": "OoXfY3sQMJU-764",
+          "title": "Scatting...on Acid",
+          "startSec": 764,
+          "endSec": 855
         },
         {
-          "id": "OoXfY3sQMJU-579",
-          "title": "Social awkwardness",
-          "startSec": 579,
-          "endSec": 728
+          "id": "OoXfY3sQMJU-855",
+          "title": "Try For Me",
+          "startSec": 855,
+          "endSec": 1250
         },
         {
-          "id": "OoXfY3sQMJU-728",
-          "title": "More restaurant scenes",
-          "startSec": 728,
-          "endSec": 841
+          "id": "OoXfY3sQMJU-1250",
+          "title": "I'm Gonna",
+          "startSec": 1250,
+          "endSec": 1551
         },
         {
-          "id": "OoXfY3sQMJU-841",
-          "title": "Performance interlude",
-          "startSec": 841,
-          "endSec": 976
+          "id": "OoXfY3sQMJU-1551",
+          "title": "Eat Ya Wife (King Kong Song) Random guy dances",
+          "startSec": 1551,
+          "endSec": 1892
         },
         {
-          "id": "OoXfY3sQMJU-976",
-          "title": "Ambition and determination",
-          "startSec": 976,
-          "endSec": 1203
+          "id": "OoXfY3sQMJU-1892",
+          "title": "Unicorn",
+          "startSec": 1892,
+          "endSec": 2258
         },
         {
-          "id": "OoXfY3sQMJU-1203",
-          "title": "Sponsorship and commentary",
-          "startSec": 1203,
-          "endSec": 1352
+          "id": "OoXfY3sQMJU-2258",
+          "title": "Martha Stewart (fan request)",
+          "startSec": 2258,
+          "endSec": 2638
         },
         {
-          "id": "OoXfY3sQMJU-1352",
-          "title": "Brutal honesty",
-          "startSec": 1352,
-          "endSec": 1544
+          "id": "OoXfY3sQMJU-2638",
+          "title": "GPS for Your Love",
+          "startSec": 2638,
+          "endSec": 3025
         },
         {
-          "id": "OoXfY3sQMJU-1544",
-          "title": "King Kong sketch",
-          "startSec": 1544,
-          "endSec": 1744
+          "id": "OoXfY3sQMJU-3025",
+          "title": "Parkinsons",
+          "startSec": 3025,
+          "endSec": 3266
         },
         {
-          "id": "OoXfY3sQMJU-1744",
-          "title": "Insurance claim comedy",
-          "startSec": 1744,
-          "endSec": 2027
+          "id": "OoXfY3sQMJU-3266",
+          "title": "Escababiboobibooda",
+          "startSec": 3266,
+          "endSec": 3405
         },
         {
-          "id": "OoXfY3sQMJU-2027",
-          "title": "Searching for a unicorn",
-          "startSec": 2027,
-          "endSec": 2158
+          "id": "OoXfY3sQMJU-3405",
+          "title": "Eye Contact",
+          "startSec": 3405,
+          "endSec": 3803
         },
         {
-          "id": "OoXfY3sQMJU-2158",
-          "title": "Religion and politics",
-          "startSec": 2158,
-          "endSec": 2229
+          "id": "OoXfY3sQMJU-3803",
+          "title": "Feeling",
+          "startSec": 3803,
+          "endSec": 4045
         },
         {
-          "id": "OoXfY3sQMJU-2229",
-          "title": "Martha Stewart cooking",
-          "startSec": 2229,
-          "endSec": 2527
+          "id": "OoXfY3sQMJU-4045",
+          "title": "Whew!!",
+          "startSec": 4045,
+          "endSec": 4445
         },
         {
-          "id": "OoXfY3sQMJU-2527",
-          "title": "Drunken monologue",
-          "startSec": 2527,
-          "endSec": 2716
+          "id": "OoXfY3sQMJU-4445",
+          "title": "Sharon's Panties",
+          "startSec": 4445,
+          "endSec": 4854
         },
         {
-          "id": "OoXfY3sQMJU-2716",
-          "title": "Lost keys sketch",
-          "startSec": 2716,
-          "endSec": 3009
+          "id": "OoXfY3sQMJU-4854",
+          "title": "Welcome",
+          "startSec": 4854,
+          "endSec": 5167
         },
         {
-          "id": "OoXfY3sQMJU-3009",
-          "title": "Shaking body song",
-          "startSec": 3009,
-          "endSec": 3386
+          "id": "OoXfY3sQMJU-5167",
+          "title": "Back On Track",
+          "startSec": 5167,
+          "endSec": 5583
         },
         {
-          "id": "OoXfY3sQMJU-3386",
-          "title": "Eye contact fixation",
-          "startSec": 3386,
-          "endSec": 3719
+          "id": "OoXfY3sQMJU-5583",
+          "title": "Ahh Ohh Ahh",
+          "startSec": 5583,
+          "endSec": 5976
         },
         {
-          "id": "OoXfY3sQMJU-3719",
-          "title": "Heroin monologue",
-          "startSec": 3719,
-          "endSec": 4219
+          "id": "OoXfY3sQMJU-5976",
+          "title": "Money in the Cup",
+          "startSec": 5976,
+          "endSec": 6223
         },
         {
-          "id": "OoXfY3sQMJU-4219",
-          "title": "Slowing down",
-          "startSec": 4219,
-          "endSec": 4437
+          "id": "OoXfY3sQMJU-6223",
+          "title": "Fuck Work",
+          "startSec": 6223,
+          "endSec": 6628
         },
         {
-          "id": "OoXfY3sQMJU-4437",
-          "title": "Horticulture talk",
-          "startSec": 4437,
-          "endSec": 4629
+          "id": "OoXfY3sQMJU-6628",
+          "title": "Come To Me",
+          "startSec": 6628,
+          "endSec": 6894
         },
         {
-          "id": "OoXfY3sQMJU-4629",
-          "title": "Sharon's panties sketch",
-          "startSec": 4629,
-          "endSec": 4843
+          "id": "OoXfY3sQMJU-6894",
+          "title": "Milk Dud",
+          "startSec": 6894,
+          "endSec": 7248
         },
         {
-          "id": "OoXfY3sQMJU-4843",
-          "title": "Final scenes",
-          "startSec": 4843,
-          "endSec": 5019
-        },
-        {
-          "id": "OoXfY3sQMJU-5019",
-          "title": "Smacking nipples",
-          "startSec": 5019,
-          "endSec": 5327
-        },
-        {
-          "id": "OoXfY3sQMJU-5327",
-          "title": "Mortgage default humor",
-          "startSec": 5327,
-          "endSec": 5537
-        },
-        {
-          "id": "OoXfY3sQMJU-5537",
-          "title": "Asad song",
-          "startSec": 5537,
-          "endSec": 5758
-        },
-        {
-          "id": "OoXfY3sQMJU-5758",
-          "title": "Feelings song",
-          "startSec": 5758,
-          "endSec": 6019
-        },
-        {
-          "id": "OoXfY3sQMJU-6019",
-          "title": "Money in a cup",
-          "startSec": 6019,
-          "endSec": 6164
-        },
-        {
-          "id": "OoXfY3sQMJU-6164",
-          "title": "Weird conversation",
-          "startSec": 6164,
-          "endSec": 6361
-        },
-        {
-          "id": "OoXfY3sQMJU-6361",
-          "title": "Sunday song",
-          "startSec": 6361,
-          "endSec": 6429
-        },
-        {
-          "id": "OoXfY3sQMJU-6429",
-          "title": "Quitting job sketch",
-          "startSec": 6429,
-          "endSec": 6558
-        },
-        {
-          "id": "OoXfY3sQMJU-6558",
-          "title": "Sooey Baby",
-          "startSec": 6558,
-          "endSec": 6795
-        },
-        {
-          "id": "OoXfY3sQMJU-6795",
-          "title": "Come to me",
-          "startSec": 6795,
-          "endSec": 7073
-        },
-        {
-          "id": "OoXfY3sQMJU-7073",
-          "title": "Candy store incident",
-          "startSec": 7073,
-          "endSec": 7276
-        },
-        {
-          "id": "OoXfY3sQMJU-7276",
-          "title": "Final performances",
-          "startSec": 7276,
-          "endSec": 7519
-        },
-        {
-          "id": "OoXfY3sQMJU-7519",
-          "title": "Conclusion and goodbye",
-          "startSec": 7519,
+          "id": "OoXfY3sQMJU-7248",
+          "title": "U Silly Bitch (fan request)",
+          "startSec": 7248,
           "endSec": 7704
         }
       ]
@@ -24398,121 +23528,118 @@
       "heatmap": null,
       "status": "ok",
       "source": {
-        "kind": "chapters"
+        "kind": "comment",
+        "author": "@WillyxWill",
+        "commentId": "UgzMQh6MRf-0gq3W1fZ4AaABAg",
+        "likes": 86
       },
       "tracks": [
         {
-          "id": "9-5Putni0NQ-0",
-          "title": "Opening remarks",
-          "startSec": 0,
-          "endSec": 177
+          "id": "9-5Putni0NQ-63",
+          "title": "What is a Dad?",
+          "startSec": 63,
+          "endSec": 358
         },
         {
-          "id": "9-5Putni0NQ-177",
-          "title": "Defining fatherhood",
-          "startSec": 177,
-          "endSec": 670
+          "id": "9-5Putni0NQ-358",
+          "title": "Potato Chips",
+          "startSec": 358,
+          "endSec": 760
         },
         {
-          "id": "9-5Putni0NQ-670",
-          "title": "Navigating the body",
-          "startSec": 670,
-          "endSec": 985
+          "id": "9-5Putni0NQ-760",
+          "title": "Bigger and Faster",
+          "startSec": 760,
+          "endSec": 1185
         },
         {
-          "id": "9-5Putni0NQ-985",
-          "title": "Future potential",
-          "startSec": 985,
-          "endSec": 1305
+          "id": "9-5Putni0NQ-1185",
+          "title": "For the Children",
+          "startSec": 1185,
+          "endSec": 1605
         },
         {
-          "id": "9-5Putni0NQ-1305",
-          "title": "Family partnerships",
-          "startSec": 1305,
-          "endSec": 1505
+          "id": "9-5Putni0NQ-1605",
+          "title": "Whoa",
+          "startSec": 1605,
+          "endSec": 1972
         },
         {
-          "id": "9-5Putni0NQ-1505",
-          "title": "Handling daily business",
-          "startSec": 1505,
-          "endSec": 2081
+          "id": "9-5Putni0NQ-1972",
+          "title": "Bubblin",
+          "startSec": 1972,
+          "endSec": 2620
         },
         {
-          "id": "9-5Putni0NQ-2081",
-          "title": "Soda and snacks",
-          "startSec": 2081,
-          "endSec": 2463
+          "id": "9-5Putni0NQ-2620",
+          "title": "Unicorns",
+          "startSec": 2620,
+          "endSec": 2910
         },
         {
-          "id": "9-5Putni0NQ-2463",
-          "title": "Imagination and unicorns",
-          "startSec": 2463,
-          "endSec": 3024
+          "id": "9-5Putni0NQ-2910",
+          "title": "Work it Out",
+          "startSec": 2910,
+          "endSec": 3266
         },
         {
-          "id": "9-5Putni0NQ-3024",
-          "title": "Safety and rules",
-          "startSec": 3024,
-          "endSec": 3337
+          "id": "9-5Putni0NQ-3266",
+          "title": "I do what I want",
+          "startSec": 3266,
+          "endSec": 3595
         },
         {
-          "id": "9-5Putni0NQ-3337",
-          "title": "Jeeps and games",
-          "startSec": 3337,
-          "endSec": 3774
+          "id": "9-5Putni0NQ-3595",
+          "title": "Video Games",
+          "startSec": 3595,
+          "endSec": 4009
         },
         {
-          "id": "9-5Putni0NQ-3774",
-          "title": "Gratitude and thanks",
-          "startSec": 3774,
-          "endSec": 4418
+          "id": "9-5Putni0NQ-4009",
+          "title": "Thank you/Ambien",
+          "startSec": 4009,
+          "endSec": 4865
         },
         {
-          "id": "9-5Putni0NQ-4418",
-          "title": "Lullabies and rest",
-          "startSec": 4418,
-          "endSec": 5022
+          "id": "9-5Putni0NQ-4865",
+          "title": "Thats Attractive",
+          "startSec": 4865,
+          "endSec": 5291
         },
         {
-          "id": "9-5Putni0NQ-5022",
-          "title": "Creative imagination",
-          "startSec": 5022,
-          "endSec": 5454
-        },
-        {
-          "id": "9-5Putni0NQ-5454",
-          "title": "Father's Day celebration",
-          "startSec": 5454,
+          "id": "9-5Putni0NQ-5291",
+          "title": "Daddy",
+          "startSec": 5291,
           "endSec": 5835
         },
         {
           "id": "9-5Putni0NQ-5835",
-          "title": "Moving quietly",
+          "title": "Tippy Tippy Toe",
           "startSec": 5835,
-          "endSec": 6219
+          "endSec": 6295
         },
         {
-          "id": "9-5Putni0NQ-6219",
-          "title": "Football passion",
-          "startSec": 6219,
-          "endSec": 6717
+          "id": "9-5Putni0NQ-6295",
+          "title": "FUNKY INSTRUMENTAL (my fave)",
+          "startSec": 6295,
+          "endSec": 6727
         },
         {
-          "id": "9-5Putni0NQ-6717",
-          "title": "Final celebrations",
-          "startSec": 6717,
-          "endSec": 7124
+          "id": "9-5Putni0NQ-6727",
+          "title": "Surprise",
+          "startSec": 6727,
+          "endSec": 7020
         },
         {
-          "id": "9-5Putni0NQ-7124",
-          "title": "Closing thoughts",
-          "startSec": 7124,
-          "endSec": 7463
+          "id": "9-5Putni0NQ-7020",
+          "title": "Goodbye",
+          "startSec": 7020,
+          "endSec": 7352
         },
         {
-          "id": "9-5Putni0NQ-7463",
-          "title": "Show wrap-up",
-          "startSec": 7463,
+          "id": "9-5Putni0NQ-7352",
+          "title": "ENCORE!!!",
+          "startSec": 7352,
           "endSec": 7636
         }
       ]
@@ -24924,109 +24051,76 @@
       "heatmap": null,
       "status": "ok",
       "source": {
-        "kind": "chapters"
+        "kind": "comment",
+        "author": "@danielarango8311",
+        "commentId": "UgySu7HsQ5P_vZGnzBp4AaABAg",
+        "likes": 18
       },
       "tracks": [
         {
           "id": "TvLl9nGyd8o-0",
-          "title": "Opening and bathroom humor",
+          "title": "Poop",
           "startSec": 0,
-          "endSec": 287
+          "endSec": 378
         },
         {
-          "id": "TvLl9nGyd8o-287",
-          "title": "Tipping and working",
-          "startSec": 287,
-          "endSec": 527
+          "id": "TvLl9nGyd8o-378",
+          "title": "Work",
+          "startSec": 378,
+          "endSec": 813
         },
         {
-          "id": "TvLl9nGyd8o-527",
-          "title": "Morning routine skit",
-          "startSec": 527,
-          "endSec": 703
+          "id": "TvLl9nGyd8o-813",
+          "title": "Trumpets",
+          "startSec": 813,
+          "endSec": 1295
         },
         {
-          "id": "TvLl9nGyd8o-703",
-          "title": "Musical requests",
-          "startSec": 703,
-          "endSec": 832
+          "id": "TvLl9nGyd8o-1295",
+          "title": "AoE",
+          "startSec": 1295,
+          "endSec": 1713
         },
         {
-          "id": "TvLl9nGyd8o-832",
-          "title": "Orchestra musical improv",
-          "startSec": 832,
-          "endSec": 1328
+          "id": "TvLl9nGyd8o-1713",
+          "title": "iPhone Guy",
+          "startSec": 1713,
+          "endSec": 2151
         },
         {
-          "id": "TvLl9nGyd8o-1328",
-          "title": "Gaming themed songs",
-          "startSec": 1328,
-          "endSec": 1521
+          "id": "TvLl9nGyd8o-2151",
+          "title": "Plants",
+          "startSec": 2151,
+          "endSec": 2565
         },
         {
-          "id": "TvLl9nGyd8o-1521",
-          "title": "iPhone line story",
-          "startSec": 1521,
-          "endSec": 1740
+          "id": "TvLl9nGyd8o-2565",
+          "title": "Sex Scene With Family",
+          "startSec": 2565,
+          "endSec": 3085
         },
         {
-          "id": "TvLl9nGyd8o-1740",
-          "title": "Conclusion of iPhone story",
-          "startSec": 1740,
-          "endSec": 2154
+          "id": "TvLl9nGyd8o-3085",
+          "title": "Crypto Currency",
+          "startSec": 3085,
+          "endSec": 3593
         },
         {
-          "id": "TvLl9nGyd8o-2154",
-          "title": "Plant blues song",
-          "startSec": 2154,
-          "endSec": 2175
+          "id": "TvLl9nGyd8o-3593",
+          "title": "Baby Bats",
+          "startSec": 3593,
+          "endSec": 4213
         },
         {
-          "id": "TvLl9nGyd8o-2175",
-          "title": "Botany discussion",
-          "startSec": 2175,
-          "endSec": 2452
+          "id": "TvLl9nGyd8o-4213",
+          "title": "Bad Bosses",
+          "startSec": 4213,
+          "endSec": 4859
         },
         {
-          "id": "TvLl9nGyd8o-2452",
-          "title": "Awkward family movie skit",
-          "startSec": 2452,
-          "endSec": 2855
-        },
-        {
-          "id": "TvLl9nGyd8o-2855",
-          "title": "Cryptocurrency song",
-          "startSec": 2855,
-          "endSec": 3446
-        },
-        {
-          "id": "TvLl9nGyd8o-3446",
-          "title": "Portfolio review",
-          "startSec": 3446,
-          "endSec": 3563
-        },
-        {
-          "id": "TvLl9nGyd8o-3563",
-          "title": "Batman themed song",
-          "startSec": 3563,
-          "endSec": 4210
-        },
-        {
-          "id": "TvLl9nGyd8o-4210",
-          "title": "Bad bosses skit",
-          "startSec": 4210,
-          "endSec": 4843
-        },
-        {
-          "id": "TvLl9nGyd8o-4843",
-          "title": "Gloria Ibanez song",
-          "startSec": 4843,
-          "endSec": 5647
-        },
-        {
-          "id": "TvLl9nGyd8o-5647",
-          "title": "Closing remarks",
-          "startSec": 5647,
+          "id": "TvLl9nGyd8o-4859",
+          "title": "Ms. Ibanez",
+          "startSec": 4859,
           "endSec": 5743
         }
       ]
@@ -25647,19 +24741,19 @@
         },
         {
           "id": "8_i8SrR7mD8-1130",
-          "title": "\"Time/Perspective (Prelude)\"",
+          "title": "Time/Perspective (Prelude)",
           "startSec": 1130,
           "endSec": 1228
         },
         {
           "id": "8_i8SrR7mD8-1228",
-          "title": "\"Time/Perspective (Part I)\"",
+          "title": "Time/Perspective (Part I)",
           "startSec": 1228,
           "endSec": 1715
         },
         {
           "id": "8_i8SrR7mD8-1715",
-          "title": "\"Time/Perspective (Part II)\"",
+          "title": "Time/Perspective (Part II)",
           "startSec": 1715,
           "endSec": 2172
         },
@@ -25689,7 +24783,7 @@
         },
         {
           "id": "8_i8SrR7mD8-4345",
-          "title": "\"HEAT GANG (Voicemail)\"",
+          "title": "HEAT GANG (Voicemail)",
           "startSec": 4345,
           "endSec": 4514
         },
@@ -26028,151 +25122,94 @@
       "heatmap": null,
       "status": "ok",
       "source": {
-        "kind": "chapters"
+        "kind": "comment",
+        "author": "@UpHighFly",
+        "commentId": "UgzIgzx2rVVbnvSDiFN4AaABAg",
+        "likes": 61
       },
       "tracks": [
         {
           "id": "5zM8wmvO9Qk-0",
-          "title": "Live stream intro",
+          "title": "Welcome",
           "startSec": 0,
-          "endSec": 246
+          "endSec": 680
         },
         {
-          "id": "5zM8wmvO9Qk-246",
-          "title": "Show opening and updates",
-          "startSec": 246,
-          "endSec": 361
+          "id": "5zM8wmvO9Qk-680",
+          "title": "Stoned",
+          "startSec": 680,
+          "endSec": 1735
         },
         {
-          "id": "5zM8wmvO9Qk-361",
-          "title": "First caller interaction",
-          "startSec": 361,
-          "endSec": 642
+          "id": "5zM8wmvO9Qk-1735",
+          "title": "The Singularity",
+          "startSec": 1735,
+          "endSec": 2740
         },
         {
-          "id": "5zM8wmvO9Qk-642",
-          "title": "Chat interaction and music",
-          "startSec": 642,
-          "endSec": 1036
+          "id": "5zM8wmvO9Qk-2740",
+          "title": "Poopin N Loopin/The Marlin",
+          "startSec": 2740,
+          "endSec": 3060
         },
         {
-          "id": "5zM8wmvO9Qk-1036",
-          "title": "Couch-ella festival theme",
-          "startSec": 1036,
-          "endSec": 1346
+          "id": "5zM8wmvO9Qk-3060",
+          "title": "Man Loves The Sea",
+          "startSec": 3060,
+          "endSec": 3935
         },
         {
-          "id": "5zM8wmvO9Qk-1346",
-          "title": "Second caller and topic",
-          "startSec": 1346,
-          "endSec": 1704
+          "id": "5zM8wmvO9Qk-3935",
+          "title": "Cursed Jewlery",
+          "startSec": 3935,
+          "endSec": 4422
         },
         {
-          "id": "5zM8wmvO9Qk-1704",
-          "title": "Singularity performance",
-          "startSec": 1704,
-          "endSec": 2036
+          "id": "5zM8wmvO9Qk-4422",
+          "title": "Getting Over It",
+          "startSec": 4422,
+          "endSec": 5350
         },
         {
-          "id": "5zM8wmvO9Qk-2036",
-          "title": "Tips and show notes",
-          "startSec": 2036,
-          "endSec": 2356
+          "id": "5zM8wmvO9Qk-5350",
+          "title": "Heavy Balls",
+          "startSec": 5350,
+          "endSec": 5750
         },
         {
-          "id": "5zM8wmvO9Qk-2356",
-          "title": "Third caller interaction",
-          "startSec": 2356,
-          "endSec": 2720
+          "id": "5zM8wmvO9Qk-5750",
+          "title": "Water/Pee Break",
+          "startSec": 5750,
+          "endSec": 6020
         },
         {
-          "id": "5zM8wmvO9Qk-2720",
-          "title": "Musical segments and tips",
-          "startSec": 2720,
-          "endSec": 3487
+          "id": "5zM8wmvO9Qk-6020",
+          "title": "Freestyle",
+          "startSec": 6020,
+          "endSec": 6505
         },
         {
-          "id": "5zM8wmvO9Qk-3487",
-          "title": "Fourth caller interaction",
-          "startSec": 3487,
-          "endSec": 3865
+          "id": "5zM8wmvO9Qk-6505",
+          "title": "Monks/Master Chief On Drugs",
+          "startSec": 6505,
+          "endSec": 7225
         },
         {
-          "id": "5zM8wmvO9Qk-3865",
-          "title": "Cursed jewelry song",
-          "startSec": 3865,
-          "endSec": 4283
+          "id": "5zM8wmvO9Qk-7225",
+          "title": "Missed Connections",
+          "startSec": 7225,
+          "endSec": 8035
         },
         {
-          "id": "5zM8wmvO9Qk-4283",
-          "title": "Handling breakups topic",
-          "startSec": 4283,
-          "endSec": 4488
+          "id": "5zM8wmvO9Qk-8035",
+          "title": "Cannibalism/Vietnam",
+          "startSec": 8035,
+          "endSec": 8693
         },
         {
-          "id": "5zM8wmvO9Qk-4488",
-          "title": "Tips and open lines",
-          "startSec": 4488,
-          "endSec": 4945
-        },
-        {
-          "id": "5zM8wmvO9Qk-4945",
-          "title": "Fifth caller interaction",
-          "startSec": 4945,
-          "endSec": 5322
-        },
-        {
-          "id": "5zM8wmvO9Qk-5322",
-          "title": "Bowling ball song",
-          "startSec": 5322,
-          "endSec": 5690
-        },
-        {
-          "id": "5zM8wmvO9Qk-5690",
-          "title": "Random thoughts and songs",
-          "startSec": 5690,
-          "endSec": 6428
-        },
-        {
-          "id": "5zM8wmvO9Qk-6428",
-          "title": "Monks on drugs song",
-          "startSec": 6428,
-          "endSec": 6733
-        },
-        {
-          "id": "5zM8wmvO9Qk-6733",
-          "title": "Craigslist theme song",
-          "startSec": 6733,
-          "endSec": 7426
-        },
-        {
-          "id": "5zM8wmvO9Qk-7426",
-          "title": "Sixth caller interaction",
-          "startSec": 7426,
-          "endSec": 8023
-        },
-        {
-          "id": "5zM8wmvO9Qk-8023",
-          "title": "Cannibalism song",
-          "startSec": 8023,
-          "endSec": 8440
-        },
-        {
-          "id": "5zM8wmvO9Qk-8440",
-          "title": "Seventh caller interaction",
-          "startSec": 8440,
-          "endSec": 8848
-        },
-        {
-          "id": "5zM8wmvO9Qk-8848",
-          "title": "Steve-o song",
-          "startSec": 8848,
-          "endSec": 9197
-        },
-        {
-          "id": "5zM8wmvO9Qk-9197",
-          "title": "Show closing",
-          "startSec": 9197,
+          "id": "5zM8wmvO9Qk-8693",
+          "title": "Steve-O as President",
+          "startSec": 8693,
           "endSec": 9402
         }
       ]
@@ -26955,133 +25992,106 @@
       ],
       "status": "ok",
       "source": {
-        "kind": "chapters"
+        "kind": "comment",
+        "author": "@zooball360",
+        "commentId": "UgzzkvTe0kujWdVFBfd4AaABAg",
+        "likes": 9
       },
       "tracks": [
         {
           "id": "V0lSYY6WbXo-0",
-          "title": "Livestream introduction",
+          "title": "Brunch Time",
           "startSec": 0,
-          "endSec": 274
+          "endSec": 305
         },
         {
-          "id": "V0lSYY6WbXo-274",
-          "title": "Casual conversation",
-          "startSec": 274,
-          "endSec": 674
+          "id": "V0lSYY6WbXo-305",
+          "title": "Traffic Sucks",
+          "startSec": 305,
+          "endSec": 617
         },
         {
-          "id": "V0lSYY6WbXo-674",
-          "title": "Food and hunger banter",
-          "startSec": 674,
-          "endSec": 865
+          "id": "V0lSYY6WbXo-617",
+          "title": "Hungry",
+          "startSec": 617,
+          "endSec": 732
         },
         {
-          "id": "V0lSYY6WbXo-865",
-          "title": "Olympics and performance",
-          "startSec": 865,
-          "endSec": 1137
+          "id": "V0lSYY6WbXo-732",
+          "title": "Interlude",
+          "startSec": 732,
+          "endSec": 937
         },
         {
-          "id": "V0lSYY6WbXo-1137",
-          "title": "Dancing and musical improvising",
-          "startSec": 1137,
-          "endSec": 1742
+          "id": "V0lSYY6WbXo-937",
+          "title": "Olympics",
+          "startSec": 937,
+          "endSec": 1144
         },
         {
-          "id": "V0lSYY6WbXo-1742",
-          "title": "Academy Awards and red carpet",
-          "startSec": 1742,
-          "endSec": 2032
+          "id": "V0lSYY6WbXo-1144",
+          "title": "Dancing",
+          "startSec": 1144,
+          "endSec": 1527
         },
         {
-          "id": "V0lSYY6WbXo-2032",
-          "title": "Preschool and childhood",
-          "startSec": 2032,
-          "endSec": 2176
+          "id": "V0lSYY6WbXo-1527",
+          "title": "You Know I Like What You Do",
+          "startSec": 1527,
+          "endSec": 1902
         },
         {
-          "id": "V0lSYY6WbXo-2176",
-          "title": "Corporate culture banter",
-          "startSec": 2176,
-          "endSec": 2503
+          "id": "V0lSYY6WbXo-1902",
+          "title": "Baby",
+          "startSec": 1902,
+          "endSec": 2316
         },
         {
-          "id": "V0lSYY6WbXo-2503",
-          "title": "Office antics and debates",
-          "startSec": 2503,
-          "endSec": 3133
+          "id": "V0lSYY6WbXo-2316",
+          "title": "Conference Room",
+          "startSec": 2316,
+          "endSec": 2669
         },
         {
-          "id": "V0lSYY6WbXo-3133",
-          "title": "Birthday celebrations",
-          "startSec": 3133,
-          "endSec": 3550
+          "id": "V0lSYY6WbXo-2669",
+          "title": "GIF",
+          "startSec": 2669,
+          "endSec": 3162
         },
         {
-          "id": "V0lSYY6WbXo-3550",
-          "title": "Disco and performance set",
-          "startSec": 3550,
-          "endSec": 4261
+          "id": "V0lSYY6WbXo-3162",
+          "title": "Sunday",
+          "startSec": 3162,
+          "endSec": 3605
         },
         {
-          "id": "V0lSYY6WbXo-4261",
-          "title": "Freestyle collaboration",
-          "startSec": 4261,
-          "endSec": 4531
+          "id": "V0lSYY6WbXo-3605",
+          "title": "Berlin Club Mix",
+          "startSec": 3605,
+          "endSec": 4114
         },
         {
-          "id": "V0lSYY6WbXo-4531",
-          "title": "Couch chat and snacks",
-          "startSec": 4531,
-          "endSec": 4934
+          "id": "V0lSYY6WbXo-4114",
+          "title": "Braindead Freestyle",
+          "startSec": 4114,
+          "endSec": 4566
         },
         {
-          "id": "V0lSYY6WbXo-4934",
-          "title": "Musical finale and outro",
-          "startSec": 4934,
-          "endSec": 5199
+          "id": "V0lSYY6WbXo-4566",
+          "title": "Salsa",
+          "startSec": 4566,
+          "endSec": 4988
         },
         {
-          "id": "V0lSYY6WbXo-5199",
-          "title": "Break and location change",
-          "startSec": 5199,
-          "endSec": 6117
+          "id": "V0lSYY6WbXo-4988",
+          "title": "Stop That Rape",
+          "startSec": 4988,
+          "endSec": 5238
         },
         {
-          "id": "V0lSYY6WbXo-6117",
-          "title": "The couch interview series",
-          "startSec": 6117,
-          "endSec": 6644
-        },
-        {
-          "id": "V0lSYY6WbXo-6644",
-          "title": "Creative process discussion",
-          "startSec": 6644,
-          "endSec": 7475
-        },
-        {
-          "id": "V0lSYY6WbXo-7475",
-          "title": "Guest Q&A and odd facts",
-          "startSec": 7475,
-          "endSec": 8488
-        },
-        {
-          "id": "V0lSYY6WbXo-8488",
-          "title": "Zookeeper guest segment",
-          "startSec": 8488,
-          "endSec": 9665
-        },
-        {
-          "id": "V0lSYY6WbXo-9665",
-          "title": "Future plans and musical growth",
-          "startSec": 9665,
-          "endSec": 10395
-        },
-        {
-          "id": "V0lSYY6WbXo-10395",
-          "title": "Reflections and final sign-off",
-          "startSec": 10395,
+          "id": "V0lSYY6WbXo-5238",
+          "title": "Love",
+          "startSec": 5238,
           "endSec": 12409
         }
       ]
@@ -27744,25 +26754,28 @@
       "heatmap": null,
       "status": "ok",
       "source": {
-        "kind": "chapters"
+        "kind": "comment",
+        "author": "@MarcRebillet",
+        "commentId": "UgzKzlaXbGrlslQuvBp4AaABAg",
+        "likes": 5
       },
       "tracks": [
         {
           "id": "KRhkV-BhoaI-0",
-          "title": "Music, performance, and nerves",
+          "title": "First Caller",
           "startSec": 0,
-          "endSec": 842
+          "endSec": 920
         },
         {
-          "id": "KRhkV-BhoaI-842",
-          "title": "Internet culture and memories",
-          "startSec": 842,
-          "endSec": 1942
+          "id": "KRhkV-BhoaI-920",
+          "title": "Second Caller",
+          "startSec": 920,
+          "endSec": 1941
         },
         {
-          "id": "KRhkV-BhoaI-1942",
-          "title": "Childhood memories and reflection",
-          "startSec": 1942,
+          "id": "KRhkV-BhoaI-1941",
+          "title": "Third Caller",
+          "startSec": 1941,
           "endSec": 2558
         }
       ]
@@ -27867,73 +26880,58 @@
       "heatmap": null,
       "status": "ok",
       "source": {
-        "kind": "chapters"
+        "kind": "comment",
+        "author": "@MarcRebillet",
+        "commentId": "Ugwg-sHxGaQSpB5ICu14AaABAg",
+        "likes": 2
       },
       "tracks": [
         {
           "id": "U-_V-Zz8Z80-0",
-          "title": "Call with Roger",
+          "title": "First Caller",
           "startSec": 0,
-          "endSec": 553
+          "endSec": 716
         },
         {
-          "id": "U-_V-Zz8Z80-553",
-          "title": "Trolling the stream",
-          "startSec": 553,
-          "endSec": 748
+          "id": "U-_V-Zz8Z80-716",
+          "title": "Second Caller",
+          "startSec": 716,
+          "endSec": 1629
         },
         {
-          "id": "U-_V-Zz8Z80-748",
-          "title": "Troll commentary",
-          "startSec": 748,
-          "endSec": 933
+          "id": "U-_V-Zz8Z80-1629",
+          "title": "Third Caller",
+          "startSec": 1629,
+          "endSec": 1960
         },
         {
-          "id": "U-_V-Zz8Z80-933",
-          "title": "The nature of jealousy",
-          "startSec": 933,
-          "endSec": 1231
+          "id": "U-_V-Zz8Z80-1960",
+          "title": "Fourth Caller",
+          "startSec": 1960,
+          "endSec": 2572
         },
         {
-          "id": "U-_V-Zz8Z80-1231",
-          "title": "Talent and artistry",
-          "startSec": 1231,
-          "endSec": 1603
-        },
-        {
-          "id": "U-_V-Zz8Z80-1603",
-          "title": "Call for new ideas",
-          "startSec": 1603,
-          "endSec": 1945
-        },
-        {
-          "id": "U-_V-Zz8Z80-1945",
-          "title": "Jealousy and mastery",
-          "startSec": 1945,
-          "endSec": 2602
-        },
-        {
-          "id": "U-_V-Zz8Z80-2602",
-          "title": "Behind the scenes",
-          "startSec": 2602,
+          "id": "U-_V-Zz8Z80-2572",
+          "title": "Third Caller Repeat",
+          "startSec": 2572,
           "endSec": 2878
         },
         {
           "id": "U-_V-Zz8Z80-2878",
-          "title": "Personal envy",
+          "title": "Fifth Caller",
           "startSec": 2878,
-          "endSec": 3288
+          "endSec": 3295
         },
         {
-          "id": "U-_V-Zz8Z80-3288",
-          "title": "Host's insecurities",
-          "startSec": 3288,
-          "endSec": 4011
+          "id": "U-_V-Zz8Z80-3295",
+          "title": "Sixth Caller",
+          "startSec": 3295,
+          "endSec": 4022
         },
         {
-          "id": "U-_V-Zz8Z80-4011",
-          "title": "Work, stress, and relapse",
-          "startSec": 4011,
+          "id": "U-_V-Zz8Z80-4022",
+          "title": "Seventh Caller",
+          "startSec": 4022,
           "endSec": 4741
         }
       ]
@@ -28035,54 +27033,57 @@
       "heatmap": null,
       "status": "ok",
       "source": {
-        "kind": "chapters"
+        "kind": "comment",
+        "author": "@MarcRebillet",
+        "commentId": "UgzYxVcxANkXXyux7LR4AaABAg",
+        "likes": 5
       },
       "tracks": [
         {
           "id": "XzjmCwxm5dA-0",
-          "title": "Call from Mississippi",
+          "title": "First Caller",
           "startSec": 0,
-          "endSec": 639
+          "endSec": 569
         },
         {
-          "id": "XzjmCwxm5dA-639",
-          "title": "Gross stories and humor",
-          "startSec": 639,
-          "endSec": 1023
+          "id": "XzjmCwxm5dA-569",
+          "title": "Second Caller",
+          "startSec": 569,
+          "endSec": 1068
         },
         {
-          "id": "XzjmCwxm5dA-1023",
-          "title": "Trolls and dietary rants",
-          "startSec": 1023,
-          "endSec": 1396
+          "id": "XzjmCwxm5dA-1068",
+          "title": "Third Caller",
+          "startSec": 1068,
+          "endSec": 1198
         },
         {
-          "id": "XzjmCwxm5dA-1396",
-          "title": "Gaming and life philosophy",
-          "startSec": 1396,
-          "endSec": 1754
+          "id": "XzjmCwxm5dA-1198",
+          "title": "Fourth Caller",
+          "startSec": 1198,
+          "endSec": 1801
         },
         {
-          "id": "XzjmCwxm5dA-1754",
-          "title": "Kittens, cats, and dogs",
-          "startSec": 1754,
-          "endSec": 2230
+          "id": "XzjmCwxm5dA-1801",
+          "title": "Fifth Caller",
+          "startSec": 1801,
+          "endSec": 2280
         },
         {
-          "id": "XzjmCwxm5dA-2230",
-          "title": "Canadian perspective",
-          "startSec": 2230,
-          "endSec": 2921
+          "id": "XzjmCwxm5dA-2280",
+          "title": "Sixth Caller",
+          "startSec": 2280,
+          "endSec": 2930
         },
         {
-          "id": "XzjmCwxm5dA-2921",
-          "title": "Airsoft and show feedback",
-          "startSec": 2921,
+          "id": "XzjmCwxm5dA-2930",
+          "title": "Seventh Caller",
+          "startSec": 2930,
           "endSec": 3361
         },
         {
           "id": "XzjmCwxm5dA-3361",
-          "title": "Positivity and closing",
+          "title": "Eighth Caller",
           "startSec": 3361,
           "endSec": 4058
         }
@@ -28104,73 +27105,70 @@
       "heatmap": null,
       "status": "ok",
       "source": {
-        "kind": "chapters"
+        "kind": "comment",
+        "author": "@MarcRebillet",
+        "commentId": "UgwS4d14E93bO8YfzCh4AaABAg",
+        "likes": 10
       },
       "tracks": [
         {
-          "id": "5ScwiEoJ8WI-0",
-          "title": "Opening the lines",
-          "startSec": 0,
+          "id": "5ScwiEoJ8WI-35",
+          "title": "First Caller",
+          "startSec": 35,
           "endSec": 115
         },
         {
           "id": "5ScwiEoJ8WI-115",
-          "title": "The nature of anonymity",
+          "title": "Second Caller",
           "startSec": 115,
-          "endSec": 340
+          "endSec": 358
         },
         {
-          "id": "5ScwiEoJ8WI-340",
-          "title": "Dealing with trolls",
-          "startSec": 340,
-          "endSec": 515
+          "id": "5ScwiEoJ8WI-358",
+          "title": "Third Caller",
+          "startSec": 358,
+          "endSec": 517
         },
         {
-          "id": "5ScwiEoJ8WI-515",
-          "title": "Small grievances",
-          "startSec": 515,
-          "endSec": 934
+          "id": "5ScwiEoJ8WI-517",
+          "title": "Fourth Caller",
+          "startSec": 517,
+          "endSec": 1016
         },
         {
-          "id": "5ScwiEoJ8WI-934",
-          "title": "More disruptive calls",
-          "startSec": 934,
+          "id": "5ScwiEoJ8WI-1016",
+          "title": "Fifth Caller",
+          "startSec": 1016,
           "endSec": 1120
         },
         {
           "id": "5ScwiEoJ8WI-1120",
-          "title": "Understanding anger",
+          "title": "Sixth Caller",
           "startSec": 1120,
-          "endSec": 1560
+          "endSec": 1605
         },
         {
-          "id": "5ScwiEoJ8WI-1560",
-          "title": "Addiction and recovery",
-          "startSec": 1560,
-          "endSec": 2643
+          "id": "5ScwiEoJ8WI-1605",
+          "title": "Seventh Caller",
+          "startSec": 1605,
+          "endSec": 2697
         },
         {
-          "id": "5ScwiEoJ8WI-2643",
-          "title": "Harassment on the line",
-          "startSec": 2643,
-          "endSec": 2795
+          "id": "5ScwiEoJ8WI-2697",
+          "title": "Eighth Caller",
+          "startSec": 2697,
+          "endSec": 2809
         },
         {
-          "id": "5ScwiEoJ8WI-2795",
-          "title": "Professional burnout",
-          "startSec": 2795,
-          "endSec": 3170
+          "id": "5ScwiEoJ8WI-2809",
+          "title": "Ninth Caller",
+          "startSec": 2809,
+          "endSec": 3195
         },
         {
-          "id": "5ScwiEoJ8WI-3170",
-          "title": "Eating disorders",
-          "startSec": 3170,
-          "endSec": 4037
-        },
-        {
-          "id": "5ScwiEoJ8WI-4037",
-          "title": "Episode wrap-up",
-          "startSec": 4037,
+          "id": "5ScwiEoJ8WI-3195",
+          "title": "Tenth Caller",
+          "startSec": 3195,
           "endSec": 4140
         }
       ]
@@ -28239,37 +27237,40 @@
       "heatmap": null,
       "status": "ok",
       "source": {
-        "kind": "chapters"
+        "kind": "comment",
+        "author": "@MarcRebillet",
+        "commentId": "Ugh_6B_LiO_ab3gCoAEC",
+        "likes": 7
       },
       "tracks": [
         {
           "id": "9P1jT1zF4bk-0",
-          "title": "Introductions and work",
+          "title": "First Caller",
           "startSec": 0,
-          "endSec": 96
+          "endSec": 610
         },
         {
-          "id": "9P1jT1zF4bk-96",
-          "title": "Discussing regret",
-          "startSec": 96,
-          "endSec": 616
+          "id": "9P1jT1zF4bk-610",
+          "title": "Second Caller",
+          "startSec": 610,
+          "endSec": 1307
         },
         {
-          "id": "9P1jT1zF4bk-616",
-          "title": "Creative ambitions",
-          "startSec": 616,
-          "endSec": 1200
+          "id": "9P1jT1zF4bk-1307",
+          "title": "Third Caller",
+          "startSec": 1307,
+          "endSec": 2078
         },
         {
-          "id": "9P1jT1zF4bk-1200",
-          "title": "Ambition and persistence",
-          "startSec": 1200,
-          "endSec": 2038
+          "id": "9P1jT1zF4bk-2078",
+          "title": "Fourth Caller",
+          "startSec": 2078,
+          "endSec": 2425
         },
         {
-          "id": "9P1jT1zF4bk-2038",
-          "title": "Call-in show challenges",
-          "startSec": 2038,
+          "id": "9P1jT1zF4bk-2425",
+          "title": "Fifth Caller",
+          "startSec": 2425,
           "endSec": 2551
         }
       ]

@@ -70,7 +70,7 @@ within one line of the chosen one. Check those on YouTube.
 ```
 
 - `exclude` hides a video.
-- `source` forces a specific comment. The comment id is the `lc=` value in the comment's link.
+- `source` forces a specific comment (the comment id is the `lc=` value in the comment's link), or `"description"`, `"chapters"` or `"none"`.
 - `rename` changes one track title, keyed by `<videoId>-<startSec>`.
 - `tracks` replaces a video's list entirely. The page shows it as curated.
 

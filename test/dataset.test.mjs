@@ -100,3 +100,10 @@ test('heatmap: sorted, clamped, rounded values; null without data', async () => 
   assert.deepEqual(entry.heatmap, [0.1, 0.5, 0.2]);
   assert.deepEqual(validate(JSON.parse(serialize(buildDataset([entry]))), schema), []);
 });
+
+test('override: source can force chapters, the description, or no list', () => {
+  const chapters = [1, 2, 3].map((m) => ({ start_time: m * 60, title: `Ch ${m}` }));
+  assert.equal(buildVideoEntry(info({ chapters }), { source: { abcdefghijk: 'chapters' } }).entry.source.kind, 'chapters');
+  assert.equal(buildVideoEntry(info({ description: lines(3) }), { source: { abcdefghijk: 'description' } }).entry.source.kind, 'description');
+  assert.equal(buildVideoEntry(info(), { source: { abcdefghijk: 'none' } }).entry.status, 'no-tracklist');
+});

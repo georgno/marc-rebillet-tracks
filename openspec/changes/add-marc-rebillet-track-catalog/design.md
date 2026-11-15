@@ -55,14 +55,14 @@ Alternative considered: separate packages for the scraper and the site. That is 
 
 ### D3. Parsing and source selection (pure functions, unit-tested)
 - Timestamp regex: `(?<![\d:])(?:(\d{1,2}):)?(\d{1,2}):(\d{2})(?![\d:])`. A line counts as valid when it has exactly one timestamp, or when the first timestamp leads the line. The title is the line with the timestamp, list bullets (`•-–—*|>`), leading numbering (`1.`, `#1`) and wrapping brackets/quotes removed, then trimmed. Lines left with an empty title get the title `Untitled`.
-- Candidates are the description, chapters (`info.chapters`) and each top-level comment. Each is scored by how many valid lines it has after the range check. A candidate needs at least 3 lines. The highest score wins. Ties go to the description, then chapters, then comment likes. Comments by the channel owner (`author_is_uploader`) win ties against other comments.
+- Candidates are the description, chapters (`info.chapters`) and each top-level comment. Each is scored by how many valid lines it has after the range check. A candidate needs at least 3 lines. The highest score wins. Ties go to the description, then the channel owner's comment (`author_is_uploader`), then comment likes. Chapters only compete when no description or comment qualifies. The first full crawl showed YouTube's automatic chapters ("Opening remarks", "Defining fatherhood") winning by a line or two over viewer comments that name the songs, and creator-written chapters repeat the description anyway.
 - Duplicate start times are merged by keeping the first title. Times beyond the duration are dropped (see spec).
 - Track id is `<videoId>-<startSeconds>`. It stays stable across runs and is unique within a video after deduplication.
 
 ### D4. Dataset format
 `data/tracks.json` has the shape `{ schemaVersion: 1, generatedAt, channel, videos: [{ id, title, publishedAt, durationSec, status, source: { kind, author?, commentId?, likes? }, tracks: [{ id, title, startSec, endSec }] }] }`. Videos are sorted newest first, and tracks by start time. The file is pretty-printed with a fixed key order. `generatedAt` is the only value that changes on an idempotent run. `data/schema.json` (JSON Schema) is checked by a small dependency-free validator in `lib/dataset.mjs`, so `ajv` is not needed. Commenter handles are public on YouTube. Only the handle and comment id are stored.
 
-`data/overrides.json` has the shape `{ exclude: [videoId], source: { videoId: commentId }, rename: { "videoId-startSec": "New title" }, tracks: { videoId: [{ startSec, title }] } }`.
+`data/overrides.json` has the shape `{ exclude: [videoId], source: { videoId: commentId | "description" | "chapters" | "none" }, rename: { "videoId-startSec": "New title" }, tracks: { videoId: [{ startSec, title }] } }`.
 
 ### D5. Site: plain HTML plus one ES module, data loaded at runtime
 - `site/index.html` loads the kakao shared CSS/JS and the components it uses: `header-bar`, `theme-switch`, `text-input` (search), `tabs` (All tracks / By stream), `card` (stream groups), `badge` (track counts), `button`. Track rows are plain semantic `<ul>`/`<li>` markup styled with `--kakao-*` tokens in `app.css`. We do not use `kakao-list` (see Context).

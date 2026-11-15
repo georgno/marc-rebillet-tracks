@@ -18,10 +18,14 @@ The harvester SHALL enumerate all public videos and past livestreams of the chan
 - **THEN** the video is not processed and does not appear in the dataset
 
 ### Requirement: Timestamp list source selection
-For each eligible video the harvester SHALL consider the video description, YouTube chapters and top-level comments as candidate sources. It SHALL select as primary source the candidate with the most valid timestamp lines, provided it has at least 3. Ties SHALL go to the description, then to the comment with the most likes.
+For each eligible video the harvester SHALL consider the video description, YouTube chapters and top-level comments as candidate sources. It SHALL select as primary source the description or comment with the most valid timestamp lines, provided it has at least 3. Ties SHALL go to the description, then the uploader's comment, then the most liked comment. Chapters SHALL be used only when no description or comment qualifies.
 
 #### Scenario: Comment list beats sparse description
 - **WHEN** the description holds 1 timestamp and a comment holds 14 timestamp lines
+- **THEN** the comment is selected as the primary source
+
+#### Scenario: Automatic chapters do not beat a song list
+- **WHEN** a video's chapters have 19 lines and a viewer comment naming the songs has 18
 - **THEN** the comment is selected as the primary source
 
 #### Scenario: No usable list
@@ -84,7 +88,7 @@ For each fetched video the harvester SHALL record YouTube's "Most replayed" grap
 - **THEN** its entry has a null heatmap and the dataset is still valid
 
 ### Requirement: Manual overrides
-The harvester SHALL apply `data/overrides.json` on every run. An override can exclude a video, force a specific comment id as the source, rename a track by video id and start time, or supply a complete track list for a video. Overrides SHALL take precedence over automatic selection.
+The harvester SHALL apply `data/overrides.json` on every run. An override can exclude a video, force the source (a specific comment id, the description, the chapters, or none), rename a track by video id and start time, or supply a complete track list for a video. Overrides SHALL take precedence over automatic selection.
 
 #### Scenario: Forced source comment
 - **WHEN** overrides set comment `Ugx123` as the source for video `abc`

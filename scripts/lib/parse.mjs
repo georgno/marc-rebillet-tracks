@@ -32,9 +32,12 @@ export function cleanTitle(text) {
     t = t.replace(/^(?:#?\d{1,3}[.)]|#\d{1,3})\s+/, '');
     t = t.replace(/^(?:\(\s*\)|\[\s*\])\s*|\s*(?:\(\s*\)|\[\s*\])$/g, ''); // empty brackets left by a removed timestamp
   }
-  // Unwrap a title fully enclosed in quotes or brackets.
-  const wrap = t.match(/^(["'“”‘’«(\[])(.*)(["'“”‘’»)\]])$/);
-  if (wrap && !/["'“”‘’«»()\[\]]/.test(wrap[2])) t = wrap[2].trim();
+  // Unwrap a title fully enclosed in quotes (brackets inside are fine) …
+  const quoted = t.match(/^["“”«‘’'](.*)["“”»‘’']$/);
+  if (quoted && !/["“”«»]/.test(quoted[1])) t = quoted[1].trim();
+  // … or fully enclosed in one pair of brackets.
+  const bracketed = t.match(/^[(\[](.*)[)\]]$/);
+  if (bracketed && !/[()\[\]]/.test(bracketed[1])) t = bracketed[1].trim();
   return t.trim();
 }
 
@@ -90,7 +93,7 @@ export function normalizeTracks(raw, durationSec) {
 
 const KIND_RANK = { description: 0, chapters: 1, comment: 2 };
 
-/** Ordering for equal scores: description, chapters, uploader comment, likes. */
+/** Ordering for equal scores: description, uploader comment, likes (chapters never compete, see selectSource). */
 function tieBreak(a, b) {
   const ka = KIND_RANK[a.kind];
   const kb = KIND_RANK[b.kind];
@@ -137,10 +140,13 @@ export function candidatesFromInfo(info) {
  * (used to flag close calls for manual review).
  */
 export function selectSource(candidates) {
-  const eligible = candidates
-    .filter((c) => c.tracks.length >= MIN_LINES)
-    .sort((a, b) => b.tracks.length - a.tracks.length || tieBreak(a, b));
-  return { best: eligible[0] || null, runnerUp: eligible[1] || null };
+  const rank = (list) =>
+    list.filter((c) => c.tracks.length >= MIN_LINES).sort((a, b) => b.tracks.length - a.tracks.length || tieBreak(a, b));
+  // Chapters are a fallback only: creator-written ones repeat the description
+  // (scored on its own), and YouTube's automatic ones describe the talk, not songs.
+  const primary = rank(candidates.filter((c) => c.kind !== 'chapters'));
+  const pool = primary.length ? primary : rank(candidates.filter((c) => c.kind === 'chapters'));
+  return { best: pool[0] || null, runnerUp: pool[1] || null };
 }
 
 /** "H:MM:SS" / "M:SS" for display and tests. */

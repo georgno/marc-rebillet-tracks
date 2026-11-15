@@ -27,6 +27,8 @@ test('strips bullets, numbering, colons, dashes and wrapping quotes', () => {
   assert.equal(parseLine('1. 4:20 – Couch Song').title, 'Couch Song');
   assert.equal(parseLine('#12 10:00 — Tuba Time').title, 'Tuba Time');
   assert.equal(parseLine('(5:00) Late Night Ballad').title, 'Late Night Ballad');
+  assert.equal(parseLine('0:30 “Bio Diesel (Drugs In The Park)”').title, 'Bio Diesel (Drugs In The Park)');
+  assert.equal(parseLine("1:00 Marc's Mom").title, "Marc's Mom");
 });
 
 test('ranges keep the first timestamp and drop the second from the title', () => {
@@ -86,7 +88,7 @@ test('no candidate with 3+ lines gives no source', () => {
   assert.equal(best, null);
 });
 
-test('ties go to description, then chapters, then uploader, then likes', () => {
+test('ties go to description, then uploader, then likes; chapters only as fallback', () => {
   const chapters = [1, 2, 3].map((m) => ({ start_time: m * 60, title: `Ch ${m}` }));
   const comments = [
     { id: 'liked', text: lines(3), like_count: 100, parent: 'root' },
@@ -94,7 +96,8 @@ test('ties go to description, then chapters, then uploader, then likes', () => {
     { id: 'marc', text: lines(3), like_count: 1, parent: 'root', author_is_uploader: true },
   ];
   assert.equal(selectSource(candidatesFromInfo(info({ description: lines(3), chapters, comments }))).best.kind, 'description');
-  assert.equal(selectSource(candidatesFromInfo(info({ chapters, comments }))).best.kind, 'chapters');
+  assert.equal(selectSource(candidatesFromInfo(info({ chapters, comments }))).best.commentId, 'marc');
+  assert.equal(selectSource(candidatesFromInfo(info({ chapters }))).best.kind, 'chapters');
   assert.equal(selectSource(candidatesFromInfo(info({ comments }))).best.commentId, 'marc');
   assert.equal(selectSource(candidatesFromInfo(info({ comments: comments.slice(0, 2) }))).best.commentId, 'liked');
 });
@@ -108,4 +111,10 @@ test('formatTime', () => {
   assert.equal(formatTime(754), '12:34');
   assert.equal(formatTime(3723), '1:02:03');
   assert.equal(formatTime(5), '0:05');
+});
+
+test('automatic chapters with more lines do not beat a song comment', () => {
+  const chapters = Array.from({ length: 19 }, (_, i) => ({ start_time: i * 300, title: `Topic ${i}` }));
+  const comments = [{ id: 'songs', text: lines(18), like_count: 86, parent: 'root' }];
+  assert.equal(selectSource(candidatesFromInfo(info({ chapters, comments }))).best.commentId, 'songs');
 });
