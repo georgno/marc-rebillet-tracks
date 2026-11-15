@@ -61,6 +61,17 @@ The harvester SHALL write `data/tracks.json` containing a schema version, the ge
 - **WHEN** a video's tracks come from a comment by `@someviewer`
 - **THEN** the video entry names `comment` as its source kind and records `@someviewer` and the comment id
 
+### Requirement: Storyboard capture
+For each fetched video the harvester SHALL record its sharpest storyboard (the seek-bar preview sprite sheets YouTube serves): the sheet URL template, frame size, columns and rows per sheet, and frames per second. A video without one SHALL record no storyboard.
+
+#### Scenario: Storyboard recorded
+- **WHEN** a fetched video offers storyboards of 48, 80 and 160 px frame width
+- **THEN** its entry records the 160 px storyboard with its URL template, grid size and frame rate
+
+#### Scenario: No storyboard
+- **WHEN** a fetched video offers no storyboard
+- **THEN** its entry has a null storyboard and the dataset is still valid
+
 ### Requirement: Manual overrides
 The harvester SHALL apply `data/overrides.json` on every run. An override can exclude a video, force a specific comment id as the source, rename a track by video id and start time, or supply a complete track list for a video. Overrides SHALL take precedence over automatic selection.
 

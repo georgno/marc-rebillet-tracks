@@ -38,6 +38,21 @@ Every track SHALL link to `https://www.youtube.com/watch?v=<videoId>&t=<startSec
 - **WHEN** the user activates the track starting at 754 s in video `abc123`
 - **THEN** `https://www.youtube.com/watch?v=abc123&t=754s` opens in a new tab
 
+### Requirement: Thumbnails
+Each stream SHALL show its YouTube video thumbnail. Each track SHALL show the storyboard frame nearest its start time, cropped from the sprite sheet. If a video has no storyboard, or its sheet fails to load, the track SHALL show the video thumbnail instead. All images SHALL load directly from YouTube and SHALL NOT be stored in the repository or the built site.
+
+#### Scenario: Track frame
+- **WHEN** a track starts at 880 s in a video whose storyboard has 5×5 frames per sheet at one frame per 10 s
+- **THEN** the track shows cell 13 of sheet 3, loaded from YouTube
+
+#### Scenario: Sheet unavailable
+- **WHEN** a track's storyboard sheet returns an error
+- **THEN** the track shows the video's thumbnail instead
+
+#### Scenario: Nothing stored
+- **WHEN** the site is built
+- **THEN** `dist/` contains no thumbnail or storyboard image files
+
 ### Requirement: Source attribution
 Each stream's track list SHALL credit its source: for a comment, the commenter's handle linked to the comment; for the description or chapters, a note saying so; for a manual override, a note saying it was curated.
 

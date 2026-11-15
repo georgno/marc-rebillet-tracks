@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-14T23:56:17.936Z",
+  "generatedAt": "2026-11-15T00:08:25.627Z",
   "channel": {
     "handle": "@marcrebillet",
     "url": "https://www.youtube.com/@marcrebillet"
@@ -11,6 +11,14 @@
       "title": "SWEET LITTLE SUNDAY STREAM",
       "publishedAt": "2026-11-08",
       "durationSec": 7734,
+      "storyboard": {
+        "url": "https://i.ytimg.com/sb/015vFO5SbPs/storyboard3_L3/M$M.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgjxwsPXBg==&sigh=rs$AOn4CLCCfI_JP4IxzzxSWrW2yikJWLj78Q",
+        "w": 320,
+        "h": 180,
+        "cols": 3,
+        "rows": 3,
+        "fps": 0.10020687871735195
+      },
       "status": "no-tracklist",
       "source": null,
       "tracks": []
@@ -20,6 +28,14 @@
       "title": "QUARANTINE STREAM: DAY ONE",
       "publishedAt": "2020-03-17",
       "durationSec": 7592,
+      "storyboard": {
+        "url": "https://i.ytimg.com/sb/pLvY9M-RcFk/storyboard3_L2/M$M.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgioyMPzBQ==&sigh=rs$AOn4CLBGByLi3YEJoc8LODV3QA7Cv7fUxw",
+        "w": 160,
+        "h": 90,
+        "cols": 5,
+        "rows": 5,
+        "fps": 0.10023709167544784
+      },
       "status": "ok",
       "source": {
         "kind": "comment",

@@ -73,6 +73,19 @@ export async function fetchVideo(id) {
   return trimInfo(info);
 }
 
+/**
+ * The sharpest storyboard (seek-bar preview sprite sheets), or null.
+ * url contains "$M" where the sheet number goes; each sheet is cols x rows
+ * frames of w x h px, one frame every 1/fps seconds.
+ */
+export function pickStoryboard(formats = []) {
+  const sb = formats
+    .filter((f) => f.format_note === 'storyboard' && f.url?.includes('$M') && f.columns && f.rows && f.fps)
+    .sort((a, b) => b.width - a.width)[0];
+  if (!sb) return null;
+  return { url: sb.url, w: sb.width, h: sb.height, cols: sb.columns, rows: sb.rows, fps: sb.fps };
+}
+
 /** Keep only what the parser needs, so the cache stays small. */
 export function trimInfo(info) {
   return {
@@ -83,6 +96,7 @@ export function trimInfo(info) {
     upload_date: info.upload_date,
     release_date: info.release_date,
     live_status: info.live_status,
+    storyboard: pickStoryboard(info.formats),
     chapters: (info.chapters || []).map((c) => ({ start_time: c.start_time, end_time: c.end_time, title: c.title })),
     comments: (info.comments || []).map((c) => ({
       id: c.id,

@@ -20,13 +20,26 @@
       "type": "array",
       "items": {
         "type": "object",
-        "required": ["id", "title", "publishedAt", "durationSec", "status", "source", "tracks"],
+        "required": ["id", "title", "publishedAt", "durationSec", "storyboard", "status", "source", "tracks"],
         "additionalProperties": false,
         "properties": {
           "id": { "type": "string", "pattern": "^[A-Za-z0-9_-]{11}$" },
           "title": { "type": "string" },
           "publishedAt": { "type": ["string", "null"], "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
           "durationSec": { "type": ["integer", "null"], "minimum": 0 },
+          "storyboard": {
+            "type": ["object", "null"],
+            "required": ["url", "w", "h", "cols", "rows", "fps"],
+            "additionalProperties": false,
+            "properties": {
+              "url": { "type": "string", "pattern": "^https://i\\.ytimg\\.com/.*\\$M" },
+              "w": { "type": "integer", "minimum": 1 },
+              "h": { "type": "integer", "minimum": 1 },
+              "cols": { "type": "integer", "minimum": 1 },
+              "rows": { "type": "integer", "minimum": 1 },
+              "fps": { "type": "number", "minimum": 0 }
+            }
+          },
           "status": { "enum": ["ok", "no-tracklist", "fetch-error"] },
           "source": {
             "type": ["object", "null"],

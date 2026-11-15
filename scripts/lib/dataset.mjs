@@ -34,6 +34,7 @@ export function buildVideoEntry(info, overrides = EMPTY_OVERRIDES) {
     title: info.title,
     publishedAt: ytDate(info.release_date) || ytDate(info.upload_date),
     durationSec: Number.isFinite(info.duration) ? Math.round(info.duration) : null,
+    storyboard: info.storyboard || null,
   };
 
   // 1. A complete curated track list.
@@ -81,6 +82,7 @@ export function errorEntry(flat) {
     title: flat.title || flat.id,
     publishedAt: null,
     durationSec: Number.isFinite(flat.duration) ? Math.round(flat.duration) : null,
+    storyboard: null,
     status: 'fetch-error',
     source: null,
     tracks: [],
@@ -100,7 +102,8 @@ export function buildDataset(entries, overrides = EMPTY_OVERRIDES, generatedAt =
 const ORDER = {
   root: ['schemaVersion', 'generatedAt', 'channel', 'videos'],
   channel: ['handle', 'url'],
-  video: ['id', 'title', 'publishedAt', 'durationSec', 'status', 'source', 'tracks'],
+  video: ['id', 'title', 'publishedAt', 'durationSec', 'storyboard', 'status', 'source', 'tracks'],
+  storyboard: ['url', 'w', 'h', 'cols', 'rows', 'fps'],
   source: ['kind', 'author', 'commentId', 'likes'],
   track: ['id', 'title', 'startSec', 'endSec'],
 };
@@ -118,7 +121,11 @@ export function serialize(dataset) {
       channel: pick(dataset.channel, ORDER.channel),
       videos: dataset.videos.map((v) =>
         pick(
-          { ...v, source: v.source && pick(v.source, ORDER.source), tracks: v.tracks.map((t) => pick(t, ORDER.track)) },
+          {
+            ...v,
+            storyboard: v.storyboard && pick(v.storyboard, ORDER.storyboard),
+            source: v.source && pick(v.source, ORDER.source),
+            tracks: v.tracks.map((t) => pick(t, ORDER.track)) },
           ORDER.video,
         ),
       ),

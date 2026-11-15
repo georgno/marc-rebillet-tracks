@@ -73,6 +73,11 @@ Alternative considered: separate packages for the scraper and the site. That is 
 ### D6. Consuming kakao-components through a submodule
 `git submodule add https://github.com/georgno/kakao-components vendor/kakao-components`, checked out at tag `v0.5.0`. We use HTTPS so CI can clone it without SSH keys. `scripts/build.mjs` keeps an explicit list of the kakao files the page needs and copies them to `dist/kakao/` with the same relative layout, so the components' internal relative imports keep working. The build fails if any file on the list is missing (spec: build validation). To upgrade, run `git -C vendor/kakao-components checkout vX.Y.Z` and commit.
 
+### D7a. Thumbnails, loaded straight from YouTube
+- Stream: `https://i.ytimg.com/vi/<id>/mqdefault.jpg` (320×180). The page derives it from the id, so the dataset needs nothing extra.
+- Track: YouTube has no URL for an arbitrary frame, but it does serve the seek-bar storyboards. yt-dlp lists them as `storyboard` formats with a `$M` sheet-number URL template, frame size, `columns`, `rows` and `fps`. The harvester stores the sharpest one per video. The page computes `idx = floor((start + 5) × fps)`, clamped to the last frame (the +5 s takes the frame just after the start), then `sheet = idx / (cols×rows)` and `cell = idx % (cols×rows)`. It shows that cell by placing the sheet `<img>` (sized cols×rows times the box) inside an `overflow: hidden` box, shifted with a CSS transform. `loading="lazy"`. Rows from the same stream share sheets, so the browser cache serves most of them.
+- Alternatives: downloading frames and storing them (rejected, since the user doesn't want to host files), and the `1.jpg/2.jpg/3.jpg` auto-thumbnails (only 3 fixed moments per video).
+
 ### D7. Build and deploy
 - `build.mjs`: clean `dist/` → validate `data/tracks.json` → copy `site/*`, the kakao files and the dataset → rewrite the `<script>`/`<link>` paths in `index.html` from `../vendor/kakao-components/` to `kakao/` (in the source, those paths point at the submodule so the page also opens without building) → minify with `html-minifier-terser`, `terser` and `clean-css`, at the same versions kakao uses, as devDependencies. The minify step skips files that contain `@kakao-settings` blocks, following kakao's own rule.
 - `dev.mjs`: runs the build, serves with `node:http`, and uses `fs.watch` on `site/` and `data/` to rebuild. It needs no extra dependencies.
@@ -89,6 +94,7 @@ Before the first commit we add `.gitignore` (`node_modules/`, `dist/`, `.cache/`
 - **Wrong comment picked**, for example a comment that lists "best moments" instead of songs, or a joke comment. → Overrides file (`source`, `rename`, `tracks`, `exclude`) and the scrape summary lists videos where the top two candidates are within 1 line of each other, so the user can review them.
 - **Commenter titles can be crude or contain spoilers.** → We show them as written and credit the author. Edits go through overrides.
 - **kakao-components API changes** between tags. → The submodule is pinned, and upgrades are explicit commits.
+- **Storyboard URLs are signed** (`sigh=`). Without the signature YouTube returns 403, and it is unknown whether signatures expire. → On image error, the track falls back to the video thumbnail. Re-scraping (`--refresh-days`, or a full refetch) renews the URLs.
 - **Large `tracks.json`** (likely 300–800 KB raw). → GitHub Pages serves it gzip-compressed, and the build minifies the copy in `dist/`.
 
 ## Migration Plan

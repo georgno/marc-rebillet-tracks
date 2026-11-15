@@ -71,3 +71,17 @@ test('no usable list gives status no-tracklist', () => {
   assert.equal(entry.status, 'no-tracklist');
   assert.deepEqual(entry.tracks, []);
 });
+
+test('storyboard: the sharpest sheet with a $M template is kept', async () => {
+  const { pickStoryboard } = await import('../scripts/lib/youtube.mjs');
+  const formats = [
+    { format_note: 'storyboard', url: 'https://i.ytimg.com/sb/x/L0/default.jpg', width: 48, height: 27, columns: 10, rows: 10, fps: 0.01 },
+    { format_note: 'storyboard', url: 'https://i.ytimg.com/sb/x/L1/M$M.jpg?sigh=a', width: 80, height: 45, columns: 10, rows: 10, fps: 0.1 },
+    { format_note: 'storyboard', url: 'https://i.ytimg.com/sb/x/L2/M$M.jpg?sigh=b', width: 160, height: 90, columns: 5, rows: 5, fps: 0.1 },
+    { format_note: 'DASH video', url: 'https://example.com/v', width: 1920 },
+  ];
+  assert.deepEqual(pickStoryboard(formats), { url: 'https://i.ytimg.com/sb/x/L2/M$M.jpg?sigh=b', w: 160, h: 90, cols: 5, rows: 5, fps: 0.1 });
+  assert.equal(pickStoryboard([]), null);
+  const { entry } = buildVideoEntry(info({ storyboard: pickStoryboard(formats) }));
+  assert.deepEqual(validate(JSON.parse(serialize(buildDataset([entry]))), schema), []);
+});

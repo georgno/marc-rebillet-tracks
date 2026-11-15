@@ -4,7 +4,7 @@
  *
  *   npm run scrape                       discover + fetch new videos, rebuild dataset
  *   npm run scrape -- --limit 3          only the 3 newest eligible videos
- *   npm run scrape -- --only <videoId>   just one video (refetched)
+ *   npm run scrape -- --only <videoId>   refetch just one video, rebuild dataset from cache
  *   npm run scrape -- --refresh-days 14  also refetch comments of videos from the last 14 days
  *   npm run scrape -- --offline          rebuild data/tracks.json from .cache only
  *   npm run scrape -- --delay 3          seconds between YouTube requests (default 2)
@@ -94,7 +94,12 @@ async function main() {
     await sleep(delayMs);
   }
 
-  // 3. Build dataset from everything cached for the selected videos
+  // 3. Build the dataset from the cache. --only fetched a single video, but the
+  //    dataset still covers every discovered video that is cached.
+  if (opts.only && existsSync(DISCOVERY)) {
+    const known = JSON.parse(readFileSync(DISCOVERY, 'utf8'));
+    videos = known.some((k) => k.id === opts.only) ? known : [...known, ...videos];
+  }
   const entries = [];
   const closeCalls = [];
   for (const v of videos) {
@@ -108,13 +113,7 @@ async function main() {
     }
   }
 
-  // With --only, merge into the existing dataset instead of replacing it.
-  let all = entries;
-  if (opts.only && existsSync(OUT)) {
-    const prev = readJson(OUT).videos.filter((x) => x.id !== opts.only);
-    all = [...prev, ...entries];
-  }
-  const dataset = buildDataset(all, overrides);
+  const dataset = buildDataset(entries, overrides);
   const problems = validate(JSON.parse(serialize(dataset)), readJson(join(ROOT, 'data', 'schema.json')));
   if (problems.length) throw new Error(`Dataset failed validation:\n  ${problems.slice(0, 10).join('\n  ')}`);
   writeJsonAtomic(OUT, serialize(dataset));

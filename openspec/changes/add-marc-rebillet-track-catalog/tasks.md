@@ -20,6 +20,7 @@
 - [ ] 3.1 Install `yt-dlp` locally and document the install in README (pipx or distro package, keep it updated); verify that `yt-dlp --version` works
 - [ ] 3.2 Implement `scripts/lib/youtube.mjs`: channel discovery over `/streams` and `/videos` (merged, ≥10 min filter) and per-video fetch with the top 200 comments into `.cache/videos/<id>.json`, with a configurable delay; verify with `npm run scrape -- --limit 3` that 3 cache files with comments are written and that no Short is among the discovered ids
 - [ ] 3.3 Implement `scripts/scrape.mjs` orchestration: incremental skip of cached videos, `--refresh-days`, `--offline`, `--only`, `--limit`, per-video `fetch-error` isolation, final summary including a "close call" review list; verify that a second `--limit 3` run fetches nothing and that `--offline` rebuilds `data/tracks.json` from the cache alone
+- [x] 3.6 Record each video's sharpest storyboard (URL template, frame size, grid, fps) in the cache and dataset, schema included; verify with a unit test for storyboard selection and a refetched sample video whose computed sheet URL loads
 - [ ] 3.4 Document the scrape workflow in README (first full run, regular refresh, overrides, `--cookies-from-browser` fallback); verify that the commands documented in README run as written
 - [ ] 3.5 Run the full first crawl, review the close-call list and add overrides where the wrong comment was picked, then commit `data/tracks.json` and `data/overrides.json`; verify that the summary shows the processed, track, no-tracklist and error counts, and spot-check 5 random tracks' deep links on YouTube
 
@@ -31,6 +32,7 @@
 - [ ] 4.4 Implement the By-stream view with tabs: stream cards with track count badges, a full video link, a `no-tracklist` note and source attribution (comment author link, description, chapters, curated); verify that switching tabs keeps the active search and that a stream credits its commenter
 - [ ] 4.5 Add the YouTube deep links (`&t=<s>s`, new tab) and URL state sync (`?q=&view=`); verify that opening `?q=gym&view=streams` restores that state and that a track link opens at the correct second
 - [ ] 4.6 Add header facts (track and stream counts, generated date) and `site/app.css` using only `--kakao-*` tokens; verify the light and dark themes through theme-switch (the choice persists on reload), no horizontal scroll at 360 px, and full keyboard navigation
+- [ ] 4.7 Show video thumbnails on stream cards and storyboard frames on track rows, falling back to the video thumbnail on error, with no images stored; verify in the browser that frames match the track starts, that blocking the sheet host shows the fallback, and that `dist/` has no image files
 
 ## 5. Build and deploy
 

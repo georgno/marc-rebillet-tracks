@@ -31,6 +31,45 @@ const fmtNum = (n) => n.toLocaleString('en-US');
 const norm = (s) => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
 const watchUrl = (id, t) => `https://www.youtube.com/watch?v=${id}${t !== undefined ? `&t=${t}s` : ''}`;
 
+// ─── thumbnails (loaded from YouTube, never stored) ─────────────────────────
+const videoThumb = (id) => `https://i.ytimg.com/vi/${id}/mqdefault.jpg`;
+
+/** A plain video thumbnail <img> (fills its box). */
+function coverImg(id) {
+  return h('img', { class: 'thumb-cover', src: videoThumb(id), alt: '', loading: 'lazy', decoding: 'async' });
+}
+
+/**
+ * The storyboard frame shown at second t: one cell of a sprite sheet, cropped
+ * by a small box. Falls back to the video thumbnail if the sheet won't load
+ * (no storyboard, or YouTube no longer accepts the signed URL).
+ */
+function frameThumb(video, t) {
+  const box = h('span', { class: 'thumb', 'aria-hidden': 'true' });
+  const sb = video.storyboard;
+  if (!sb) {
+    box.append(coverImg(video.id));
+    return box;
+  }
+  const perSheet = sb.cols * sb.rows;
+  const last = video.durationSec ? Math.max(0, Math.floor(video.durationSec * sb.fps) - 1) : Infinity;
+  // A frame every ~10 s: take the one just after the start, it's more likely to show the track.
+  const idx = Math.min(Math.floor((t + 5) * sb.fps), last);
+  const cell = idx % perSheet;
+  const img = h('img', {
+    class: 'thumb-sheet',
+    src: sb.url.replace('$M', Math.floor(idx / perSheet)),
+    alt: '',
+    loading: 'lazy',
+    decoding: 'async',
+    referrerpolicy: 'no-referrer',
+    style: `--cols:${sb.cols};--rows:${sb.rows};--col:${cell % sb.cols};--row:${Math.floor(cell / sb.cols)}`,
+  });
+  img.addEventListener('error', () => img.replaceWith(coverImg(video.id)), { once: true });
+  box.append(img);
+  return box;
+}
+
 // ─── state ──────────────────────────────────────────────────────────────────
 let data = null;
 let allTracks = []; // flat: { ...track, video, key }
@@ -48,6 +87,7 @@ function trackRow(t, { withStream }) {
     h(
       'a',
       { class: 'track', href: watchUrl(t.video.id, t.startSec), target: '_blank', rel: 'noopener' },
+      frameThumb(t.video, t.startSec),
       !withStream && h('span', { class: 'track-num', 'aria-hidden': 'true' }, t.n),
       h('span', { class: 'track-title' }, t.title),
       withStream &&
@@ -86,20 +126,31 @@ function attribution(v) {
 
 function streamCard(v, tracks) {
   const count = v.status === 'ok' ? `${tracks.length} track${tracks.length === 1 ? '' : 's'}` : null;
+  const link = { href: watchUrl(v.id), target: '_blank', rel: 'noopener' };
   return h(
     'kakao-card',
     { class: 'stream', 'no-glow': true },
-    h('h2', { slot: 'header', class: 'stream-title' }, h('a', { href: watchUrl(v.id), target: '_blank', rel: 'noopener' }, v.title)),
+    h('h2', { slot: 'header', class: 'stream-title' }, h('a', link, v.title)),
     h(
       'div',
-      { class: 'stream-meta' },
-      v.publishedAt && h('span', {}, v.publishedAt),
-      v.durationSec && h('span', {}, fmtTime(v.durationSec)),
-      count && h('kakao-badge', { tone: 'primary' }, count),
-      v.status === 'no-tracklist' && h('kakao-badge', { outline: true }, 'No track list yet'),
-      v.status === 'fetch-error' && h('kakao-badge', { tone: 'danger' }, 'Could not load'),
+      { class: 'stream-head' },
+      // Same target as the title link: kept out of the tab order and the accessibility tree.
+      h('a', { ...link, class: 'stream-thumb', tabindex: '-1', 'aria-hidden': 'true' }, coverImg(v.id)),
+      h(
+        'div',
+        { class: 'stream-info' },
+        h(
+          'div',
+          { class: 'stream-meta' },
+          v.publishedAt && h('span', {}, v.publishedAt),
+          v.durationSec && h('span', {}, fmtTime(v.durationSec)),
+          count && h('kakao-badge', { tone: 'primary' }, count),
+          v.status === 'no-tracklist' && h('kakao-badge', { outline: true }, 'No track list yet'),
+          v.status === 'fetch-error' && h('kakao-badge', { tone: 'danger' }, 'Could not load'),
+        ),
+        attribution(v),
+      ),
     ),
-    attribution(v),
     tracks.length > 0 && h('ol', { class: 'track-list compact' }, tracks.map((t) => trackRow(t, { withStream: false }))),
   );
 }

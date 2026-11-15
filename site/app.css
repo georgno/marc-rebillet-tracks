@@ -104,10 +104,10 @@ a {
 }
 .track {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-columns: auto minmax(0, 1fr) auto;
   grid-template-areas:
-    'title dur'
-    'stream dur';
+    'thumb title dur'
+    'thumb stream dur';
   column-gap: 12px;
   align-items: baseline;
   padding: 10px 14px;
@@ -145,8 +145,9 @@ a {
   margin: 8px -14px 0;
 }
 .track-list.compact .track {
-  grid-template-columns: 2em minmax(0, 1fr) auto;
-  grid-template-areas: 'num title dur';
+  grid-template-columns: 2em auto minmax(0, 1fr) auto;
+  grid-template-areas: 'num thumb title dur';
+  align-items: center;
 }
 .track-num {
   grid-area: num;
@@ -154,6 +155,40 @@ a {
   font-size: 0.85em;
   font-variant-numeric: tabular-nums;
   text-align: end;
+}
+
+/* ─── thumbnails ───────────────────────────────────────────────────────── */
+/* --thumb-w is the frame's display width; height follows 16:9. */
+.thumb {
+  --thumb-w: 80px;
+  grid-area: thumb;
+  align-self: center;
+  position: relative;
+  display: block;
+  width: var(--thumb-w);
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border-radius: calc(var(--kakao-radius) / 2);
+  background: var(--kakao-color-subtle);
+}
+/* One cell of a cols x rows sprite sheet, scaled so a cell is the box size. */
+.thumb-sheet {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: calc(var(--cols) * 100%);
+  height: calc(var(--rows) * 100%);
+  max-width: none;
+  transform: translate(calc(var(--col) * -100% / var(--cols)), calc(var(--row) * -100% / var(--rows)));
+}
+.thumb-cover {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.track-list.compact .thumb {
+  --thumb-w: 64px;
 }
 
 /* ─── stream cards ─────────────────────────────────────────────────────── */
@@ -171,6 +206,19 @@ a {
 }
 .stream-title a:hover {
   text-decoration: underline;
+}
+.stream-head {
+  display: grid;
+  grid-template-columns: 160px minmax(0, 1fr);
+  gap: 16px;
+  align-items: start;
+}
+.stream-thumb {
+  display: block;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border-radius: var(--kakao-radius);
+  background: var(--kakao-color-subtle);
 }
 .stream-meta {
   display: flex;
@@ -216,5 +264,12 @@ a {
 @media (max-width: 520px) {
   .track {
     padding: 10px 12px;
+  }
+  .thumb {
+    --thumb-w: 64px;
+  }
+  .stream-head {
+    grid-template-columns: 112px minmax(0, 1fr);
+    gap: 12px;
   }
 }
