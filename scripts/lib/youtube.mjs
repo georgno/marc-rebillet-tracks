@@ -86,6 +86,19 @@ export function pickStoryboard(formats = []) {
   return { url: sb.url, w: sb.width, h: sb.height, cols: sb.columns, rows: sb.rows, fps: sb.fps };
 }
 
+/**
+ * The "Most replayed" graph as evenly spaced values (0..1), or null when
+ * YouTube shows none (too few views). Segment i covers
+ * [i, i + 1] x duration / values.length.
+ */
+export function pickHeatmap(heatmap) {
+  if (!Array.isArray(heatmap) || heatmap.length < 2) return null;
+  return heatmap
+    .slice()
+    .sort((a, b) => a.start_time - b.start_time)
+    .map((p) => Math.round(Math.min(1, Math.max(0, p.value)) * 1000) / 1000);
+}
+
 /** Keep only what the parser needs, so the cache stays small. */
 export function trimInfo(info) {
   return {
@@ -97,6 +110,7 @@ export function trimInfo(info) {
     release_date: info.release_date,
     live_status: info.live_status,
     storyboard: pickStoryboard(info.formats),
+    heatmap: pickHeatmap(info.heatmap),
     chapters: (info.chapters || []).map((c) => ({ start_time: c.start_time, end_time: c.end_time, title: c.title })),
     comments: (info.comments || []).map((c) => ({
       id: c.id,

@@ -72,6 +72,17 @@ For each fetched video the harvester SHALL record its sharpest storyboard (the s
 - **WHEN** a fetched video offers no storyboard
 - **THEN** its entry has a null storyboard and the dataset is still valid
 
+### Requirement: Replay heatmap capture
+For each fetched video the harvester SHALL record YouTube's "Most replayed" graph as an ordered list of evenly spaced values between 0 and 1. A video that has no such graph SHALL record none.
+
+#### Scenario: Heatmap recorded
+- **WHEN** a fetched video has a 100-segment replay graph
+- **THEN** its entry holds 100 values in time order, each between 0 and 1
+
+#### Scenario: No heatmap yet
+- **WHEN** a fetched video is too new to have a replay graph
+- **THEN** its entry has a null heatmap and the dataset is still valid
+
 ### Requirement: Manual overrides
 The harvester SHALL apply `data/overrides.json` on every run. An override can exclude a video, force a specific comment id as the source, rename a track by video id and start time, or supply a complete track list for a video. Overrides SHALL take precedence over automatic selection.
 

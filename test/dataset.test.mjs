@@ -85,3 +85,18 @@ test('storyboard: the sharpest sheet with a $M template is kept', async () => {
   const { entry } = buildVideoEntry(info({ storyboard: pickStoryboard(formats) }));
   assert.deepEqual(validate(JSON.parse(serialize(buildDataset([entry]))), schema), []);
 });
+
+test('heatmap: sorted, clamped, rounded values; null without data', async () => {
+  const { pickHeatmap } = await import('../scripts/lib/youtube.mjs');
+  const hm = [
+    { start_time: 76, end_time: 152, value: 0.28412 },
+    { start_time: 0, end_time: 76, value: 1 },
+    { start_time: 152, end_time: 228, value: 1.2 },
+  ];
+  assert.deepEqual(pickHeatmap(hm), [1, 0.284, 1]);
+  assert.equal(pickHeatmap(undefined), null);
+  assert.equal(pickHeatmap([]), null);
+  const { entry } = buildVideoEntry(info({ heatmap: [0.1, 0.5, 0.2] }));
+  assert.deepEqual(entry.heatmap, [0.1, 0.5, 0.2]);
+  assert.deepEqual(validate(JSON.parse(serialize(buildDataset([entry]))), schema), []);
+});

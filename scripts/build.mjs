@@ -21,6 +21,9 @@ const KAKAO = join(ROOT, 'vendor', 'kakao-components');
 const DATA = join(ROOT, 'data', 'tracks.json');
 const VENDOR_PREFIX = '../vendor/kakao-components/';
 
+// Markers kakao reads at runtime (construction pages, theme-switch).
+const KEEP_AS_WRITTEN = /@kakao-settings|@theme |@generated/;
+
 class BuildError extends Error {}
 
 function readDataset() {
@@ -84,8 +87,11 @@ async function minify(dir) {
   }
   for (const file of walk(dir)) {
     const src = readFileSync(file, 'utf8');
-    // Kakao files with settings blocks are read line by line at runtime: keep them as written.
-    if (/\.(js|css|html)$/.test(file) && src.includes('@kakao-settings')) continue;
+    // Same rules as kakao's own deploy (tools/minify-site.mjs): files with settings
+    // blocks or theme markers are read as text at runtime, and vendor files are
+    // already minified. Keep all of those as written.
+    if (/\.(js|css|html)$/.test(file) && KEEP_AS_WRITTEN.test(src)) continue;
+    if (/\.min\.(js|css)$/.test(file) || file.includes(`${join('kakao', 'shared', 'vendor')}`)) continue;
     let out = null;
     if (file.endsWith('.html')) {
       out = await htmlMin(src, {

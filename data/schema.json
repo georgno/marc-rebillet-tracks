@@ -20,7 +20,7 @@
       "type": "array",
       "items": {
         "type": "object",
-        "required": ["id", "title", "publishedAt", "durationSec", "storyboard", "status", "source", "tracks"],
+        "required": ["id", "title", "publishedAt", "durationSec", "storyboard", "heatmap", "status", "source", "tracks"],
         "additionalProperties": false,
         "properties": {
           "id": { "type": "string", "pattern": "^[A-Za-z0-9_-]{11}$" },
@@ -39,6 +39,10 @@
               "rows": { "type": "integer", "minimum": 1 },
               "fps": { "type": "number", "minimum": 0 }
             }
+          },
+          "heatmap": {
+            "type": ["array", "null"],
+            "items": { "type": "number", "minimum": 0 }
           },
           "status": { "enum": ["ok", "no-tracklist", "fetch-error"] },
           "source": {

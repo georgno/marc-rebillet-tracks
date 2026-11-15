@@ -36,7 +36,7 @@ const videoThumb = (id) => `https://i.ytimg.com/vi/${id}/mqdefault.jpg`;
 
 /** A plain video thumbnail <img> (fills its box). */
 function coverImg(id) {
-  return h('img', { class: 'thumb-cover', src: videoThumb(id), alt: '', loading: 'lazy', decoding: 'async' });
+  return h('img', { class: 'cover-img', src: videoThumb(id), alt: '', loading: 'lazy', decoding: 'async' });
 }
 
 /**
@@ -45,7 +45,7 @@ function coverImg(id) {
  * (no storyboard, or YouTube no longer accepts the signed URL).
  */
 function frameThumb(video, t) {
-  const box = h('span', { class: 'thumb', 'aria-hidden': 'true' });
+  const box = h('span', { class: 'track-thumb', 'aria-hidden': 'true' });
   const sb = video.storyboard;
   if (!sb) {
     box.append(coverImg(video.id));
@@ -57,7 +57,7 @@ function frameThumb(video, t) {
   const idx = Math.min(Math.floor((t + 5) * sb.fps), last);
   const cell = idx % perSheet;
   const img = h('img', {
-    class: 'thumb-sheet',
+    class: 'track-thumb-sheet',
     src: sb.url.replace('$M', Math.floor(idx / perSheet)),
     alt: '',
     loading: 'lazy',
@@ -70,9 +70,86 @@ function frameThumb(video, t) {
   return box;
 }
 
+// ─── most replayed (YouTube's heatmap) ──────────────────────────────────────
+/**
+ * Id of the track whose part of the stream was replayed most, or null.
+ * Segment i of n covers [i, i + 1] x duration / n. The first segment is left
+ * out: it is always high because everyone starts there.
+ */
+function hottestTrackId(v) {
+  const hm = v.heatmap;
+  if (!hm || !v.durationSec || v.tracks.length < 2) return null;
+  const seg = v.durationSec / hm.length;
+  let best = null;
+  let bestScore = -1;
+  for (const t of v.tracks) {
+    const end = t.endSec ?? v.durationSec;
+    let score = -1;
+    for (let i = 1; i < hm.length; i++) {
+      const mid = (i + 0.5) * seg;
+      if (mid >= t.startSec && mid < end) score = Math.max(score, hm[i]);
+    }
+    // A track shorter than one segment: use the segment it starts in.
+    if (score < 0) {
+      const i = Math.floor(t.startSec / seg);
+      if (i >= 1 && i < hm.length) score = hm[i];
+    }
+    if (score > bestScore) [best, bestScore] = [t.id, score];
+  }
+  return bestScore > 0 ? best : null;
+}
+
+/** The flame shown on a stream's most replayed track. */
+function flame() {
+  return h(
+    'span',
+    { class: 'flame', title: 'Most replayed track of this stream' },
+    h('i', { class: 'fa-solid fa-fire', 'aria-hidden': 'true' }),
+    h('span', { class: 'visually-hidden' }, 'Most replayed: '),
+  );
+}
+
+const SVG = 'http://www.w3.org/2000/svg';
+function svg(tag, attrs = {}) {
+  const el = document.createElementNS(SVG, tag);
+  for (const [k, v] of Object.entries(attrs)) el.setAttribute(k, v);
+  return el;
+}
+
+/** Heat bar: the replay graph across the stream, with track boundaries. */
+function heatBar(v, hot) {
+  const hm = v.heatmap;
+  if (!hm || !v.durationSec) return null;
+  const n = hm.length;
+  const x = (sec) => (sec / v.durationSec) * n;
+  const g = svg('svg', { class: 'heat-graph', viewBox: `0 0 ${n} 100`, preserveAspectRatio: 'none', 'aria-hidden': 'true' });
+  const hotTrack = v.tracks.find((t) => t.id === hot);
+  if (hotTrack) {
+    const x0 = x(hotTrack.startSec);
+    g.append(svg('rect', { class: 'heat-hot', x: x0, y: 0, width: x(hotTrack.endSec ?? v.durationSec) - x0, height: 100 }));
+  }
+  const pts = hm.map((val, i) => `${i + 0.5},${(100 - val * 92).toFixed(1)}`);
+  g.append(svg('path', { class: 'heat-area', d: `M0,100 L0,${pts[0].split(',')[1]} L${pts.join(' L')} L${n},${pts.at(-1).split(',')[1]} L${n},100 Z` }));
+  for (const t of v.tracks.slice(1)) {
+    g.append(svg('line', { class: 'heat-cut', x1: x(t.startSec), x2: x(t.startSec), y1: 0, y2: 100 }));
+  }
+  return h(
+    'figure',
+    { class: 'heat' },
+    g,
+    h(
+      'figcaption',
+      {},
+      h('span', {}, 'Most replayed'),
+      hotTrack && h('span', { class: 'heat-peak' }, h('i', { class: 'fa-solid fa-fire', 'aria-hidden': 'true' }), ' ', hotTrack.title),
+    ),
+  );
+}
+
 // ─── state ──────────────────────────────────────────────────────────────────
 let data = null;
 let allTracks = []; // flat: { ...track, video, key }
+let hottest = new Map(); // video id -> most replayed track id
 let tracksByVideo = new Map(); // video id -> the same enriched tracks, in stream order
 const state = { q: '', view: 'tracks' };
 let pending = []; // nodes (or node factories) still to render
@@ -89,7 +166,7 @@ function trackRow(t, { withStream }) {
       { class: 'track', href: watchUrl(t.video.id, t.startSec), target: '_blank', rel: 'noopener' },
       frameThumb(t.video, t.startSec),
       !withStream && h('span', { class: 'track-num', 'aria-hidden': 'true' }, t.n),
-      h('span', { class: 'track-title' }, t.title),
+      h('span', { class: 'track-title' }, t.hot && flame(), t.title),
       withStream &&
         h(
           'span',
@@ -151,6 +228,7 @@ function streamCard(v, tracks) {
         attribution(v),
       ),
     ),
+    heatBar(v, hottest.get(v.id)),
     tracks.length > 0 && h('ol', { class: 'track-list compact' }, tracks.map((t) => trackRow(t, { withStream: false }))),
   );
 }
@@ -218,8 +296,9 @@ async function load() {
   const res = await fetch(url);
   if (!res.ok) throw new Error(`Could not load ${url} (${res.status})`);
   data = await res.json();
+  hottest = new Map(data.videos.map((v) => [v.id, hottestTrackId(v)]));
   allTracks = data.videos.flatMap((v) =>
-    v.tracks.map((t, i) => ({ ...t, n: i + 1, video: v, key: norm(`${t.title} ${v.title}`) })),
+    v.tracks.map((t, i) => ({ ...t, n: i + 1, hot: t.id === hottest.get(v.id), video: v, key: norm(`${t.title} ${v.title}`) })),
   );
   tracksByVideo = new Map(data.videos.map((v) => [v.id, []]));
   for (const t of allTracks) tracksByVideo.get(t.video.id).push(t);

@@ -35,6 +35,7 @@ export function buildVideoEntry(info, overrides = EMPTY_OVERRIDES) {
     publishedAt: ytDate(info.release_date) || ytDate(info.upload_date),
     durationSec: Number.isFinite(info.duration) ? Math.round(info.duration) : null,
     storyboard: info.storyboard || null,
+    heatmap: info.heatmap || null,
   };
 
   // 1. A complete curated track list.
@@ -83,6 +84,7 @@ export function errorEntry(flat) {
     publishedAt: null,
     durationSec: Number.isFinite(flat.duration) ? Math.round(flat.duration) : null,
     storyboard: null,
+    heatmap: null,
     status: 'fetch-error',
     source: null,
     tracks: [],
@@ -102,7 +104,7 @@ export function buildDataset(entries, overrides = EMPTY_OVERRIDES, generatedAt =
 const ORDER = {
   root: ['schemaVersion', 'generatedAt', 'channel', 'videos'],
   channel: ['handle', 'url'],
-  video: ['id', 'title', 'publishedAt', 'durationSec', 'storyboard', 'status', 'source', 'tracks'],
+  video: ['id', 'title', 'publishedAt', 'durationSec', 'storyboard', 'heatmap', 'status', 'source', 'tracks'],
   storyboard: ['url', 'w', 'h', 'cols', 'rows', 'fps'],
   source: ['kind', 'author', 'commentId', 'likes'],
   track: ['id', 'title', 'startSec', 'endSec'],

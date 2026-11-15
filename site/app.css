@@ -94,7 +94,7 @@ a {
   list-style: none;
   margin: 0;
   padding: 0;
-  background: var(--kakao-color-raised);
+  background: var(--kakao-color-bg);
   border: 1px solid var(--kakao-color-line);
   border-radius: var(--kakao-radius);
   overflow: hidden;
@@ -158,8 +158,10 @@ a {
 }
 
 /* ─── thumbnails ───────────────────────────────────────────────────────── */
-/* --thumb-w is the frame's display width; height follows 16:9. */
-.thumb {
+/* Not named .thumb: kakao-tabs is light DOM and styles its own .thumb, so a
+   page-level .thumb rule would land on the tab highlight.
+   --thumb-w is the frame's display width; height follows 16:9. */
+.track-thumb {
   --thumb-w: 80px;
   grid-area: thumb;
   align-self: center;
@@ -172,7 +174,7 @@ a {
   background: var(--kakao-color-subtle);
 }
 /* One cell of a cols x rows sprite sheet, scaled so a cell is the box size. */
-.thumb-sheet {
+.track-thumb-sheet {
   position: absolute;
   top: 0;
   left: 0;
@@ -181,13 +183,13 @@ a {
   max-width: none;
   transform: translate(calc(var(--col) * -100% / var(--cols)), calc(var(--row) * -100% / var(--rows)));
 }
-.thumb-cover {
+.cover-img {
   display: block;
   width: 100%;
   height: 100%;
   object-fit: cover;
 }
-.track-list.compact .thumb {
+.track-list.compact .track-thumb {
   --thumb-w: 64px;
 }
 
@@ -243,6 +245,59 @@ a {
   text-decoration: underline;
 }
 
+/* ─── most replayed ────────────────────────────────────────────────────── */
+.heat {
+  margin: 16px 0 0;
+}
+.heat-graph {
+  display: block;
+  width: 100%;
+  height: 40px;
+  border-radius: calc(var(--kakao-radius) / 2);
+  background: var(--kakao-color-subtle);
+}
+.heat-area {
+  fill: color-mix(in srgb, var(--kakao-color-primary) 45%, transparent);
+  stroke: var(--kakao-color-primary);
+  stroke-width: 1.5;
+  vector-effect: non-scaling-stroke;
+}
+.heat-hot {
+  fill: color-mix(in srgb, var(--kakao-color-warning) 18%, transparent);
+}
+.heat-cut {
+  stroke: var(--kakao-color-bg);
+  stroke-width: 1;
+  vector-effect: non-scaling-stroke;
+}
+.heat figcaption {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 4px 12px;
+  margin-top: 4px;
+  color: var(--kakao-color-muted);
+  font-size: 0.8em;
+}
+.heat-peak,
+.flame {
+  color: var(--kakao-color-warning);
+}
+.heat-peak {
+  font-weight: 600;
+}
+.flame {
+  margin-inline-end: 6px;
+}
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
 /* ─── misc ─────────────────────────────────────────────────────────────── */
 .empty {
   margin: 32px 0;
@@ -265,7 +320,7 @@ a {
   .track {
     padding: 10px 12px;
   }
-  .thumb {
+  .track-thumb {
     --thumb-w: 64px;
   }
   .stream-head {

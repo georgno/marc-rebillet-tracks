@@ -18,6 +18,7 @@ Marc Rebillet improvises several songs in each livestream on his YouTube channel
   - browse tracks grouped by stream
   - open any track on YouTube at its exact timestamp (`&t=<seconds>s`)
   - see where each track list came from (the comment author, or the description)
+  - see each stream's "Most replayed" graph, with its most replayed track marked by a flame
   - see thumbnails, loaded straight from YouTube and never stored: the video thumbnail for a stream, and the seek-bar preview frame at a track's start for a track
 - Add a **build step** (`npm run build`), which renders the site into `dist/` with no framework, and a **GitHub Actions workflow** that builds and deploys `dist/` to GitHub Pages on every push to `main`.
 - Allow **manual overrides** (`data/overrides.json`) to fix titles, pick a different source comment for a video, or exclude a video. Overrides are applied the same way on every run.

@@ -53,6 +53,24 @@ Each stream SHALL show its YouTube video thumbnail. Each track SHALL show the st
 - **WHEN** the site is built
 - **THEN** `dist/` contains no thumbnail or storyboard image files
 
+### Requirement: Most replayed graph
+Each stream with replay data SHALL show a heat bar of its "Most replayed" graph across the full stream, with track boundaries marked. Streams without replay data SHALL show no heat bar.
+
+#### Scenario: Heat bar shown
+- **WHEN** a stream has replay data and 15 tracks
+- **THEN** its card shows the replay graph with 14 boundary marks between tracks
+
+#### Scenario: No replay data
+- **WHEN** a stream has no replay data
+- **THEN** its card shows no heat bar
+
+### Requirement: Hottest track flame
+For each stream with replay data and at least two tracks, the track with the highest replay value within its time range SHALL be marked with a flame icon, in both views. The opening segment of the stream SHALL be ignored when scoring. The flame SHALL have a text alternative.
+
+#### Scenario: Flame on the peak track
+- **WHEN** a stream's replay graph peaks (outside the opening segment) during "Topic: VIP"
+- **THEN** "Topic: VIP" shows a flame in the stream card and in the All tracks view, announced as "Most replayed"
+
 ### Requirement: Source attribution
 Each stream's track list SHALL credit its source: for a comment, the commenter's handle linked to the comment; for the description or chapters, a note saying so; for a manual override, a note saying it was curated.
 

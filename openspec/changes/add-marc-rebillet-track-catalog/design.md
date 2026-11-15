@@ -78,6 +78,13 @@ Alternative considered: separate packages for the scraper and the site. That is 
 - Track: YouTube has no URL for an arbitrary frame, but it does serve the seek-bar storyboards. yt-dlp lists them as `storyboard` formats with a `$M` sheet-number URL template, frame size, `columns`, `rows` and `fps`. The harvester stores the sharpest one per video. The page computes `idx = floor((start + 5) × fps)`, clamped to the last frame (the +5 s takes the frame just after the start), then `sheet = idx / (cols×rows)` and `cell = idx % (cols×rows)`. It shows that cell by placing the sheet `<img>` (sized cols×rows times the box) inside an `overflow: hidden` box, shifted with a CSS transform. `loading="lazy"`. Rows from the same stream share sheets, so the browser cache serves most of them.
 - Alternatives: downloading frames and storing them (rejected, since the user doesn't want to host files), and the `1.jpg/2.jpg/3.jpg` auto-thumbnails (only 3 fixed moments per video).
 
+### D7b. Most replayed heat bar and flame
+- yt-dlp exposes the graph as `heatmap: [{start_time, end_time, value}]`, usually 100 equal segments with values normalized per video. The harvester stores only the values (rounded to 3 decimals). Segment i covers `[i, i+1] × duration / n`.
+- Hottest track: for each track, the maximum value of the segments whose midpoint falls inside the track. A track shorter than one segment uses the segment it starts in. Segment 0 is skipped, because playback always starts there. This is computed in the page, so overrides and renames need no extra data.
+- The heat bar is an inline SVG area chart (`preserveAspectRatio="none"`, non-scaling strokes) with boundary lines and the hottest track's span tinted. Colours come from tokens, so it follows the theme.
+- The flame is Font Awesome `fa-solid fa-fire` from kakao's bundled copy (`shared/vendor/fontawesome`), with visually hidden "Most replayed" text.
+- Values are relative within one video, so the site does not rank across streams.
+
 ### D7. Build and deploy
 - `build.mjs`: clean `dist/` → validate `data/tracks.json` → copy `site/*`, the kakao files and the dataset → rewrite the `<script>`/`<link>` paths in `index.html` from `../vendor/kakao-components/` to `kakao/` (in the source, those paths point at the submodule so the page also opens without building) → minify with `html-minifier-terser`, `terser` and `clean-css`, at the same versions kakao uses, as devDependencies. The minify step skips files that contain `@kakao-settings` blocks, following kakao's own rule.
 - `dev.mjs`: runs the build, serves with `node:http`, and uses `fs.watch` on `site/` and `data/` to rebuild. It needs no extra dependencies.
