@@ -39,11 +39,15 @@ Running `npm run dev` SHALL build the site and serve `dist/` on a local port, re
 - **THEN** the served site reflects the change after a reload
 
 ### Requirement: Automated deployment
-A GitHub Actions workflow SHALL, on every push to `main` and on manual dispatch, check out the repo with submodules, run the build and deploy `dist/` to GitHub Pages. It SHALL NOT run the harvester.
+A GitHub Actions workflow SHALL, on every push to `main`, every pull request and on manual dispatch, check out the repo with submodules and run the tests and the build. Once deployment is enabled for the repository, pushes to `main` SHALL also deploy `dist/` to GitHub Pages. It SHALL NOT run the harvester.
 
 #### Scenario: Push deploys
-- **WHEN** a commit that updates `data/tracks.json` is pushed to `main`
+- **WHEN** deployment is enabled and a commit that updates `data/tracks.json` is pushed to `main`
 - **THEN** the workflow builds the site and the published page shows the new data
+
+#### Scenario: Deployment not enabled
+- **WHEN** a commit is pushed to `main` while deployment is not enabled
+- **THEN** the tests and the build run, and nothing is deployed
 
 #### Scenario: Build failure blocks deploy
 - **WHEN** the build step fails

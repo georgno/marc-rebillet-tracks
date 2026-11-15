@@ -1,0 +1,59 @@
+name: Build and deploy site
+
+# Every push to main (and every pull request) runs the tests and builds the
+# site. Deployment to GitHub Pages is off until you turn it on:
+#   1. Settings → Pages → Source: "GitHub Actions"
+#      (or: gh api -X POST repos/OWNER/REPO/pages -f build_type=workflow)
+#   2. Settings → Secrets and variables → Actions → Variables:
+#      add DEPLOY_PAGES = true   (or: gh variable set DEPLOY_PAGES --body true)
+# The scraper never runs here: data/tracks.json is scraped locally and committed.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: true
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+      - run: npm test
+      - run: npm run build
+
+      - uses: actions/upload-pages-artifact@v3
+        if: github.event_name != 'pull_request'
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && vars.DEPLOY_PAGES == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
