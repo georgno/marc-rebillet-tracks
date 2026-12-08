@@ -60,6 +60,16 @@ function kakaoFiles(html) {
       files.add(posix.normalize(posix.join(posix.dirname(f), ref.split(/[?#]/)[0])));
     }
   }
+  // page-cloak.js preloads fonts relative to shared/; include them so dist/ has no 404s.
+  if (files.has('shared/page-cloak.js') && existsSync(join(KAKAO, 'shared/page-cloak.js'))) {
+    const cloak = readFileSync(join(KAKAO, 'shared/page-cloak.js'), 'utf8');
+    const block = cloak.match(/const\s+FONTS\s*=\s*\[([\s\S]*?)\]/);
+    if (block) {
+      for (const m of block[1].matchAll(/['"]([^'"]+\.woff2?)['"]/g)) {
+        files.add(posix.normalize(posix.join('shared', m[1])));
+      }
+    }
+  }
   const missing = [...files].filter((f) => !existsSync(join(KAKAO, f)));
   if (missing.length) {
     throw new BuildError(

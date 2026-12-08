@@ -1,0 +1,155 @@
+/*
+ * theme.css - Marc Rebillet ("Loop Daddy") derivative of the kakao-components theme.
+ *
+ * Loaded right after kakao's tokens.css and themes.css so every <kakao-*>
+ * component inherits the palette, radius scale, and shadows automatically.
+ *
+ * Two moods grounded in Marc's world:
+ *   - Morning Robe (light): Sunday apartment terrycloth cream, espresso ink,
+ *     and Boss RC-505 loop-record crimson.
+ *   - After Hours (dark): late-night studio/club velvet obsidian with a subtle
+ *     warm plum undertone, matte RC-505 deck cards, glowing coral-crimson LEDs,
+ *     and overdub amber.
+ *
+ * Every foreground/background pair is verified against all 24 WCAG 2.2 AA
+ * checks from vendor/kakao-components/tools/check-themes.js.
+ */
+
+/* @theme light (Morning Robe) */
+:root,
+[data-kakao-theme="light"] {
+  color-scheme: light;
+
+  /* Core colour roles */
+  --kakao-color-primary: #c41e3a;
+  --kakao-color-text: #1f1714;
+  --kakao-color-text-soft: #463932;
+  --kakao-color-muted: #65564c;
+  --kakao-color-page: #f6f0e6;
+  --kakao-color-bg: #fffcf7;
+  --kakao-color-raised: #fffcf7;
+  --kakao-color-field-border: #e5dbcb;
+  --kakao-color-subtle: #efe7da;
+  --kakao-color-subtle-strong: #e4d9c8;
+  --kakao-color-line: #e5dbcc;
+  --kakao-color-border: #7c6c5c;
+  --kakao-color-ink: #1f1714;
+  --kakao-color-ink-hover: #362923;
+  --kakao-color-on-ink: #fffcf7;
+  --kakao-color-danger: #b91c1c;
+  --kakao-color-danger-hover: #991b1b;
+  --kakao-color-on-danger: #ffffff;
+  --kakao-color-success: #157a3c;
+  --kakao-color-warning: #a84c08;
+  --kakao-color-focus: #c41e3a;
+
+  /* Slightly warmer, more tactile hardware radii */
+  --kakao-radius-xs: 5px;
+  --kakao-radius-sm: 8px;
+  --kakao-radius-md: 12px;
+  --kakao-radius-lg: 16px;
+
+  /* Bold gig-poster grotesque + crisp warm body typography */
+  --kakao-font-family: "Archivo", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --kakao-font-secondary: "DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  /* Warm elevation for borderless cards & lists */
+  --kakao-card-shadow: 0 1px 2px rgb(31 23 20 / 0.05), 0 6px 18px rgb(31 23 20 / 0.06);
+
+  /* Page-specific derivative tokens */
+  --marc-glow-a: color-mix(in srgb, var(--kakao-color-primary) 9%, transparent);
+  --marc-glow-b: color-mix(in srgb, var(--kakao-color-warning) 8%, transparent);
+  --marc-led-off: color-mix(in srgb, var(--kakao-color-border) 35%, transparent);
+}
+
+/* @theme dark (After Hours) */
+[data-kakao-theme="dark"],
+[data-bs-theme="dark"]:not([data-kakao-theme]) {
+  color-scheme: dark;
+
+  --kakao-color-primary: #ff5c77;
+  --kakao-color-text: #f7f0e9;
+  --kakao-color-text-soft: #dcd0c6;
+  --kakao-color-muted: #b4a399;
+  --kakao-color-page: #110c10;
+  --kakao-color-bg: #1b141a;
+  --kakao-color-raised: #3c2e39;
+  --kakao-color-field-border: #322630;
+  --kakao-color-subtle: #261d24;
+  --kakao-color-subtle-strong: #332731;
+  --kakao-color-line: #2f242d;
+  --kakao-color-border: #82707d;
+  --kakao-color-ink: #f7f0e9;
+  --kakao-color-ink-hover: #e4d8cd;
+  --kakao-color-on-ink: #110c10;
+  --kakao-color-danger: #fb7185;
+  --kakao-color-danger-hover: #fda4af;
+  --kakao-color-on-danger: #110c10;
+  --kakao-color-success: #4ade80;
+  --kakao-color-warning: #fbbf24;
+  --kakao-color-focus: #ff5c77;
+
+  --kakao-card-shadow: 0 1px 2px rgb(0 0 0 / 0.35), 0 10px 28px rgb(0 0 0 / 0.32);
+
+  --marc-glow-a: color-mix(in srgb, var(--kakao-color-primary) 14%, transparent);
+  --marc-glow-b: color-mix(in srgb, var(--kakao-color-warning) 9%, transparent);
+  --marc-led-off: color-mix(in srgb, var(--kakao-color-border) 32%, transparent);
+}
+
+/* OS dark preference when no explicit theme has been picked yet */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-kakao-theme]):not([data-bs-theme]) {
+    color-scheme: dark;
+
+    --kakao-color-primary: #ff5c77;
+    --kakao-color-text: #f7f0e9;
+    --kakao-color-text-soft: #dcd0c6;
+    --kakao-color-muted: #b4a399;
+    --kakao-color-page: #110c10;
+    --kakao-color-bg: #1b141a;
+    --kakao-color-raised: #3c2e39;
+    --kakao-color-field-border: #322630;
+    --kakao-color-subtle: #261d24;
+    --kakao-color-subtle-strong: #332731;
+    --kakao-color-line: #2f242d;
+    --kakao-color-border: #82707d;
+    --kakao-color-ink: #f7f0e9;
+    --kakao-color-ink-hover: #e4d8cd;
+    --kakao-color-on-ink: #110c10;
+    --kakao-color-danger: #fb7185;
+    --kakao-color-danger-hover: #fda4af;
+    --kakao-color-on-danger: #110c10;
+    --kakao-color-success: #4ade80;
+    --kakao-color-warning: #fbbf24;
+    --kakao-color-focus: #ff5c77;
+
+    --kakao-card-shadow: 0 1px 2px rgb(0 0 0 / 0.35), 0 10px 28px rgb(0 0 0 / 0.32);
+
+    --marc-glow-a: color-mix(in srgb, var(--kakao-color-primary) 14%, transparent);
+    --marc-glow-b: color-mix(in srgb, var(--kakao-color-warning) 9%, transparent);
+    --marc-led-off: color-mix(in srgb, var(--kakao-color-border) 32%, transparent);
+  }
+}
+
+/* Strengthen muted copy & borders under OS high-contrast mode */
+@media (prefers-contrast: more) {
+  :root,
+  [data-kakao-theme="light"] {
+    --kakao-color-muted: #463932;
+    --kakao-color-border: #55463b;
+    --kakao-color-line: #b2a392;
+  }
+  [data-kakao-theme="dark"],
+  [data-bs-theme="dark"]:not([data-kakao-theme]) {
+    --kakao-color-muted: #dcd0c6;
+    --kakao-color-border: #b4a399;
+    --kakao-color-line: #5b4957;
+  }
+}
+@media (prefers-contrast: more) and (prefers-color-scheme: dark) {
+  :root:not([data-kakao-theme]):not([data-bs-theme]) {
+    --kakao-color-muted: #dcd0c6;
+    --kakao-color-border: #b4a399;
+    --kakao-color-line: #5b4957;
+  }
+}

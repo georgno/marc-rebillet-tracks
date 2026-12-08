@@ -8,9 +8,13 @@
 <!-- Where app.js loads the dataset from; the build rewrites ../data/ to data/. -->
 <meta name="tracks-data" content="../data/tracks.json" />
 
+<link rel="preload" href="fonts/archivo/archivo-latin-normal.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="fonts/dm-sans/dm-sans-latin-normal.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="fonts.css" />
+
 <link rel="stylesheet" href="../vendor/kakao-components/shared/tokens.css" />
-<link rel="stylesheet" href="../vendor/kakao-components/shared/font.css" />
 <link rel="stylesheet" href="../vendor/kakao-components/shared/themes.css" />
+<link rel="stylesheet" href="theme.css" />
 <script src="../vendor/kakao-components/shared/component-api.js"></script>
 <script src="../vendor/kakao-components/shared/page-cloak.js"></script>
 <!-- Without defer: applies a saved theme before first paint. -->
@@ -29,12 +33,31 @@
 </head>
 <body>
   <kakao-header-bar>
-    <strong>Marc Rebillet Tracks</strong>
-    <kakao-theme-switch slot="end"></kakao-theme-switch>
+    <span class="brand">
+      <svg class="brand-mark" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <circle cx="12" cy="12" r="9.5" stroke="currentColor" stroke-width="2" stroke-dasharray="10 3.5" stroke-linecap="round" />
+        <circle cx="12" cy="12" r="4" fill="currentColor" />
+      </svg>
+      <strong>Marc Rebillet Tracks</strong>
+    </span>
+    <kakao-theme-switch slot="end" show-label list-data='[
+      {"value":"light","label":"Morning Robe","scheme":"light"},
+      {"value":"dark","label":"After Hours","scheme":"dark"}
+    ]'></kakao-theme-switch>
   </kakao-header-bar>
 
   <main class="page">
     <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-kicker">
+        <span class="loop-leds" aria-hidden="true">
+          <span class="led led-play"></span>
+          <span class="led led-play"></span>
+          <span class="led led-rec"></span>
+          <span class="led led-overdub"></span>
+          <span class="led led-idle"></span>
+        </span>
+        <span>Loop Daddy archive</span>
+      </div>
       <h1 id="hero-title">Every improvised track, one list</h1>
       <p class="lede">
         Marc Rebillet makes up songs live on stream. Viewers keep track of them in the comments.
